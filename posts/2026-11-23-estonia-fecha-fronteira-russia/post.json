@@ -9,14 +9,14 @@
   "usar_hashtags_base": true,
   "capa": {
     "imagem": "img01",
-    "titulo_html": "<span class=\"hl\">5 passagens fechadas</span> e 8 detidos: por que a Estônia vai trancar a fronteira com a Rússia",
-    "gancho": "O que levou Tallinn a fechar todas as estradas até a Rússia em 1º de dezembro.",
+    "titulo_html": "<span class=\"hl\">5 passagens fechadas</span> e 8 detidos: por que a Estônia tranca a fronteira com a Rússia nesta terça",
+    "gancho": "O que levou Tallinn a fechar todas as estradas até a Rússia a partir das 7h de 1º dez.",
     "foco": "20% center"
   },
   "slides": [
     {
       "imagem": "img05",
-      "texto_html": "Em 20 nov, o governo da Estônia decidiu fechar, a partir de 1º dez, as <strong>cinco passagens rodoviárias</strong> com a Rússia: Narva-1, Narva-2, Koidula, Luhamaa e Saatse. A suspensão vale por seis meses; ao fim do prazo, o governo decide se prorroga."
+      "texto_html": "Nesta terça, 1º dez, a partir das 7h, a Estônia fecha as <strong>cinco passagens rodoviárias</strong> com a Rússia: Narva-1, Narva-2, Koidula, Luhamaa e Saatse. O governo decidiu em 20 nov. A suspensão vale por seis meses; ao fim do prazo, decide se prorroga."
     },
     {
       "imagem": "img03",
@@ -33,7 +33,7 @@
     },
     {
       "imagem": "img07",
-      "texto_html": "Em Moscou, a porta-voz da chancelaria russa, Maria Zakharova, acusou Tallinn de erguer uma \"nova <strong>Cortina de Ferro</strong>\" e prometeu medidas políticas e diplomáticas em resposta. Dias antes, ela já havia falado em \"russofobia agressiva e desenfreada\"."
+      "texto_html": "Em 20 nov, a porta-voz da chancelaria russa, Maria Zakharova, acusou Tallinn de erguer uma \"nova <strong>Cortina de Ferro</strong>\" e prometeu medidas políticas e diplomáticas em resposta. Até aqui, só houve avisos: nenhuma retaliação concreta foi anunciada."
     },
     {
       "imagem": "img08",
@@ -41,14 +41,14 @@
     },
     {
       "imagem": "img04",
-      "texto_html": "Em Narva, cidade na margem do rio que marca a fronteira, o prefeito Jaan Toots pede \"corredores humanitários\" para viagens de emergência à Rússia. O governo diz que vai discutir medidas para amenizar o impacto na região nas próximas semanas."
+      "texto_html": "Em Narva, cidade na margem do rio que marca a fronteira, o prefeito Jaan Toots pede \"corredores humanitários\" para viagens de emergência à Rússia. O governo diz que vai discutir medidas para amenizar o impacto na região."
     }
   ],
   "cta": {
     "titulo": "Envie para quem acompanha a guerra híbrida na Europa",
     "subtitulo": "e fique de olho nos próximos passos da Estônia"
   },
-  "legenda": "A Estônia vai fechar, em 1º de dezembro, as cinco passagens rodoviárias com a Rússia.\n\nA suspensão vale por seis meses e a ferrovia de carga continua. O motivo é uma tentativa de incêndio criminoso numa fábrica de drones de defesa, a Threod Systems, em 14 nov. Oito moradores da Letônia foram detidos. A Estônia atribui a ordem ao GRU, a inteligência militar russa; Moscou nega envolvimento, e a chancelaria russa fala em \"nova Cortina de Ferro\" e promete resposta. A Finlândia já mantém sua fronteira fechada desde 2023.\n\nArraste para o lado para ver o que muda e quem reage.",
+  "legenda": "A Estônia fecha nesta terça, 1º de dezembro, às 7h, as cinco passagens rodoviárias com a Rússia.\n\nA suspensão vale por seis meses e a ferrovia de carga continua. O motivo é uma tentativa de incêndio criminoso numa fábrica de drones de defesa, a Threod Systems, em 14 nov. Oito moradores da Letônia foram detidos. A Estônia atribui a ordem ao GRU, a inteligência militar russa; Moscou nega envolvimento, e a chancelaria russa fala em \"nova Cortina de Ferro\" e promete resposta, até agora sem medida concreta. A Finlândia já mantém sua fronteira fechada desde 2023.\n\nArraste para o lado para ver o que muda e quem reage.",
   "primeiro_comentario": "",
   "hashtags": [
     "#estonia",
@@ -112,6 +112,14 @@
     {
       "nome": "Al Jazeera (20 nov)",
       "url": "https://www.aljazeera.com/news/2026/11/20/russia-complains-of-new-iron-curtain-as-estonia-shuts-its-borders"
+    },
+    {
+      "nome": "Euronews (21 nov)",
+      "url": "https://www.euronews.com/2026/11/21/estonia-russia-border-closure-sends-residents-rushing-to-cross-before-deadline"
+    },
+    {
+      "nome": "Polícia e Guarda de Fronteira da Estônia",
+      "url": "https://www.politsei.ee/en/news/the-road-border-crossings-between-estonia-and-russia-will-be-closed-from-1-december-13972"
     }
   ],
   "busca_imagens": [
@@ -161,15 +169,15 @@
     }
   ],
   "agendamento": {
-    "data_hora": "2026-11-27T06:01:00-03:00",
-    "slot": "06:01"
+    "data_hora": "2026-11-30T12:01:00-03:00",
+    "slot": "12:01"
   },
   "reel": {
-    "gancho": "Por que a Estônia vai fechar todas as estradas até a Rússia.",
+    "gancho": "Por que a Estônia fecha todas as estradas até a Rússia.",
     "cenas": [
       {
         "imagem": "img05",
-        "texto_html": "Em 1º de dezembro, a Estônia fecha as <em>cinco passagens rodoviárias</em> com a Rússia."
+        "texto_html": "Nesta terça, 1º de dezembro, a Estônia fecha as <em>cinco passagens rodoviárias</em> com a Rússia."
       },
       {
         "imagem": "img07",
@@ -191,7 +199,8 @@
         "imagem": "img08",
         "texto_html": "A Finlândia fechou sua fronteira em 2023. Letônia e Lituânia não fecharam as suas."
       }
-    ]
+    ],
+    "gerar": false
   },
   "ia_gerado": false,
   "imagens": [

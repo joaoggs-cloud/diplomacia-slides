@@ -37,7 +37,7 @@
     },
     {
       "imagem": "img08",
-      "texto_html": "Não foi o primeiro episódio. Em 11 nov, a Ucrânia disse ter atingido um navio de guerra russo no golfo, e as Forças de Defesa finlandesas confirmaram ter detectado o ataque. É o <strong>segundo incidente em cerca de 10 dias</strong>."
+      "texto_html": "Não foi o primeiro episódio. Em 11 nov, a Ucrânia disse ter atingido um navio de guerra russo no golfo, e a Finlândia detectou o ataque. Em 22 nov, a corveta russa <strong>Merkury</strong> foi atingida em Benghazi, na Líbia; Kiev diz tê-la afundado."
     },
     {
       "imagem": "img04",
@@ -49,7 +49,7 @@
     "titulo": "Envie para quem acompanha a guerra no Báltico",
     "subtitulo": "e fique de olho nos próximos desdobramentos"
   },
-  "legenda": "Um navio ligado ao Ministério da Defesa da Rússia, sob sanção dos EUA, pegou fogo no Golfo da Finlândia e foi à deriva até águas finlandesas.\n\nEm 21 nov, o cargueiro Sparta II, que seguia para Kaliningrado, foi atingido por drones perto da ilha russa de Gogland. O governador russo da região de Leningrado fala em dois drones; em 24 nov, Zelensky confirmou à Bloomberg que a Ucrânia fez o ataque e chamou o navio de alvo legítimo. A tripulação foi retirada, com um ferido leve, e a Finlândia restringiu o tráfego aéreo e marítimo no leste do golfo. No domingo, 22 nov, o navio de resgate russo Murman rebocou o Sparta II para águas russas. O premiê Petteri Orpo disse que a guerra está transbordando para a vizinhança imediata do país, membro da OTAN. Em 11 nov, a Ucrânia já havia dito ter atingido um navio de guerra russo no mesmo golfo.\n\nFotos de arquivo, sem relação direta com os fatos do dia.\n\nArraste para o lado.",
+  "legenda": "Um navio ligado ao Ministério da Defesa da Rússia, sob sanção dos EUA, pegou fogo no Golfo da Finlândia e foi à deriva até águas finlandesas.\n\nEm 21 nov, o cargueiro Sparta II, que seguia para Kaliningrado, foi atingido por drones perto da ilha russa de Gogland. O governador russo da região de Leningrado fala em dois drones; em 24 nov, Zelensky confirmou à Bloomberg que a Ucrânia fez o ataque e chamou o navio de alvo legítimo. A tripulação foi retirada, com um ferido leve, e a Finlândia restringiu o tráfego aéreo e marítimo no leste do golfo. No domingo, 22 nov, o navio de resgate russo Murman rebocou o Sparta II para águas russas. O premiê Petteri Orpo disse que a guerra está transbordando para a vizinhança imediata do país, membro da OTAN. Em 11 nov, a Ucrânia já havia dito ter atingido um navio de guerra russo no mesmo golfo e, em 22 nov, a corveta russa Merkury foi atingida no porto de Benghazi, na Líbia; Zelensky diz que a Ucrânia a afundou.\n\nFotos de arquivo, sem relação direta com os fatos do dia.\n\nArraste para o lado.",
   "primeiro_comentario": "",
   "hashtags": [
     "#golfodafinlandia",
@@ -117,6 +117,18 @@
     {
       "nome": "Anadolu (24 nov)",
       "url": "https://www.aa.com.tr/en/eurasia/zelenskyy-says-ukraine-responsible-for-drone-strike-on-russian-cargo-ship-in-gulf-of-finland/4136012"
+    },
+    {
+      "nome": "CBS News (Merkury e Sparta II)",
+      "url": "https://www.cbsnews.com/news/ukraine-zelenskyy-2-russian-ships-libya/"
+    },
+    {
+      "nome": "Reuters via Investing.com (Merkury)",
+      "url": "https://www.investing.com/news/world-news/zelenskiy-says-ukraine-sank-russian-warship-in-libya-5044753"
+    },
+    {
+      "nome": "Al Jazeera (22 nov, Benghazi)",
+      "url": "https://www.aljazeera.com/news/2026/11/22/suspected-drone-strike-hits-russian-vessel-in-libya"
     }
   ],
   "busca_imagens": [
@@ -157,7 +169,7 @@
     }
   ],
   "agendamento": {
-    "data_hora": "2026-11-26T06:01:00-03:00",
+    "data_hora": "2026-12-04T06:01:00-03:00",
     "slot": "06:01"
   },
   "reel": {
@@ -191,7 +203,8 @@
         "imagem": "img04",
         "texto_html": "Para o premiê Petteri Orpo, a guerra <em>transborda</em> para a vizinhança da Finlândia, país da OTAN."
       }
-    ]
+    ],
+    "data_hora": "2026-12-04T19:01:00-03:00"
   },
   "ia_gerado": false,
   "imagens": [

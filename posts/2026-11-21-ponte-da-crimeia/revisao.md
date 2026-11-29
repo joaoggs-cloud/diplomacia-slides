@@ -55,3 +55,5 @@ REPROVADO
 - **Slide 2:** "Em 16 e 17 nov ... dois dias seguidos" é redundante. Pode ficar "Em 16 e 17 nov, a Ucrânia atacou a **Ponte da Crimeia** (Kerch) duas vezes."
 - **Slide 5, crédito:** está "domínio público" para uma foto CC0 (e na legenda "Demais: domínio público"). É aceitável; se o template permitir, use "CC0".
 - Antes de pedir aprovação, confira de novo, em 20 nov, o estado do tráfego e do reparo.
+
+Atualização 29 nov: slide 3 e legenda agora dizem que a pista segue totalmente fechada, os trens voltaram a circular (segundo o governo russo) e o ministro dos Transportes diz ser cedo para falar em prazos. Nenhum novo ataque à ponte encontrado depois de 19 nov. Fontes: TASS 18 nov (https://tass.com/politics/2220211), Caucasian Knot/Kommersant (https://www.eng.kavkaz-uzel.eu/articles/80319), APA (https://en.apa.az/cis-countries/train-services-fully-restored-on-crimean-bridge-official-537686).

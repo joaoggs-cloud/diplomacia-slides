@@ -19,7 +19,7 @@
     },
     {
       "imagem": "img02",
-      "texto_html": "Moscou dá outra medida. Autoridades russas confirmaram dano, sem vítimas: a pista segue fechada, e os trens, suspensos após o ataque de 19 nov, voltaram em uma via. Peskov, que antes chamou de pequeno o dano de 16 nov, promete reconstruir."
+      "texto_html": "Moscou dá outra medida. Autoridades russas confirmaram dano, sem vítimas: a pista segue totalmente fechada, e os trens voltaram a circular, segundo o governo russo. O ministro dos Transportes diz ser cedo para falar em prazos; Peskov promete reconstruir."
     },
     {
       "imagem": "img08",
@@ -54,7 +54,7 @@
     "titulo": "Salve este post",
     "subtitulo": "e acompanhe o que muda na guerra entre Rússia e Ucrânia"
   },
-  "legenda": "A Ponte da Crimeia, que Putin inaugurou em 2018 ao volante de um caminhão, foi atacada pela Ucrânia três vezes, entre 16 e 19 nov.\n\nO Estado-Maior ucraniano e o SBU dizem que parte do vão rodoviário foi derrubada, e a NBC geolocalizou imagens de um trecho caído na água. Em 19 nov, mísseis Neptune atingiram a parte ferroviária, segundo Kiev. Moscou confirma dano, sem vítimas; a pista segue fechada, os trens foram suspensos e voltaram em uma via, segundo autoridades russas, e o Kremlin promete reconstruir a ponte. A escala real do estrago não foi verificada de forma independente. Na noite de 17 nov, a Rússia atingiu com mísseis as pontes Norte e Sul de Kiev, e o Serviço de Emergência ucraniano relatou dois mortos em Obolonskyi, no ataque à capital.\n\nArraste para o lado para ver o que cada lado afirma e o que ainda é alegação.",
+  "legenda": "A Ponte da Crimeia, que Putin inaugurou em 2018 ao volante de um caminhão, foi atacada pela Ucrânia três vezes, entre 16 e 19 nov.\n\nO Estado-Maior ucraniano e o SBU dizem que parte do vão rodoviário foi derrubada, e a NBC geolocalizou imagens de um trecho caído na água. Em 19 nov, mísseis Neptune atingiram a parte ferroviária, segundo Kiev. Moscou confirma dano, sem vítimas; a pista segue totalmente fechada e os trens voltaram a circular, segundo autoridades russas. O Kremlin promete reconstruir a ponte, mas o ministro dos Transportes diz que é cedo para falar em prazos. A escala real do estrago não foi verificada de forma independente. Na noite de 17 nov, a Rússia atingiu com mísseis as pontes Norte e Sul de Kiev, e o Serviço de Emergência ucraniano relatou dois mortos em Obolonskyi, no ataque à capital.\n\nArraste para o lado para ver o que cada lado afirma e o que ainda é alegação.",
   "primeiro_comentario": "",
   "hashtags": [
     "#ponteDaCrimeia",
@@ -141,6 +141,18 @@
     {
       "nome": "Kyiv Independent (19 nov)",
       "url": "https://kyivindependent.com/ukrainian-forces-once-more-hit-russias-crimean-bridge-days-after-devastating-strike/"
+    },
+    {
+      "nome": "TASS (18 nov)",
+      "url": "https://tass.com/politics/2220211"
+    },
+    {
+      "nome": "Caucasian Knot (Kommersant)",
+      "url": "https://www.eng.kavkaz-uzel.eu/articles/80319"
+    },
+    {
+      "nome": "APA (trens)",
+      "url": "https://en.apa.az/cis-countries/train-services-fully-restored-on-crimean-bridge-official-537686"
     }
   ],
   "busca_imagens": [
@@ -191,7 +203,7 @@
     }
   ],
   "agendamento": {
-    "data_hora": "2026-11-21T06:01:00-03:00",
+    "data_hora": "2026-12-03T06:01:00-03:00",
     "slot": "06:01"
   },
   "reel": {
