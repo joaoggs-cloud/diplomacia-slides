@@ -1,7 +1,7 @@
 {
   "slug": "2026-11-24-pontes-de-kiev-misseis-polonia",
   "titulo_interno": "Ataque russo a pontes de Kiev e objetos na Polônia",
-  "status": "aprovado_manual",
+  "status": "descartado",
   "estilo": "clean",
   "pilar": "conflito_atual",
   "categoria": "Conflito · Ucrânia e Polônia",
@@ -286,5 +286,6 @@
       "arquivo": "imagens/img10.jpg",
       "query": "File:2025 NATO Secretary General Mark Rutte in 2025 (cropped).jpg"
     }
-  ]
+  ],
+  "motivo_descarte": "não publicado a tempo; desatualizado (29 nov)"
 }

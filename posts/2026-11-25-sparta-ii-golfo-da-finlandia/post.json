@@ -1,7 +1,7 @@
 {
   "slug": "2026-11-25-sparta-ii-golfo-da-finlandia",
   "titulo_interno": "Sparta II, cargueiro russo atingido por drones no Golfo da Finlândia",
-  "status": "aprovado_manual",
+  "status": "agendado",
   "estilo": "clean",
   "pilar": "conflito_atual",
   "categoria": "Conflito · Golfo da Finlândia",
@@ -300,5 +300,13 @@
       "arquivo": "imagens/img10.jpg",
       "query": "File:351st ARS, Finnish AF conduct AR mission (7022742).jpg"
     }
-  ]
+  ],
+  "metricool": {
+    "id": 446931216,
+    "uuid": "-4357446029478312611",
+    "reel": {
+      "id": 446931309,
+      "uuid": "5022024457621029958"
+    }
+  }
 }

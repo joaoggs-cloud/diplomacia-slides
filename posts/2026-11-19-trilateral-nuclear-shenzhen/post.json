@@ -1,7 +1,7 @@
 {
   "slug": "2026-11-19-trilateral-nuclear-shenzhen",
   "titulo_interno": "Trilateral Trump-Xi-Putin em Shenzhen: o que está em jogo no controle de armas nucleares",
-  "status": "aprovado_manual",
+  "status": "descartado",
   "estilo": "clean",
   "pilar": "diplomacia",
   "categoria": "Diplomacia · Armas nucleares",
@@ -328,5 +328,6 @@
   ],
   "metricool": {
     "observacao": "Publicação manual pelo João (limite da conta Metricool); sem rascunho no Metricool."
-  }
+  },
+  "motivo_descarte": "não publicado a tempo; desatualizado (29 nov)"
 }
