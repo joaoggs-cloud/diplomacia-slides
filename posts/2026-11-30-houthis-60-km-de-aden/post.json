@@ -1,7 +1,7 @@
 {
   "slug": "2026-11-30-houthis-60-km-de-aden",
   "titulo_interno": "Houthis a cerca de 60 km de Áden",
-  "status": "aprovado_manual",
+  "status": "agendado",
   "estilo": "clean",
   "pilar": "conflito_atual",
   "categoria": "Conflito · Iêmen",
@@ -355,5 +355,13 @@
       "query": "File:Al Hudaydah Market, Yemen (11042765095).jpg",
       "credito_custom": "Foto de arquivo: Hodeidah · R. Waddington · CC BY-SA 2.0"
     }
-  ]
+  ],
+  "metricool": {
+    "id": 446905259,
+    "uuid": "6486429815698441477",
+    "reel": {
+      "id": 446905477,
+      "uuid": "1122458393534745889"
+    }
+  }
 }

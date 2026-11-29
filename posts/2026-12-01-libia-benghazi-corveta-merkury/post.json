@@ -1,7 +1,7 @@
 {
   "slug": "2026-12-01-libia-benghazi-corveta-merkury",
   "titulo_interno": "Corveta russa Merkury atingida em Benghazi, na Líbia",
-  "status": "aprovado_manual",
+  "status": "agendado",
   "estilo": "clean",
   "pilar": "conflito_atual",
   "categoria": "Conflito · Líbia",
@@ -270,5 +270,9 @@
       "query": "File:Volodymyr Zelenskyy and Giorgia Meloni Discussed Strengthening Ukraine’s Air Defense. (54263985502).jpg",
       "credito_custom": "Arquivo: Zelensky e Meloni, 2025 · Pres. da Ucrânia · CC0"
     }
-  ]
+  ],
+  "metricool": {
+    "id": 446905784,
+    "uuid": "-8841396910332559160"
+  }
 }

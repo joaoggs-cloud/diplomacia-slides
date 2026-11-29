@@ -1,7 +1,7 @@
 {
   "slug": "2026-11-29-kuwait-italianos-mortos-ormuz",
   "titulo_interno": "Italianos mortos no Kuwait e minas em Ormuz",
-  "status": "aprovado_manual",
+  "status": "agendado",
   "estilo": "clean",
   "pilar": "conflito_atual",
   "categoria": "Conflito · Golfo",
@@ -253,5 +253,9 @@
       "arquivo": "imagens/img08.jpg",
       "query": "File:Skyguard radar of Malaysian Army in display in AKM Pahang 2022.jpg"
     }
-  ]
+  ],
+  "metricool": {
+    "id": 446905930,
+    "uuid": "-4227407033970376414"
+  }
 }
