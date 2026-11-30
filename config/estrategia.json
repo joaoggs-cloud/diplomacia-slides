@@ -102,6 +102,10 @@
     {
       "data": "2026-11-23",
       "motivo": "Análise semanal: 28 posts medidos, alcance médio 6,5 (4 posts de 16 a 20/11: 8,0; amostra pequena), 21 seguidores, sem ganho; 1 salvamento e 1 compartilhamento no total. Frequência 7/sem (mínima), horário fixo 06:01 e fase mantidos; Metricool sem dados de melhor horário (tudo zero). Pesos de pilares NÃO alterados: sugestão automática (+9 pts conflito_atual) vem de alcance 5 a 9 e 0 salvos, ruído. Nenhum Reel apareceu nos dados (IGRE vazio), nem o Reel do Sudão de 20/11; a confirmar com o João. Posts Donbas (17/11), Taiwan (18/11) e Sudão (20/11) marcados publicado; Gripen (16/11), Shenzhen (19/11), Ponte da Crimeia (21/11) e Shenzhen resultado (22/11) aprovados manualmente não aparecem nos dados do Metricool."
+    },
+    {
+      "data": "2026-11-30",
+      "motivo": "Análise semanal: sem mudanças. Nenhum post publicado na semana (último: Sudão, 20/11): agendamentos no Metricool falham com 'You have reached your Metricool account limit' (o de hoje, Iêmen 06:01, falhou) e a postagem manual parou. Seguidores 21, alcance da conta 0 de 24 a 28/11 (40 na semana de 16 a 22/11, 47 na de 9 a 15/11). Sem dados para ajustar: frequência 7/semana (mínima), horário fixo 06:01, fase e pesos_pilares mantidos (sugestão automática +pts conflito_atual é ruído). Recomendação ao João: resolver o limite/plano do Metricool ou manter postagem manual diária."
     }
   ],
   "frequencia_minima": 7,
