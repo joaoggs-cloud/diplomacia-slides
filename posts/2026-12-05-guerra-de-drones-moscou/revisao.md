@@ -1,3 +1,5 @@
+# APROVADO (coordenador, rodada 2, 1 dez): correções 1–6 aplicadas; créditos encurtados; slides relidos.
+
 REPROVADO
 
 # Revisão — 2026-12-05-guerra-de-drones-moscou (revisor, 1 dez 2026, noite)
