@@ -1,0 +1,209 @@
+{
+  "slug": "2026-12-05-guerra-de-drones-moscou",
+  "titulo_interno": "Guerra de drones chega a Moscou: 1.246 drones em uma noite (alegação russa)",
+  "status": "rascunho",
+  "estilo": "clean",
+  "pilar": "conflito_atual",
+  "categoria": "Tecnologia militar · Rússia",
+  "gancho_tipo": "numero",
+  "usar_hashtags_base": true,
+  "capa": {
+    "imagem": "img01",
+    "titulo_html": "<span class=\"hl\">1.246 drones</span> em uma só noite. É o que a Rússia diz ter derrubado",
+    "gancho": "Os números são de Moscou, e nenhum foi verificado de forma independente.",
+    "credito": "Foto de arquivo: Kremlin e Moscou · Wikimedia Commons",
+    "foco": "50% 50%"
+  },
+  "slides": [
+    {
+      "imagem": "img02",
+      "texto_html": "Em 28 nov, o Ministério da Defesa da Rússia disse que suas defesas derrubaram <strong>1.246 drones ucranianos</strong> durante a noite. Moscou não informou quantos foram lançados nem quantos atingiram alvos, e não há verificação independente.",
+      "foco": "50% 50%"
+    },
+    {
+      "imagem": "img03",
+      "texto_html": "O prefeito de Moscou, Serguei Sobianin, disse que <strong>mais de 400 drones</strong> foram lançados contra a capital nessa noite, e que 123 foram abatidos na aproximação da cidade.",
+      "foco": "50% 50%"
+    },
+    {
+      "imagem": "img04",
+      "texto_html": "Na noite seguinte, Moscou alegou <strong>1.017 drones interceptados</strong> sobre 19 regiões russas e a Crimeia ocupada. Sobianin falou em 542 drones rumo à região de Moscou, com 105 abatidos na aproximação. São noites diferentes, com contagens diferentes.",
+      "foco": "50% 50%"
+    },
+    {
+      "imagem": "img05",
+      "texto_html": "Na madrugada de 1º dez, o ministério russo alegou <strong>408 drones de asa fixa</strong> derrubados. O governador de Leningrado disse que 51 foram abatidos na região, e o aeroporto de Pulkovo, em São Petersburgo, parou voos por cerca de quatro horas.",
+      "foco": "50% 50%"
+    },
+    {
+      "imagem": "img06",
+      "texto_html": "Uma análise da Reuters, com dados da agência de aviação russa Rosaviatsiya, contou <strong>quase 280 restrições</strong> a operações em pelo menos um dos três grandes aeroportos de Moscou desde o início do ano. Ficaram mais frequentes depois de julho.",
+      "foco": "50% 50%"
+    },
+    {
+      "imagem": "img07",
+      "texto_html": "Segundo a Reuters, pousos e decolagens em Sheremetyevo, Vnukovo e Domodedovo caíram <strong>3,6% em 11 meses</strong> frente a 2025, com agosto no pior nível (-6%). O ministério russo não citou os ataques entre as causas; a Reuters aponta a coincidência no tempo. A Aeroflot também reporta queda mensal de passageiros desde junho.",
+      "foco": "50% 50%"
+    },
+    {
+      "imagem": "img08",
+      "texto_html": "O outro lado também está sob ataque. A Rússia lança drones contra a Ucrânia, e a Força Aérea ucraniana divulga seus próprios balanços. Kiev não confirmou o volume nem os alvos citados por Moscou, e as duas versões seguem sem verificação independente.",
+      "foco": "50% 50%"
+    },
+    {
+      "imagem": "img01",
+      "texto_html": "O que se sabe: Moscou diz ter derrubado centenas de drones por noite, e os aeroportos da capital fecham com frequência. O que não se sabe: quantos foram lançados, o que atingiram e quanto da queda no tráfego vem dos ataques.",
+      "foco": "50% 50%"
+    }
+  ],
+  "cta": {
+    "titulo": "Envie para quem acompanha a guerra de drones",
+    "subtitulo": "e siga a página para as próximas atualizações"
+  },
+  "legenda": "1.246 drones em uma só noite. É o que o Ministério da Defesa da Rússia diz ter derrubado em 28 nov, sem informar quantos foram lançados nem o que atingiram.\n\nO prefeito de Moscou, Serguei Sobianin, falou em mais de 400 drones contra a capital nessa noite. Na noite seguinte, Moscou alegou 1.017 drones interceptados, e na madrugada de 1º dez, 408, com o aeroporto de Pulkovo, em São Petersburgo, parado por cerca de quatro horas. Uma análise da Reuters contou quase 280 restrições em aeroportos de Moscou desde janeiro, e o tráfego nos três grandes terminais caiu 3,6% em 11 meses; o ministério russo não citou os ataques entre as causas, e a Reuters aponta coincidência no tempo. A Rússia também lança drones contra a Ucrânia. Todos os números de drones são alegações russas, sem verificação independente.\n\nFotos de arquivo, anteriores aos fatos.\n\nArraste para o lado.",
+  "primeiro_comentario": "",
+  "hashtags": [
+    "#drones",
+    "#russia",
+    "#ucrania",
+    "#moscou",
+    "#defesaaerea",
+    "#geopolitica"
+  ],
+  "alt_text": "Carrossel sobre a guerra de drones em Moscou, com fotos de arquivo de Moscou, drones e aeroportos.",
+  "fontes": [
+    {
+      "nome": "Reuters via RTÉ (28 nov)",
+      "url": "https://www.rte.ie/news/ukraine/2026/1128/1600998-ukraine-russia/"
+    },
+    {
+      "nome": "U.S. News (28 nov)",
+      "url": "https://www.usnews.com/news/world/articles/2026-11-28/russia-says-it-downed-1-246-ukrainian-drones-overnight"
+    },
+    {
+      "nome": "DroneXL (Sobianin, 28 nov)",
+      "url": "https://dronexl.co/2026/11/28/russia-claims-1246-ukrainian-drones-moscow-kyiv-infrastructure/"
+    },
+    {
+      "nome": "Ukrainska Pravda (29 nov)",
+      "url": "https://pravda.com.ua/eng/news/2026/11/29/8065174"
+    },
+    {
+      "nome": "Washington Times (AP, 29 nov)",
+      "url": "https://www.washingtontimes.com/news/2026/nov/29/attacks-kill-least-4-ukraine-russia-moscow-says-downed-1000-drones/"
+    },
+    {
+      "nome": "Kyiv Post (1 dez)",
+      "url": "https://www.kyivpost.com/post/91709"
+    },
+    {
+      "nome": "LB.ua (Leningrado, 1 dez)",
+      "url": "https://en.lb.ua/news/2026/12/01/52264_drones_strike_russias_leningrad.html"
+    },
+    {
+      "nome": "Reuters via NST (aeroportos de Moscou, 1 dez)",
+      "url": "https://www.nst.com.my/world/world/2026/12/1590142/escalating-ukrainian-drone-attacks-shrink-traffic-moscow-airports"
+    },
+    {
+      "nome": "Reuters via TVP World",
+      "url": "https://tvpworld.com/96805195/escalating-ukrainian-drone-attacks-shrink-traffic-at-moscow-airports"
+    },
+    {
+      "nome": "Reuters via Internazionale",
+      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/01/escalating-ukrainian-drone-attacks-shrink-traffic-at-moscow-airports"
+    }
+  ],
+  "busca_imagens": [
+    {
+      "id": "img01",
+      "query": "File:Moscow Kremlin from Kamenny bridge.jpg",
+      "alternativas": [
+        "File:Moscow-City skyline.jpg"
+      ]
+    },
+    {
+      "id": "img02",
+      "query": "File:UA military FPV drones 09.jpg",
+      "alternativas": []
+    },
+    {
+      "id": "img03",
+      "query": "File:Moscow-City skyline.jpg",
+      "alternativas": []
+    },
+    {
+      "id": "img04",
+      "query": "File:Remains of Shahed drone in Vinnytsia Oblast, 2024-03-18 (01).jpg",
+      "alternativas": []
+    },
+    {
+      "id": "img05",
+      "query": "Pulkovo Airport terminal",
+      "alternativas": []
+    },
+    {
+      "id": "img06",
+      "query": "File:Sheremetyevo airport, terminal F interior.jpg",
+      "alternativas": []
+    },
+    {
+      "id": "img07",
+      "query": "File:Sheremetyevo airport-terminal 1.jpg",
+      "alternativas": []
+    },
+    {
+      "id": "img08",
+      "query": "File:UA fiber-optic FPV drone 01.webp",
+      "alternativas": []
+    }
+  ],
+  "agendamento": {
+    "data_hora": "2026-12-05T06:01:00-03:00",
+    "slot": "06:01"
+  },
+  "reel": {
+    "gerar": false
+  },
+  "ia_gerado": false,
+  "imagens": [
+    {
+      "titulo": "Moscow Kremlin from Kamenny bridge.jpg",
+      "autor": "Минеева Ю. (Julmin) (retouched by Surendil)",
+      "licenca": "CC BY-SA 1.0",
+      "exige_credito": true,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:Moscow_Kremlin_from_Kamenny_bridge.jpg",
+      "url_download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Moscow_Kremlin_from_Kamenny_bridge.jpg/1920px-Moscow_Kremlin_from_Kamenny_bridge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "largura": 2048,
+      "altura": 1536,
+      "id": "img01",
+      "arquivo": "imagens/img01.jpg",
+      "query": "File:Moscow Kremlin from Kamenny bridge.jpg"
+    },
+    {
+      "titulo": "UA military FPV drones 09.jpg",
+      "autor": "АрміяInform",
+      "licenca": "CC BY 4.0",
+      "exige_credito": true,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:UA_military_FPV_drones_09.jpg",
+      "url_download": "https://upload.wikimedia.org/wikipedia/commons/c/c0/UA_military_FPV_drones_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "largura": 1200,
+      "altura": 900,
+      "id": "img02",
+      "arquivo": "imagens/img02.jpg",
+      "query": "File:UA military FPV drones 09.jpg"
+    },
+    {
+      "titulo": "Moscow-City skyline.jpg",
+      "autor": "MyName (Bradmoscu (talk))",
+      "licenca": "CC BY-SA 3.0",
+      "exige_credito": true,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:Moscow-City_skyline.jpg",
+      "url_download": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Moscow-City_skyline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "largura": 1000,
+      "altura": 647,
+      "id": "img03",
+      "arquivo": "imagens/img03.jpg",
+      "query": "File:Moscow-City skyline.jpg"
+    }
+  ]
+}
