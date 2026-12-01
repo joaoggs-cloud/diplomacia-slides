@@ -204,6 +204,71 @@
       "id": "img03",
       "arquivo": "imagens/img03.jpg",
       "query": "File:Moscow-City skyline.jpg"
+    },
+    {
+      "titulo": "Remains of Shahed drone in Vinnytsia Oblast, 2024-03-18 (01).jpg",
+      "autor": "National Police of Ukraine",
+      "licenca": "CC BY 4.0",
+      "exige_credito": true,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:Remains_of_Shahed_drone_in_Vinnytsia_Oblast,_2024-03-18_(01).jpg",
+      "url_download": "https://upload.wikimedia.org/wikipedia/commons/9/92/Remains_of_Shahed_drone_in_Vinnytsia_Oblast%2C_2024-03-18_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "largura": 1274,
+      "altura": 874,
+      "id": "img04",
+      "arquivo": "imagens/img04.jpg",
+      "query": "File:Remains of Shahed drone in Vinnytsia Oblast, 2024-03-18 (01).jpg"
+    },
+    {
+      "titulo": "Interiors of Pulkovo Airport in Saint Petersburg.jpg",
+      "autor": "Bestalex",
+      "licenca": "CC0",
+      "exige_credito": false,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:Interiors_of_Pulkovo_Airport_in_Saint_Petersburg.jpg",
+      "url_download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Interiors_of_Pulkovo_Airport_in_Saint_Petersburg.jpg/1920px-Interiors_of_Pulkovo_Airport_in_Saint_Petersburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "largura": 3736,
+      "altura": 2840,
+      "id": "img05",
+      "arquivo": "imagens/img05.jpg",
+      "query": "Pulkovo Airport terminal"
+    },
+    {
+      "titulo": "Sheremetyevo airport, terminal F interior.jpg",
+      "autor": "Lukdmi",
+      "licenca": "CC BY-SA 4.0",
+      "exige_credito": true,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:Sheremetyevo_airport,_terminal_F_interior.jpg",
+      "url_download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Sheremetyevo_airport%2C_terminal_F_interior.jpg/1920px-Sheremetyevo_airport%2C_terminal_F_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "largura": 4160,
+      "altura": 3120,
+      "id": "img06",
+      "arquivo": "imagens/img06.jpg",
+      "query": "File:Sheremetyevo airport, terminal F interior.jpg"
+    },
+    {
+      "titulo": "Sheremetyevo airport-terminal 1.jpg",
+      "autor": "Foma at Polish Wikipedia",
+      "licenca": "CC BY-SA 3.0",
+      "exige_credito": true,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:Sheremetyevo_airport-terminal_1.jpg",
+      "url_download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Sheremetyevo_airport-terminal_1.jpg/1920px-Sheremetyevo_airport-terminal_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "largura": 1996,
+      "altura": 1163,
+      "id": "img07",
+      "arquivo": "imagens/img07.jpg",
+      "query": "File:Sheremetyevo airport-terminal 1.jpg"
+    },
+    {
+      "titulo": "UA fiber-optic FPV drone 01.webp",
+      "autor": "АрміяІнформ",
+      "licenca": "CC BY 4.0",
+      "exige_credito": true,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:UA_fiber-optic_FPV_drone_01.webp",
+      "url_download": "https://upload.wikimedia.org/wikipedia/commons/3/3e/UA_fiber-optic_FPV_drone_01.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "largura": 1500,
+      "altura": 936,
+      "id": "img08",
+      "arquivo": "imagens/img08.jpg",
+      "query": "File:UA fiber-optic FPV drone 01.webp"
     }
   ]
 }
