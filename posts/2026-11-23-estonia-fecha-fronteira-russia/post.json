@@ -9,14 +9,14 @@
   "usar_hashtags_base": true,
   "capa": {
     "imagem": "img01",
-    "titulo_html": "<span class=\"hl\">5 passagens fechadas</span> e 8 detidos: por que a Estônia tranca a fronteira com a Rússia nesta terça",
-    "gancho": "O que levou Tallinn a fechar todas as estradas até a Rússia a partir das 7h de 1º dez.",
+    "titulo_html": "<span class=\"hl\">5 passagens fechadas</span> e 8 detidos: por que a Estônia trancou a fronteira com a Rússia",
+    "gancho": "As passagens fecharam na noite de 30 nov, por pelo menos seis meses.",
     "foco": "20% center"
   },
   "slides": [
     {
       "imagem": "img05",
-      "texto_html": "Nesta terça, 1º dez, a partir das 7h, a Estônia fecha as <strong>cinco passagens rodoviárias</strong> com a Rússia: Narva-1, Narva-2, Koidula, Luhamaa e Saatse. O governo decidiu em 20 nov. A suspensão vale por seis meses; ao fim do prazo, decide se prorroga."
+      "texto_html": "Na noite de segunda, 30 nov, às 19h, a Estônia fechou as <strong>cinco passagens rodoviárias</strong> com a Rússia: Narva-1, Narva-2, Koidula, Luhamaa e Saatse. O governo decidiu em 20 nov. A suspensão vale por seis meses; ao fim do prazo, o governo decide se prorroga."
     },
     {
       "imagem": "img03",
@@ -48,7 +48,7 @@
     "titulo": "Envie para quem acompanha a guerra híbrida na Europa",
     "subtitulo": "e fique de olho nos próximos passos da Estônia"
   },
-  "legenda": "A Estônia fecha nesta terça, 1º de dezembro, às 7h, as cinco passagens rodoviárias com a Rússia.\n\nA suspensão vale por seis meses e a ferrovia de carga continua. O motivo é uma tentativa de incêndio criminoso numa fábrica de drones de defesa, a Threod Systems, em 14 nov. Oito moradores da Letônia foram detidos. A Estônia atribui a ordem ao GRU, a inteligência militar russa; Moscou nega envolvimento, e a chancelaria russa fala em \"nova Cortina de Ferro\" e promete resposta, até agora sem medida concreta. A Finlândia já mantém sua fronteira fechada desde 2023.\n\nArraste para o lado para ver o que muda e quem reage.",
+  "legenda": "A Estônia fechou na noite de 30 de novembro as cinco passagens rodoviárias com a Rússia.\n\nA suspensão vale por seis meses e a ferrovia de carga continua. O motivo é uma tentativa de incêndio criminoso numa fábrica de drones de defesa, a Threod Systems, em 14 nov. Oito moradores da Letônia foram detidos. A Estônia atribui a ordem ao GRU, a inteligência militar russa; Moscou nega envolvimento, e a chancelaria russa fala em \"nova Cortina de Ferro\" e promete resposta, até agora sem medida concreta. A Finlândia já mantém sua fronteira fechada desde 2023.\n\nArraste para o lado para ver o que muda e quem reage.",
   "primeiro_comentario": "",
   "hashtags": [
     "#estonia",
@@ -120,6 +120,18 @@
     {
       "nome": "Polícia e Guarda de Fronteira da Estônia",
       "url": "https://www.politsei.ee/en/news/the-road-border-crossings-between-estonia-and-russia-will-be-closed-from-1-december-13972"
+    },
+    {
+      "nome": "RTE (30 nov)",
+      "url": "https://www.rte.ie/news/world/2026/1130/1601108-estonia-closes-border-last-people-cross/"
+    },
+    {
+      "nome": "Euronews (30 nov)",
+      "url": "https://www.euronews.com/2026/11/30/last-people-cross-from-estonia-into-russia-ahead-of-border-closure-after-alleged-sabotage-"
+    },
+    {
+      "nome": "Al Jazeera (30 nov)",
+      "url": "https://www.aljazeera.com/news/2026/11/30/estonia-prepares-to-close-russian-border-crossings-deepening-rift"
     }
   ],
   "busca_imagens": [
@@ -169,7 +181,7 @@
     }
   ],
   "agendamento": {
-    "data_hora": "2026-11-30T12:01:00-03:00",
+    "data_hora": "2026-12-01T12:01:00-03:00",
     "slot": "12:01"
   },
   "reel": {
