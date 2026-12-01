@@ -32,7 +32,7 @@
     },
     {
       "imagem": "img05",
-      "texto_html": "Na madrugada de 1º dez, o ministério russo alegou <strong>408 drones de asa fixa</strong> derrubados. O governador de Leningrado disse que 51 foram abatidos na região, e o aeroporto de Pulkovo, em São Petersburgo, parou voos por cerca de quatro horas.",
+      "texto_html": "Na madrugada de 1º dez, o ministério russo alegou <strong>408 drones de asa fixa</strong> derrubados. O governador de Leningrado disse que 51 foram abatidos na região, e o aeroporto de Pulkovo, em São Petersburgo, parou voos por mais de três horas.",
       "foco": "50% 50%"
     },
     {
@@ -41,18 +41,18 @@
       "foco": "50% 50%"
     },
     {
-      "imagem": "img03",
+      "imagem": "img07",
       "texto_html": "Segundo a Reuters, pousos e decolagens em Sheremetyevo, Vnukovo e Domodedovo caíram <strong>3,6% em 11 meses</strong> frente a 2025. O ministério russo não citou os ataques entre as causas; a Reuters aponta a coincidência no tempo. A Aeroflot reporta queda mensal de passageiros desde junho.",
-      "foco": "50% 50%"
+      "foco": "20% 50%"
     },
     {
       "imagem": "img04",
-      "texto_html": "O outro lado também está sob ataque. A Rússia lança drones contra a Ucrânia, e a Força Aérea ucraniana divulga seus próprios balanços. Kiev não confirmou o volume nem os alvos citados por Moscou, e as duas versões seguem sem verificação independente.",
+      "texto_html": "A Ucrânia também é alvo. Na mesma noite em que Moscou alegou 1.017 interceptações, a Força Aérea ucraniana disse que a Rússia lançou <strong>140 drones</strong> contra o país, com 101 abatidos ou neutralizados. Kiev não confirmou a contagem russa; nenhum balanço tem verificação independente.",
       "foco": "50% 50%"
     },
     {
       "imagem": "img01",
-      "texto_html": "O que se sabe: Moscou diz ter derrubado centenas de drones por noite, e os aeroportos da capital fecham com frequência. O que não se sabe: quantos foram lançados, o que atingiram e quanto da queda no tráfego vem dos ataques.",
+      "texto_html": "O que se sabe: nas três noites citadas, Moscou alegou de 408 a 1.246 drones derrubados, e os aeroportos da capital tiveram quase 280 restrições no ano. Não se sabe quantos foram lançados, o que atingiram nem quanto da queda no tráfego vem dos ataques.",
       "foco": "50% 50%"
     }
   ],
@@ -60,7 +60,7 @@
     "titulo": "Envie para quem acompanha a guerra de drones",
     "subtitulo": "e siga a página para as próximas atualizações"
   },
-  "legenda": "1.246 drones em uma só noite. É o que o Ministério da Defesa da Rússia diz ter derrubado em 28 nov, sem informar quantos foram lançados nem o que atingiram.\n\nO prefeito de Moscou, Serguei Sobianin, falou em mais de 400 drones contra a capital nessa noite. Na noite seguinte, Moscou alegou 1.017 drones interceptados, e na madrugada de 1º dez, 408, com o aeroporto de Pulkovo, em São Petersburgo, parado por cerca de quatro horas. Uma análise da Reuters contou quase 280 restrições em aeroportos de Moscou desde janeiro, e o tráfego nos três grandes terminais caiu 3,6% em 11 meses; o ministério russo não citou os ataques entre as causas, e a Reuters aponta coincidência no tempo. A Rússia também lança drones contra a Ucrânia. Todos os números de drones são alegações russas, sem verificação independente.\n\nFotos de arquivo, anteriores aos fatos.\n\nArraste para o lado.",
+  "legenda": "1.246 drones em uma só noite. É o que o Ministério da Defesa da Rússia diz ter derrubado em 28 nov, sem informar quantos foram lançados nem o que atingiram.\n\nO prefeito de Moscou, Serguei Sobianin, falou em mais de 400 drones contra a capital nessa noite. Na noite seguinte, Moscou alegou 1.017 drones interceptados, e na madrugada de 1º dez, 408, com o aeroporto de Pulkovo, em São Petersburgo, parado por mais de três horas. Uma análise da Reuters contou quase 280 restrições em aeroportos de Moscou desde janeiro, e o tráfego nos três grandes terminais caiu 3,6% em 11 meses; o ministério russo não citou os ataques entre as causas, e a Reuters aponta coincidência no tempo. Na noite para 29 nov, segundo a Força Aérea ucraniana, a Rússia lançou 140 drones contra a Ucrânia. Todos os números de drones são alegações russas, sem verificação independente.\n\nFotos de arquivo, anteriores aos fatos.\n\nArraste para o lado.",
   "primeiro_comentario": "",
   "hashtags": [
     "#drones",
@@ -81,8 +81,8 @@
       "url": "https://www.usnews.com/news/world/articles/2026-11-28/russia-says-it-downed-1-246-ukrainian-drones-overnight"
     },
     {
-      "nome": "DroneXL (Sobianin, 28 nov)",
-      "url": "https://dronexl.co/2026/11/28/russia-claims-1246-ukrainian-drones-moscow-kyiv-infrastructure/"
+      "nome": "Kyiv Post (Sobianin, 28 nov)",
+      "url": "https://www.kyivpost.com/post/91468"
     },
     {
       "nome": "Ukrainska Pravda (29 nov)",
@@ -111,6 +111,14 @@
     {
       "nome": "Reuters via Internazionale",
       "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/01/escalating-ukrainian-drone-attacks-shrink-traffic-at-moscow-airports"
+    },
+    {
+      "nome": "Ukrainska Pravda (Força Aérea, 29 nov)",
+      "url": "https://www.pravda.com.ua/eng/news/2026/11/29/8065177/"
+    },
+    {
+      "nome": "Censor.net (Força Aérea, 29 nov)",
+      "url": "https://censor.net/en/news/4036107/101-out-of-140-enemy-drones-shot-down-air-force"
     }
   ],
   "busca_imagens": [
@@ -123,7 +131,7 @@
     },
     {
       "id": "img02",
-      "query": "File:UA military FPV drones 09.jpg",
+      "query": "File:Ukrainian Liutyi long-range strike drone at MSPO 2026 in Kielce.jpg",
       "alternativas": []
     },
     {
@@ -148,7 +156,12 @@
     },
     {
       "id": "img08",
-      "query": "File:UA fiber-optic FPV drone 01.webp",
+      "query": "File:Antonov An-196 Liutyi in Kouvola.jpg",
+      "alternativas": []
+    },
+    {
+      "id": "img07",
+      "query": "File:Domodedovo International Airport 2021-08 762.jpg",
       "alternativas": []
     }
   ],
@@ -176,18 +189,18 @@
       "credito_custom": "Foto de arquivo: Kremlin, Moscou · Julmin · CC BY-SA 1.0"
     },
     {
-      "titulo": "UA military FPV drones 09.jpg",
-      "autor": "АрміяInform",
+      "titulo": "Ukrainian Liutyi long-range strike drone at MSPO 2026 in Kielce.jpg",
+      "autor": "Krzysztof Popławski",
       "licenca": "CC BY 4.0",
       "exige_credito": true,
-      "url_origem": "https://commons.wikimedia.org/wiki/File:UA_military_FPV_drones_09.jpg",
-      "url_download": "https://upload.wikimedia.org/wikipedia/commons/c/c0/UA_military_FPV_drones_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "largura": 1200,
-      "altura": 900,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:Ukrainian_Liutyi_long-range_strike_drone_at_MSPO_2026_in_Kielce.jpg",
+      "url_download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Ukrainian_Liutyi_long-range_strike_drone_at_MSPO_2026_in_Kielce.jpg/1920px-Ukrainian_Liutyi_long-range_strike_drone_at_MSPO_2026_in_Kielce.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "largura": 7008,
+      "altura": 4672,
       "id": "img02",
       "arquivo": "imagens/img02.jpg",
-      "query": "File:UA military FPV drones 09.jpg",
-      "credito_custom": "Arquivo: drones FPV · ArmyInform · CC BY 4.0"
+      "query": "File:Ukrainian Liutyi long-range strike drone at MSPO 2026 in Kielce.jpg",
+      "credito_custom": "Arquivo: drone ucraniano Liutyi em feira de defesa · Krzysztof Popławski · CC BY 4.0"
     },
     {
       "titulo": "Moscow-City skyline.jpg",
@@ -246,18 +259,32 @@
       "credito_custom": "Foto de arquivo: Sheremetyevo · Lukdmi · CC BY-SA 4.0"
     },
     {
-      "titulo": "UA fiber-optic FPV drone 01.webp",
-      "autor": "АрміяІнформ",
+      "titulo": "Domodedovo International Airport 2021-08 762.jpg",
+      "autor": "Artyom Svetlov",
       "licenca": "CC BY 4.0",
       "exige_credito": true,
-      "url_origem": "https://commons.wikimedia.org/wiki/File:UA_fiber-optic_FPV_drone_01.webp",
-      "url_download": "https://upload.wikimedia.org/wikipedia/commons/3/3e/UA_fiber-optic_FPV_drone_01.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "largura": 1500,
-      "altura": 936,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:Domodedovo_International_Airport_2021-08_762.jpg",
+      "url_download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Domodedovo_International_Airport_2021-08_762.jpg/1920px-Domodedovo_International_Airport_2021-08_762.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "largura": 4608,
+      "altura": 3072,
+      "id": "img07",
+      "arquivo": "imagens/img07.jpg",
+      "query": "File:Domodedovo International Airport 2021-08 762.jpg",
+      "credito_custom": "Foto de arquivo: aeroporto de Domodedovo · Artyom Svetlov · CC BY 4.0"
+    },
+    {
+      "titulo": "Antonov An-196 Liutyi in Kouvola.jpg",
+      "autor": "Police of Finland",
+      "licenca": "Public domain",
+      "exige_credito": false,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:Antonov_An-196_Liutyi_in_Kouvola.jpg",
+      "url_download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Antonov_An-196_Liutyi_in_Kouvola.jpg/1920px-Antonov_An-196_Liutyi_in_Kouvola.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "largura": 2400,
+      "altura": 1864,
       "id": "img08",
       "arquivo": "imagens/img08.jpg",
-      "query": "File:UA fiber-optic FPV drone 01.webp",
-      "credito_custom": "Arquivo: drone FPV · ArmyInform · CC BY 4.0"
+      "query": "File:Antonov An-196 Liutyi in Kouvola.jpg",
+      "credito_custom": "Arquivo: destroços de drone Liutyi na Finlândia · Polícia da Finlândia · domínio público"
     }
   ]
 }
