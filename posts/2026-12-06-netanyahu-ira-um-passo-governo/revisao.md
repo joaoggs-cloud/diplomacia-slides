@@ -1,3 +1,5 @@
+# APROVADO (coordenador, rodada 2, 2 dez): correções aplicadas; slides relidos. Reconferir prazo de Eisenkot na noite de 5 dez.
+
 REPROVADO
 
 Revisão de 2 dez 2026 (noite). Post de dom 6 dez, 06:01. Rodada 1.
