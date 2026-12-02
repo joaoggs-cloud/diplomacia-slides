@@ -1,0 +1,237 @@
+{
+  "slug": "2026-12-06-netanyahu-ira-um-passo-governo",
+  "titulo_interno": "Israel 'a um passo' de atacar o Irã, segundo a AP; Trump pede governo definido antes",
+  "status": "rascunho",
+  "estilo": "clean",
+  "pilar": "diplomacia",
+  "categoria": "Diplomacia · Israel e Irã",
+  "gancho_tipo": "contradicao",
+  "usar_hashtags_base": true,
+  "capa": {
+    "imagem": "img01",
+    "titulo_html": "Israel estava <span class=\"hl\">\"a um passo\"</span> de atacar o Irã, segundo a AP. O freio seria um governo que ainda não existe",
+    "gancho": "O relato vem de fontes anônimas, e o gabinete de Netanyahu nega.",
+    "credito": "Foto de arquivo: Knesset, Jerusalém",
+    "foco": "50% 50%"
+  },
+  "slides": [
+    {
+      "imagem": "img02",
+      "texto_html": "Em 30 nov, a AP relatou, citando autoridades de dois países do Oriente Médio não identificadas, que Netanyahu pediu aval dos EUA para atacar o Irã e recuou após ser desencorajado. O gabinete dele negou e chamou o relato de <strong>\"fake news\"</strong>.",
+      "foco": "50% 50%"
+    },
+    {
+      "imagem": "img05",
+      "texto_html": "Um responsável de segurança regional disse à AP que Israel estava <strong>\"a um passo\"</strong> de atacar. Netanyahu teria dito que agiria sozinho, mas pediu ajuda dos EUA contra uma retaliação iraniana. Tudo isso é versão de fontes anônimas, negada pelo gabinete.",
+      "foco": "50% 50%"
+    },
+    {
+      "imagem": "img04",
+      "texto_html": "Ao Axios, em 30 nov, Trump disse que não deu sinal verde e que Israel não deve atacar sem governo definido: <strong>\"É preciso descobrir quem é o governo antes de partir para um ataque contra o Irã\"</strong>.",
+      "foco": "50% 50%"
+    },
+    {
+      "imagem": "img03",
+      "texto_html": "Segundo o Axios, os EUA seguem sem aprovar o ataque israelense, mas mandaram o Comando Central (CENTCOM) manter-se pronto para retomar operações de grande escala contra o Irã. A CNN já havia citado, em outubro, capacidade de agir em 96 horas após uma ordem.",
+      "foco": "50% 50%"
+    },
+    {
+      "imagem": "img02",
+      "texto_html": "A guerra com o Irã chega ao nono mês sem acordo, segundo a CBS. Em 1º dez, Trump disse que os EUA não precisam de um acordo de paz. O bloqueio naval americano aos portos iranianos continua.",
+      "foco": "50% 50%"
+    },
+    {
+      "imagem": "img04",
+      "texto_html": "O freio é político. Na eleição de 27 out, o bloco de Netanyahu fez 53 das 120 cadeiras e o de Gadi Eisenkot, 48; o mínimo é 61. Eisenkot tem até <strong>6 dez</strong> para comunicar ao presidente Herzog que formou governo.",
+      "foco": "50% 50%"
+    },
+    {
+      "imagem": "img03",
+      "texto_html": "Um novo ataque reacenderia uma guerra que, segundo a AP, desestabilizou a região, elevou os preços de energia e é impopular nos EUA. O petróleo Brent ficou perto de <strong>US$ 95</strong> em 1 e 2 dez, após novos ataques a navios em Ormuz.",
+      "foco": "50% 50%"
+    },
+    {
+      "imagem": "img01",
+      "texto_html": "O que se sabe: Trump disse que Israel não deve atacar sem governo definido, e o prazo de Eisenkot vence em 6 dez. O que não se sabe: se Israel decidiu atacar. A AP diz que sim, com fontes anônimas; o gabinete nega.",
+      "foco": "50% 50%"
+    }
+  ],
+  "cta": {
+    "titulo": "Envie para quem acompanha o Oriente Médio",
+    "subtitulo": "e siga a página para as próximas atualizações"
+  },
+  "legenda": "Israel estava \"a um passo\" de atacar o Irã, segundo a AP, que cita autoridades de dois países do Oriente Médio sem identificá-las. O gabinete de Netanyahu negou o relato e o chamou de \"fake news\".\n\nEm 30 nov, a AP relatou que Netanyahu pediu aval dos EUA e recuou após ser desencorajado. No mesmo dia, Trump disse ao Axios que Israel não deve atacar antes de ter um governo definido. O Axios também informou que o CENTCOM segue pronto para retomar operações de grande escala. O pano de fundo é político: Netanyahu perdeu a maioria na eleição de 27 out, e Gadi Eisenkot tem até 6 dez para comunicar ao presidente que formou governo, prazo prorrogável por duas semanas. A guerra com o Irã chega ao nono mês sem acordo, e o Brent ficou perto de US$ 95 em 1 e 2 dez.\n\nFotos de arquivo, anteriores aos fatos.\n\nArraste para o lado.",
+  "primeiro_comentario": "",
+  "hashtags": [
+    "#israel",
+    "#ira",
+    "#netanyahu",
+    "#oriente medio",
+    "#diplomacia",
+    "#geopolitica"
+  ],
+  "alt_text": "Carrossel sobre o relato da AP de que Israel esteve perto de atacar o Irã e o pedido de Trump por um governo definido, com fotos de arquivo do Knesset, caça F-35I e Estreito de Ormuz.",
+  "fontes": [
+    {
+      "nome": "AP via KSAT (30 nov)",
+      "url": "https://www.ksat.com/news/world/2026/11/30/netanyahu-backed-off-from-striking-iran-this-week-after-failing-to-get-us-support-officials-say/"
+    },
+    {
+      "nome": "Times of Israel (relato da AP)",
+      "url": "https://www.timesofisrael.com/netanyahu-backed-off-from-striking-iran-this-week-after-us-objected-officials-say"
+    },
+    {
+      "nome": "Washington Times (1 dez)",
+      "url": "https://www.washingtontimes.com/news/2026/dec/1/netanyahu-retreated-striking-iran-failing-get-us-support-officials/"
+    },
+    {
+      "nome": "Jewish Feed (negação do gabinete)",
+      "url": "https://www.jfeed.com/news-israel/netanyahu-sought-us-approval-iran-strike-ap"
+    },
+    {
+      "nome": "Axios (Trump, 30 nov)",
+      "url": "https://www.axios.com/2026/11/30/trump-netanyahu-iran-strikes-new-government"
+    },
+    {
+      "nome": "Times of Israel (Trump)",
+      "url": "https://www.timesofisrael.com/trump-says-he-doesnt-support-an-israeli-strike-on-iran-until-new-government-in-place/"
+    },
+    {
+      "nome": "CNN (26 out)",
+      "url": "https://edition.cnn.com/2026/10/26/politics/us-iran-strike-plans-trump"
+    },
+    {
+      "nome": "CBS News (ao vivo)",
+      "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/"
+    },
+    {
+      "nome": "Al Jazeera (Eisenkot, 1 dez)",
+      "url": "https://aljazeera.com/news/2026/12/1/israels-eisenkot-reaches-coalition-deal-with-naftali-bennett-yair-lapid"
+    },
+    {
+      "nome": "Al Jazeera (resultado, 4 nov)",
+      "url": "https://www.aljazeera.com/news/2026/11/4/israel-vote-results-confirmed-as-election-commission-rejects-fraud-claims"
+    },
+    {
+      "nome": "Jerusalem Post (1 dez)",
+      "url": "https://www.jpost.com/israel-election-2026/2026-12-01/live-updates-916679"
+    },
+    {
+      "nome": "Oilprice (Brent)",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Brent-Tops-96-as-Iran-Reports-Two-More-Tanker-Mine-Strikes.html"
+    },
+    {
+      "nome": "Arab News (petróleo)",
+      "url": "https://www.arabnews.com/energy/oil-prices-extend-gains-on-shipping-attacks-in-strait-of-hormuz-3014855"
+    }
+  ],
+  "busca_imagens": [
+    {
+      "id": "img01",
+      "query": "File:Knesset Israeli Parliament Building (41404895850).jpg",
+      "alternativas": [
+        "File:Knesset in Jerusalem Israel.jpg"
+      ]
+    },
+    {
+      "id": "img02",
+      "query": "File:IAF-F-35I-and-F-16I.jpg",
+      "alternativas": []
+    },
+    {
+      "id": "img03",
+      "query": "File:CVN 69 transits the Strait of Hormuz (28465403076).jpg",
+      "alternativas": []
+    },
+    {
+      "id": "img04",
+      "query": "File:Knesset Hall.JPG",
+      "alternativas": []
+    },
+    {
+      "id": "img05",
+      "query": "File:PikiWiki Israel 32122 Nevatim Airbase.JPG",
+      "alternativas": []
+    }
+  ],
+  "agendamento": {
+    "data_hora": "2026-12-06T06:01:00-03:00",
+    "slot": "06:01"
+  },
+  "reel": {
+    "gerar": false
+  },
+  "ia_gerado": false,
+  "imagens": [
+    {
+      "titulo": "Knesset Israeli Parliament Building (41404895850).jpg",
+      "autor": "Gary Todd from Xinzheng, China",
+      "licenca": "CC0",
+      "exige_credito": false,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:Knesset_Israeli_Parliament_Building_(41404895850).jpg",
+      "url_download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Knesset_Israeli_Parliament_Building_%2841404895850%29.jpg/1920px-Knesset_Israeli_Parliament_Building_%2841404895850%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "largura": 6000,
+      "altura": 4000,
+      "id": "img01",
+      "arquivo": "imagens/img01.jpg",
+      "query": "File:Knesset Israeli Parliament Building (41404895850).jpg",
+      "credito_custom": "Foto de arquivo: Knesset · G. Todd · CC0"
+    },
+    {
+      "titulo": "IAF-F-35I-and-F-16I.jpg",
+      "autor": "Major Ofer, Israeli Air Force רס\"ן עופר, חיל האוויר הישראלי",
+      "licenca": "CC BY 4.0",
+      "exige_credito": true,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:IAF-F-35I-and-F-16I.jpg",
+      "url_download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/IAF-F-35I-and-F-16I.jpg/1920px-IAF-F-35I-and-F-16I.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "largura": 6316,
+      "altura": 4214,
+      "id": "img02",
+      "arquivo": "imagens/img02.jpg",
+      "query": "File:IAF-F-35I-and-F-16I.jpg",
+      "credito_custom": "Arquivo: F-35I · Força Aérea de Israel · CC BY 4.0"
+    },
+    {
+      "titulo": "CVN 69 transits the Strait of Hormuz (28465403076).jpg",
+      "autor": "Official U.S. Navy Page from United States of America\n\nMass Communicatin Specialist 3rd/U.S. Navy Photo",
+      "licenca": "Public domain",
+      "exige_credito": false,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:CVN_69_transits_the_Strait_of_Hormuz_(28465403076).jpg",
+      "url_download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/CVN_69_transits_the_Strait_of_Hormuz_%2828465403076%29.jpg/1920px-CVN_69_transits_the_Strait_of_Hormuz_%2828465403076%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "largura": 4633,
+      "altura": 2850,
+      "id": "img03",
+      "arquivo": "imagens/img03.jpg",
+      "query": "File:CVN 69 transits the Strait of Hormuz (28465403076).jpg",
+      "credito_custom": "Arquivo: Ormuz · Marinha dos EUA · domínio público"
+    },
+    {
+      "titulo": "Knesset Hall.JPG",
+      "autor": "he:משתמש:בית השלום",
+      "licenca": "Attribution",
+      "exige_credito": true,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:Knesset_Hall.JPG",
+      "url_download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Knesset_Hall.JPG/1920px-Knesset_Hall.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "largura": 2816,
+      "altura": 2112,
+      "id": "img04",
+      "arquivo": "imagens/img04.jpg",
+      "query": "File:Knesset Hall.JPG",
+      "credito_custom": "Foto de arquivo: plenário do Knesset · Beit HaShalom"
+    },
+    {
+      "titulo": "PikiWiki Israel 32122 Nevatim Airbase.JPG",
+      "autor": "Dr. Avishai  Teicher",
+      "licenca": "CC BY 2.5",
+      "exige_credito": true,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_32122_Nevatim_Airbase.JPG",
+      "url_download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/PikiWiki_Israel_32122_Nevatim_Airbase.JPG/1920px-PikiWiki_Israel_32122_Nevatim_Airbase.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "largura": 4608,
+      "altura": 3456,
+      "id": "img05",
+      "arquivo": "imagens/img05.jpg",
+      "query": "File:PikiWiki Israel 32122 Nevatim Airbase.JPG",
+      "credito_custom": "Arquivo: modelo de F-35I · A. Teicher · CC BY 2.5"
+    }
+  ]
+}
