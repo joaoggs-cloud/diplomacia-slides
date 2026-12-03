@@ -1,7 +1,7 @@
 {
   "slug": "2026-11-21-ponte-da-crimeia",
   "titulo_interno": "Ponte da Crimeia: o ataque de 17 nov",
-  "status": "agendado",
+  "status": "publicado",
   "estilo": "clean",
   "pilar": "conflito_atual",
   "categoria": "Conflito · Crimeia",
@@ -331,6 +331,7 @@
   ],
   "metricool": {
     "id": 446930988,
-    "uuid": "6041004282506333227"
+    "uuid": "6041004282506333227",
+    "url": "https://www.instagram.com/p/DgexITToWtt/"
   }
 }
