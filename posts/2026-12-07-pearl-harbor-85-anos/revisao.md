@@ -1,3 +1,5 @@
+# APROVADO (coordenador, rodada 2, 3 dez): correções 1–9 aplicadas; slides e cenas relidos.
+
 REPROVADO
 
 # Revisão: Pearl Harbor, 85 anos (seg 7 dez 2026, 06:01; Reel 19:01)
