@@ -1,0 +1,342 @@
+{
+  "slug": "2026-12-07-pearl-harbor-85-anos",
+  "titulo_interno": "Pearl Harbor, 85 anos: 353 aviões, menos de duas horas e uma guerra que ficou mundial",
+  "status": "rascunho",
+  "estilo": "clean",
+  "pilar": "guerra_historica",
+  "categoria": "História militar · Pacífico, 1941",
+  "gancho_tipo": "numero",
+  "usar_hashtags_base": true,
+  "capa": {
+    "imagem": "img01",
+    "titulo_html": "Pearl Harbor, 85 anos: <span class=\"hl\">353 aviões</span>, menos de duas horas e uma guerra que ficou mundial",
+    "gancho": "Do ataque de 7 dez 1941 às declarações de guerra, foram quatro dias.",
+    "credito": "Arquivo: USS Arizona em chamas · Marinha dos EUA",
+    "foco": "50% 40%"
+  },
+  "slides": [
+    {
+      "imagem": "img02",
+      "texto_html": "Desde 26 jul 1941, quando o Japão avançou sobre o sul da Indochina, os bens japoneses estavam congelados nos EUA, o que travou a compra de petróleo americano. Era a pressão econômica sobre Tóquio meses antes de Pearl Harbor.",
+      "foco": "50% 50%"
+    },
+    {
+      "imagem": "img03",
+      "texto_html": "O ataque começou às 7h55 de 7 dez 1941, horário do Havaí. Seis porta-aviões japoneses lançaram <strong>353 aviões</strong>, em duas ondas, contra a base americana de Pearl Harbor.",
+      "foco": "50% 75%"
+    },
+    {
+      "imagem": "img04",
+      "texto_html": "Os oito encouraçados da Frota do Pacífico presentes na base foram atingidos. Tudo isso em menos de duas horas.",
+      "foco": "50% 50%"
+    },
+    {
+      "imagem": "img05",
+      "texto_html": "Um único navio, o encouraçado USS Arizona, perdeu <strong>1.177 tripulantes</strong>. É um número que os EUA lembram até hoje.",
+      "foco": "50% 50%"
+    },
+    {
+      "imagem": "img06",
+      "texto_html": "No total, morreram <strong>2.403 americanos</strong>: 2.008 da Marinha, 218 do Exército, 109 dos Fuzileiros e 68 civis. Outros 1.178 ficaram feridos.",
+      "foco": "50% 50%"
+    },
+    {
+      "imagem": "img07",
+      "texto_html": "Nenhum porta-aviões americano estava no porto. O Saratoga estava em San Diego e o Enterprise, no mar. Os dois escaparam do ataque.",
+      "foco": "50% 50%"
+    },
+    {
+      "imagem": "img09",
+      "texto_html": "Em 8 dez, Roosevelt falou ao Congresso e chamou 7 dez de <strong>\"uma data que viverá na infâmia\"</strong>. O Congresso declarou guerra ao Japão, com um único voto contrário, o da deputada Jeannette Rankin.",
+      "foco": "50% 50%"
+    },
+    {
+      "imagem": "img01",
+      "texto_html": "Em 11 dez, Alemanha e Itália declararam guerra aos EUA, e o Congresso respondeu na mesma data. A guerra no Pacífico e a da Europa passavam a ser uma só.",
+      "foco": "50% 30%"
+    }
+  ],
+  "cta": {
+    "titulo": "Envie para quem gosta de história militar",
+    "subtitulo": "e siga a página para as próximas efemérides"
+  },
+  "legenda": "Há 85 anos, em 7 dez 1941, 353 aviões japoneses atacaram a base americana de Pearl Harbor, no Havaí, em menos de duas horas.\n\nO ataque começou às 7h55, horário local, com aviões de seis porta-aviões lançados em duas ondas. Morreram 2.403 americanos, entre eles 1.177 tripulantes do encouraçado USS Arizona, e os oito encouraçados da Frota do Pacífico presentes na base foram atingidos. Nenhum porta-aviões americano estava no porto. Meses antes, em 26 jul, os EUA tinham congelado os bens japoneses, depois do avanço do Japão sobre o sul da Indochina, o que travou a compra de petróleo americano. Em 8 dez, Roosevelt falou em \"uma data que viverá na infâmia\" e o Congresso declarou guerra ao Japão. Em 11 dez, Alemanha e Itália declararam guerra aos EUA.\n\nFotos históricas em preto e branco, de domínio público.\n\nArraste para o lado.",
+  "primeiro_comentario": "",
+  "hashtags": [
+    "#pearlharbor",
+    "#segundaguerramundial",
+    "#historiamilitar",
+    "#1941",
+    "#guerradopacifico",
+    "#historia"
+  ],
+  "alt_text": "Carrossel sobre os 85 anos do ataque a Pearl Harbor, com fotos históricas em preto e branco do USS Arizona em chamas, aviões japoneses, a fila dos encouraçados e Roosevelt assinando a declaração de guerra.",
+  "fontes": [
+    {
+      "nome": "Naval History and Heritage Command",
+      "url": "https://history.navy.mil/pearlharbor"
+    },
+    {
+      "nome": "Britannica, Pearl Harbor attack",
+      "url": "https://www.britannica.com/event/Pearl-Harbor-attack/The-attack"
+    },
+    {
+      "nome": "National WWII Museum, Pearl Harbor Fact Sheet",
+      "url": "https://www.nationalww2museum.org/sites/default/files/2026-10/Pearl%20Harbor%20Fact%20Sheet.pdf"
+    },
+    {
+      "nome": "AUSA, 2.403 Americans killed",
+      "url": "https://ausa.org/articles/pearl-harbor-attack-75-years-ago-2403-americans-killed"
+    },
+    {
+      "nome": "National Park Service",
+      "url": "https://www.nps.gov/perl/learn/historyculture/people.htm"
+    },
+    {
+      "nome": "Defense Media Network, Pearl Harbor: The Attack",
+      "url": "https://defensemedianetwork.com/stories/pearl-harbor-the-attack/4"
+    },
+    {
+      "nome": "National WWII Museum, The Path to Pearl Harbor",
+      "url": "https://www.nationalww2museum.org/war/articles/path-pearl-harbor"
+    },
+    {
+      "nome": "History.com, US freezes Japanese assets",
+      "url": "https://www.history.com/this-day-in-history/july-26/united-states-freezes-japanese-assets"
+    },
+    {
+      "nome": "National Archives, discurso de Roosevelt",
+      "url": "https://www.archives.gov/milestone-documents/joint-address-to-congress-declaration-of-war-against-japan"
+    },
+    {
+      "nome": "Câmara dos EUA, Declaration of War against Japan",
+      "url": "https://history.house.gov/Historical-Highlights/1901-1950/The-Declaration-of-War-against-Japan/"
+    },
+    {
+      "nome": "Departamento de Estado, FRUS 1941",
+      "url": "https://history.state.gov/historicaldocuments/frus1941v01/d586"
+    },
+    {
+      "nome": "National Archives, Day of Infamy",
+      "url": "https://www.archives.gov/legislative/features/day-of-infamy"
+    }
+  ],
+  "busca_imagens": [
+    {
+      "id": "img01",
+      "query": "File:Pearl Harbor Attack, 7 December 1941 - 80-G-19942.jpg",
+      "alternativas": [],
+      "pb": true
+    },
+    {
+      "id": "img02",
+      "query": "File:Japanese plane leaves Shokaku-Pearl Harbor.jpg",
+      "alternativas": [],
+      "pb": true
+    },
+    {
+      "id": "img03",
+      "query": "File:Pearl Harbor wide view attack.jpg",
+      "alternativas": [],
+      "pb": true
+    },
+    {
+      "id": "img04",
+      "query": "File:Battleship-row-torpedos.jpg",
+      "alternativas": [],
+      "pb": true
+    },
+    {
+      "id": "img05",
+      "query": "File:Pearl Harbor file2.JPG",
+      "alternativas": [],
+      "pb": true
+    },
+    {
+      "id": "img06",
+      "query": "File:USS Oklahoma (BB-37) capsized at Pearl Harbor (view from aft).jpg",
+      "alternativas": [],
+      "pb": true
+    },
+    {
+      "id": "img07",
+      "query": "File:Pearl Harbor Japanese recon photo of battleship row 80G30551.jpg",
+      "alternativas": [],
+      "pb": true
+    },
+    {
+      "id": "img08",
+      "query": "File:Japanese planes preparing-Pearl Harbor.jpg",
+      "alternativas": [],
+      "pb": true
+    },
+    {
+      "id": "img09",
+      "query": "File:Franklin Roosevelt signing declaration of war against Japan.jpg",
+      "alternativas": [],
+      "pb": true
+    }
+  ],
+  "agendamento": {
+    "data_hora": "2026-12-07T06:01:00-03:00",
+    "slot": "06:01"
+  },
+  "reel": {
+    "gancho": "Pearl Harbor, 85 anos depois",
+    "cenas": [
+      {
+        "imagem": "img02",
+        "texto_html": "7 dez 1941, 7h55 no Havaí: <em>353 aviões</em> japoneses atacam a base americana de Pearl Harbor."
+      },
+      {
+        "imagem": "img05",
+        "texto_html": "Em menos de duas horas, <em>2.403 americanos</em> morrem. Só o encouraçado Arizona perde 1.177 homens."
+      },
+      {
+        "imagem": "img04",
+        "texto_html": "Oito encouraçados são atingidos. Nenhum porta-aviões americano estava no porto."
+      },
+      {
+        "imagem": "img08",
+        "texto_html": "Meses antes, os EUA tinham <em>congelado os bens japoneses</em>, após a ocupação da Indochina."
+      },
+      {
+        "imagem": "img09",
+        "texto_html": "Em 8 dez, Roosevelt fala em <em>\"data que viverá na infâmia\"</em>. O Congresso declara guerra ao Japão."
+      },
+      {
+        "imagem": "img07",
+        "texto_html": "Em 11 dez, Alemanha e Itália declaram guerra aos EUA. O conflito se torna <em>mundial</em>."
+      }
+    ]
+  },
+  "ia_gerado": false,
+  "imagens": [
+    {
+      "titulo": "Pearl Harbor Attack, 7 December 1941 - 80-G-19942.jpg",
+      "autor": "U.S. Navy",
+      "licenca": "Public domain",
+      "exige_credito": false,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:Pearl_Harbor_Attack,_7_December_1941_-_80-G-19942.jpg",
+      "url_download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Pearl_Harbor_Attack%2C_7_December_1941_-_80-G-19942.jpg/1920px-Pearl_Harbor_Attack%2C_7_December_1941_-_80-G-19942.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "largura": 2863,
+      "altura": 2232,
+      "id": "img01",
+      "arquivo": "imagens/img01.jpg",
+      "query": "File:Pearl Harbor Attack, 7 December 1941 - 80-G-19942.jpg",
+      "credito_custom": "Arquivo: USS Arizona em chamas · Marinha dos EUA"
+    },
+    {
+      "titulo": "Japanese plane leaves Shokaku-Pearl Harbor.jpg",
+      "autor": "Official U.S. Navy Photograph, National Archives Collection.",
+      "licenca": "Public domain",
+      "exige_credito": false,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:Japanese_plane_leaves_Shokaku-Pearl_Harbor.jpg",
+      "url_download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Japanese_plane_leaves_Shokaku-Pearl_Harbor.jpg/1920px-Japanese_plane_leaves_Shokaku-Pearl_Harbor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "largura": 5770,
+      "altura": 4607,
+      "id": "img02",
+      "arquivo": "imagens/img02.jpg",
+      "query": "File:Japanese plane leaves Shokaku-Pearl Harbor.jpg",
+      "credito_custom": "Arquivo: avião japonês decola · NARA"
+    },
+    {
+      "titulo": "Pearl Harbor wide view attack.jpg",
+      "autor": "USN",
+      "licenca": "Public domain",
+      "exige_credito": false,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:Pearl_Harbor_wide_view_attack.jpg",
+      "url_download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Pearl_Harbor_wide_view_attack.jpg/1920px-Pearl_Harbor_wide_view_attack.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "largura": 5675,
+      "altura": 3370,
+      "id": "img03",
+      "arquivo": "imagens/img03.jpg",
+      "query": "File:Pearl Harbor wide view attack.jpg",
+      "credito_custom": "Arquivo: ataque a Pearl Harbor · Marinha dos EUA"
+    },
+    {
+      "titulo": "Battleship-row-torpedos.jpg",
+      "autor": "Unknown authorUnknown author",
+      "licenca": "Public domain",
+      "exige_credito": false,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:Battleship-row-torpedos.jpg",
+      "url_download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Battleship-row-torpedos.jpg/1920px-Battleship-row-torpedos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "largura": 5311,
+      "altura": 3732,
+      "id": "img04",
+      "arquivo": "imagens/img04.jpg",
+      "query": "File:Battleship-row-torpedos.jpg",
+      "credito_custom": "Arquivo: Battleship Row · Marinha dos EUA"
+    },
+    {
+      "titulo": "Pearl Harbor file2.JPG",
+      "autor": "Official U.S. Navy photograph NH 97378.",
+      "licenca": "Public domain",
+      "exige_credito": false,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:Pearl_Harbor_file2.JPG",
+      "url_download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Pearl_Harbor_file2.JPG/1920px-Pearl_Harbor_file2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "largura": 2925,
+      "altura": 2352,
+      "id": "img05",
+      "arquivo": "imagens/img05.jpg",
+      "query": "File:Pearl Harbor file2.JPG",
+      "credito_custom": "Arquivo: Arizona e West Virginia · Marinha dos EUA"
+    },
+    {
+      "titulo": "USS Oklahoma (BB-37) capsized at Pearl Harbor (view from aft).jpg",
+      "autor": "Department of the Navy. Fourteenth Naval District.",
+      "licenca": "Public domain",
+      "exige_credito": false,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:USS_Oklahoma_(BB-37)_capsized_at_Pearl_Harbor_(view_from_aft).jpg",
+      "url_download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/USS_Oklahoma_%28BB-37%29_capsized_at_Pearl_Harbor_%28view_from_aft%29.jpg/1920px-USS_Oklahoma_%28BB-37%29_capsized_at_Pearl_Harbor_%28view_from_aft%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "largura": 2921,
+      "altura": 2341,
+      "id": "img06",
+      "arquivo": "imagens/img06.jpg",
+      "query": "File:USS Oklahoma (BB-37) capsized at Pearl Harbor (view from aft).jpg",
+      "credito_custom": "Arquivo: USS Oklahoma emborcado · Marinha dos EUA"
+    },
+    {
+      "titulo": "Pearl Harbor Japanese recon photo of battleship row 80G30551.jpg",
+      "autor": "Unknown authorUnknown author",
+      "licenca": "Public domain",
+      "exige_credito": false,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:Pearl_Harbor_Japanese_recon_photo_of_battleship_row_80G30551.jpg",
+      "url_download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Pearl_Harbor_Japanese_recon_photo_of_battleship_row_80G30551.jpg/1920px-Pearl_Harbor_Japanese_recon_photo_of_battleship_row_80G30551.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "largura": 4657,
+      "altura": 3300,
+      "id": "img07",
+      "arquivo": "imagens/img07.jpg",
+      "query": "File:Pearl Harbor Japanese recon photo of battleship row 80G30551.jpg",
+      "credito_custom": "Arquivo: foto de reconhecimento japonesa · NARA"
+    },
+    {
+      "titulo": "Japanese planes preparing-Pearl Harbor.jpg",
+      "autor": "USN",
+      "licenca": "Public domain",
+      "exige_credito": false,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:Japanese_planes_preparing-Pearl_Harbor.jpg",
+      "url_download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Japanese_planes_preparing-Pearl_Harbor.jpg/1920px-Japanese_planes_preparing-Pearl_Harbor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "largura": 5746,
+      "altura": 4573,
+      "id": "img08",
+      "arquivo": "imagens/img08.jpg",
+      "query": "File:Japanese planes preparing-Pearl Harbor.jpg",
+      "credito_custom": "Arquivo: aviões japoneses · NARA"
+    },
+    {
+      "titulo": "Franklin Roosevelt signing declaration of war against Japan.jpg",
+      "autor": "Abbie Rowe",
+      "licenca": "Public domain",
+      "exige_credito": false,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:Franklin_Roosevelt_signing_declaration_of_war_against_Japan.jpg",
+      "url_download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Franklin_Roosevelt_signing_declaration_of_war_against_Japan.jpg/1920px-Franklin_Roosevelt_signing_declaration_of_war_against_Japan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "largura": 2173,
+      "altura": 2731,
+      "id": "img09",
+      "arquivo": "imagens/img09.jpg",
+      "query": "File:Franklin Roosevelt signing declaration of war against Japan.jpg",
+      "credito_custom": "Arquivo: Roosevelt assina a declaração · NARA"
+    }
+  ]
+}
