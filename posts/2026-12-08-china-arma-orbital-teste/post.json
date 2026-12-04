@@ -9,50 +9,50 @@
   "usar_hashtags_base": true,
   "capa": {
     "imagem": "img01",
-    "titulo_html": "Os EUA admitiram em setembro ter armas em órbita. A China <span class=\"hl\">teria testado</span> a sua em outubro",
-    "gancho": "Os dois lados têm armas no espaço, e nenhum diz o que elas são.",
-    "credito": "Foto de arquivo: Terra vista da órbita",
+    "titulo_html": "Os EUA admitiram em setembro ter armas em órbita. A China <span class=\"hl\">teria testado</span> uma em outubro",
+    "gancho": "Os EUA não dizem quais são as suas. A China diz não ter conhecimento do teste.",
+    "credito": "Foto de arquivo: Terra vista da órbita · NASA",
     "foco": "50% 50%"
   },
   "slides": [
     {
       "imagem": "img02",
-      "texto_html": "Em 1º e 2 dez, a Reuters, com base em fontes anônimas, revelou que a China testou uma arma em órbita baixa, a algumas centenas de quilômetros da Terra, no fim de outubro. Nem Pequim nem Washington divulgaram detalhes do teste.",
+      "texto_html": "Em 1º dez, a Reuters relatou, com base em quatro fontes anônimas, que a China testou uma arma em órbita baixa, a algumas centenas de quilômetros da Terra, no fim de outubro. Segundo as fontes, a arma havia sido lançada meses antes.",
       "foco": "50% 50%"
     },
     {
       "imagem": "img03",
-      "texto_html": "Segundo essas fontes, a arma foi lançada meses antes e faria parte de um sistema de energia cinética, capaz de atingir um satélite. Elas dizem que o teste não gerou nuvem de detritos. A Reuters não identificou a arma nem o alvo, e nada foi confirmado oficialmente.",
+      "texto_html": "Em 4 dez, a Reuters acrescentou, citando três fontes, que o disparo partiu do satélite Shiyan-33 contra um míssil lançado da Terra. Não se sabe se acertou. A mídia estatal chinesa diz que a missão do satélite é científica.",
       "foco": "50% 50%"
     },
     {
       "imagem": "img05",
-      "texto_html": "Nesta semana, um funcionário do Pentágono disse que o órgão <strong>\"está ciente\"</strong> do teste e que o espaço é tratado como <strong>domínio de combate</strong>. Ele não disse o que é a arma nem como ela funciona.",
+      "texto_html": "Em 1º dez, um funcionário do Pentágono, sem se identificar, disse que o órgão <strong>\"está ciente\"</strong> do teste e que o espaço é tratado como <strong>domínio de combate</strong>. Ele não disse o que é a arma nem como funciona.",
       "foco": "50% 50%"
     },
     {
       "imagem": "img04",
-      "texto_html": "Pequim não confirmou o teste. A embaixada chinesa em Washington disse não ter conhecimento dele, que a China defende o uso pacífico do espaço e que se opõe a uma corrida armamentista em órbita.",
+      "texto_html": "Pequim não confirmou o teste. A embaixada chinesa em Washington disse não ter conhecimento dele, que a China defende o uso pacífico do espaço e que se opõe a uma corrida armamentista no espaço.",
       "foco": "50% 50%"
     },
     {
       "imagem": "img06",
-      "texto_html": "Perguntado sobre o caso, Trump respondeu que os EUA também testam armas no espaço e que estão à frente da China nessa área. Como nos outros pontos, o governo americano não deu detalhes de quais sistemas seriam esses.",
+      "texto_html": "Perguntado na Casa Branca no mesmo dia, Trump disse que o governo analisa o caso, que os EUA também testam armas no espaço e que lideram nessa área graças à Força Espacial. Ele não detalhou quais sistemas.",
       "foco": "50% 50%"
     },
     {
-      "imagem": "img05",
+      "imagem": "img09",
       "texto_html": "Os EUA já haviam admitido ter armas em órbita. Em 14 set, o secretário da Força Aérea, Troy Meink, disse que o país tem <strong>\"armas de controle espacial\"</strong> no espaço. Foi a primeira confirmação do tipo, sem dizer quais nem quantas.",
       "foco": "50% 50%"
     },
     {
-      "imagem": "img04",
-      "texto_html": "Também em setembro, o porta-voz da chancelaria chinesa, Guo Jiakun, pediu que os EUA parem de <strong>\"expandir capacidades militares e se preparar para a guerra no espaço\"</strong>. A fala é anterior ao teste e se referia aos americanos.",
+      "imagem": "img08",
+      "texto_html": "Dias depois, o porta-voz da chancelaria chinesa, Guo Jiakun, pediu que os EUA parem de <strong>\"expandir capacidades militares e se preparar para a guerra no espaço\"</strong>. A fala é anterior ao teste relatado pela Reuters.",
       "foco": "50% 50%"
     },
     {
       "imagem": "img07",
-      "texto_html": "Não é a primeira vez. Em 11 jan 2007, a China destruiu o satélite Fengyun-1C com um míssil. Seis meses depois, a NASA havia catalogado <strong>2.347</strong> objetos. Segundo as fontes da Reuters, o teste de outubro não deixou detritos.",
+      "texto_html": "Em 11 jan 2007, a China destruiu o próprio satélite meteorológico Fengyun-1C com um míssil lançado do solo. Seis meses depois, segundo a NASA, <strong>2.347</strong> fragmentos haviam sido identificados em órbita. Para as fontes da Reuters, o teste de outubro não deixou detritos.",
       "foco": "50% 50%"
     }
   ],
@@ -60,7 +60,7 @@
     "titulo": "Envie para quem acompanha tecnologia militar",
     "subtitulo": "e siga a página para as próximas atualizações"
   },
-  "legenda": "Os EUA admitiram em setembro ter armas em órbita. A China teria testado a sua em outubro, segundo a Reuters, que cita fontes anônimas. Nenhum dos dois lados diz o que esses sistemas são.\n\nA Reuters relatou em 1º e 2 dez que o teste ocorreu em órbita baixa, no fim de outubro, e que a arma faria parte de um sistema de energia cinética. Nesta semana, um funcionário do Pentágono disse que o órgão está ciente e que o espaço é tratado como domínio de combate. A embaixada chinesa em Washington disse não ter conhecimento do teste e que a China se opõe a uma corrida armamentista no espaço. Trump afirmou que os EUA também testam armas no espaço. Em 14 set, o secretário da Força Aérea, Troy Meink, já havia admitido armas de controle espacial americanas em órbita. Em 2007, um teste antissatélite chinês espalhou milhares de fragmentos.\n\nFotos de arquivo, anteriores aos fatos.\n\nArraste para o lado.",
+  "legenda": "Os EUA admitiram em setembro ter armas em órbita. A China teria testado uma em outubro, segundo a Reuters, que cita fontes anônimas. Nenhum dos dois governos diz o que esses sistemas são.\n\nEm 1º dez, a Reuters relatou que o teste ocorreu em órbita baixa, no fim de outubro. Em 4 dez, acrescentou que o disparo partiu do satélite Shiyan-33 contra um míssil lançado da Terra, sem saber se acertou. Um funcionário do Pentágono disse que o órgão está ciente e que o espaço é tratado como domínio de combate. A embaixada chinesa em Washington disse não ter conhecimento do teste e que a China se opõe a uma corrida armamentista no espaço. Trump afirmou que os EUA também testam armas no espaço. Em 14 set, o secretário da Força Aérea, Troy Meink, já havia admitido armas de controle espacial americanas em órbita. Em 2007, um teste antissatélite chinês espalhou milhares de fragmentos.\n\nFotos de arquivo, anteriores aos fatos.\n\nArraste para o lado.",
   "primeiro_comentario": "",
   "hashtags": [
     "#forcaespacial",
@@ -70,7 +70,7 @@
     "#tecnologiamilitar",
     "#geopolitica"
   ],
-  "alt_text": "Carrossel sobre o relato da Reuters de que a China testou uma arma em órbita em outubro e a admissão dos EUA de que têm armas no espaço, com fotos de arquivo de foguetes, da Terra vista da órbita e do avião espacial X-37B.",
+  "alt_text": "Carrossel sobre o relato da Reuters de que a China teria testado uma arma em órbita em outubro e a admissão dos EUA de que têm armas no espaço, com fotos de arquivo de foguetes, da Terra vista da órbita e do avião espacial X-37B.",
   "fontes": [
     {
       "nome": "ABC News (Reuters, teste chinês)",
@@ -82,7 +82,7 @@
     },
     {
       "nome": "RTE (2 dez)",
-      "url": "https://www.rte.ie/news/asia/2026/1202/1601407-china-space-weapon/"
+      "url": "https://www.rte.ie/news/world/2026/1202/1601407-china-space-weapon/"
     },
     {
       "nome": "NewsNation",
@@ -119,6 +119,30 @@
     {
       "nome": "Wikipedia (teste ASAT de 2007)",
       "url": "https://en.wikipedia.org/wiki/2007_Chinese_anti-satellite_missile_test"
+    },
+    {
+      "nome": "Reuters via Korea Times (4 dez, Shiyan-33)",
+      "url": "https://www.koreatimes.co.kr/world/20261205/china-fired-satellite-weapon-at-missile-in-unprecedented-space-test-sources-say"
+    },
+    {
+      "nome": "Reuters via Yahoo News (4 dez)",
+      "url": "https://www.yahoo.com/news/us/articles/exclusive-china-fired-satellite-weapon-165517602.html"
+    },
+    {
+      "nome": "US News/Reuters (1º dez)",
+      "url": "https://www.usnews.com/news/world/articles/2026-12-01/exclusive-china-tested-new-space-weapon-in-orbit-in-october-sources-say"
+    },
+    {
+      "nome": "Times of Israel (Trump, 1º dez)",
+      "url": "https://www.timesofisrael.com/pentagon-says-china-recently-tested-space-weapon-trump-says-us-does-it-too/"
+    },
+    {
+      "nome": "Breaking Defense (Meink)",
+      "url": "https://breakingdefense.com/2026/09/space-force-has-space-control-weapons-on-orbit-air-force-secretary-says/"
+    },
+    {
+      "nome": "NASA ODQN v12i1 (Fengyun-1C, 1 ano depois)",
+      "url": "https://www.orbitaldebris.jsc.nasa.gov/newsletter/pdfs/ODQNv12i1.pdf"
     }
   ],
   "busca_imagens": [
@@ -154,7 +178,17 @@
     },
     {
       "id": "img07",
-      "query": "File:Fengyun-1C debris.jpg",
+      "query": "File:Debris-LEO1280.jpg",
+      "alternativas": []
+    },
+    {
+      "id": "img08",
+      "query": "File:Jiuquan Satellite Launch Center with sign.jpg",
+      "alternativas": []
+    },
+    {
+      "id": "img09",
+      "query": "File:Dr. Troy Meink, the 27th Secretary of the Air Force at the Pentagon in Arlington, Virginia, May 16, 2025 (cropped).jpg",
       "alternativas": []
     }
   ],
@@ -252,18 +286,46 @@
       "credito_custom": "Arquivo: Falcon Heavy, USSF-52 · Força Espacial dos EUA"
     },
     {
-      "titulo": "Fengyun-1C debris.jpg",
-      "autor": "NASA Orbital Debris Program Office",
+      "titulo": "Debris-LEO1280.jpg",
+      "autor": "NASA",
       "licenca": "Public domain",
       "exige_credito": false,
-      "url_origem": "https://commons.wikimedia.org/wiki/File:Fengyun-1C_debris.jpg",
-      "url_download": "https://upload.wikimedia.org/wikipedia/commons/9/95/Fengyun-1C_debris.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "largura": 663,
-      "altura": 452,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:Debris-LEO1280.jpg",
+      "url_download": "https://upload.wikimedia.org/wikipedia/commons/5/51/Debris-LEO1280.jpg",
+      "largura": 1280,
+      "altura": 1280,
       "id": "img07",
       "arquivo": "imagens/img07.jpg",
-      "query": "File:Fengyun-1C debris.jpg",
-      "credito_custom": "Diagrama: detritos do Fengyun-1C · NASA"
+      "query": "File:Debris-LEO1280.jpg",
+      "credito_custom": "Ilustração: detritos em órbita baixa · NASA"
+    },
+    {
+      "titulo": "Jiuquan Satellite Launch Center with sign.jpg",
+      "autor": "Sparktour",
+      "licenca": "CC BY-SA 4.0",
+      "exige_credito": true,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:Jiuquan_Satellite_Launch_Center_with_sign.jpg",
+      "url_download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Jiuquan_Satellite_Launch_Center_with_sign.jpg/1920px-Jiuquan_Satellite_Launch_Center_with_sign.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "largura": 4032,
+      "altura": 3024,
+      "id": "img08",
+      "arquivo": "imagens/img08.jpg",
+      "query": "File:Jiuquan Satellite Launch Center with sign.jpg",
+      "credito_custom": "Arquivo: Jiuquan · Sparktour · CC BY-SA 4.0"
+    },
+    {
+      "titulo": "Dr. Troy Meink, the 27th Secretary of the Air Force at the Pentagon in Arlington, Virginia, May 16, 2025 (cropped).jpg",
+      "autor": "Senior Airman Madelyn Keech, U.S. Air Force",
+      "licenca": "Public domain",
+      "exige_credito": false,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:Dr._Troy_Meink,_the_27th_Secretary_of_the_Air_Force_at_the_Pentagon_in_Arlington,_Virginia,_May_16,_2025_(cropped).jpg",
+      "url_download": "https://upload.wikimedia.org/wikipedia/commons/7/70/Dr._Troy_Meink%2C_the_27th_Secretary_of_the_Air_Force_at_the_Pentagon_in_Arlington%2C_Virginia%2C_May_16%2C_2025_%28cropped%29.jpg",
+      "largura": 1152,
+      "altura": 1532,
+      "id": "img09",
+      "arquivo": "imagens/img09.jpg",
+      "query": "File:Dr. Troy Meink, the 27th Secretary of the Air Force at the Pentagon in Arlington, Virginia, May 16, 2025 (cropped).jpg",
+      "credito_custom": "Arquivo: Troy Meink · Força Aérea dos EUA"
     }
   ]
 }
