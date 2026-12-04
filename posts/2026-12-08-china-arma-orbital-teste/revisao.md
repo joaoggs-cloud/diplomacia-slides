@@ -1,3 +1,5 @@
+# APROVADO (coordenador, rodada 2, 4 dez): correções 1–7 aplicadas; slides relidos. Reconferir resposta de Pequim sobre o Shiyan-33 em 7 dez.
+
 REPROVADO
 
 Revisão: 4 dez 2026 (noite). Post: terça 8 dez 06:01. Rodada 1.
