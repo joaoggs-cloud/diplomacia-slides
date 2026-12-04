@@ -27,7 +27,7 @@
     },
     {
       "imagem": "img05",
-      "texto_html": "Nesta semana, um funcionário do Pentágono disse que o órgão <strong>\"está ciente\"</strong> do teste e que o espaço é amplamente reconhecido e tratado como <strong>domínio de combate</strong>. Ele não disse o que é a arma nem como ela funciona.",
+      "texto_html": "Nesta semana, um funcionário do Pentágono disse que o órgão <strong>\"está ciente\"</strong> do teste e que o espaço é tratado como <strong>domínio de combate</strong>. Ele não disse o que é a arma nem como ela funciona.",
       "foco": "50% 50%"
     },
     {
@@ -165,20 +165,5 @@
   "reel": {
     "gerar": false
   },
-  "ia_gerado": false,
-  "imagens": [
-    {
-      "titulo": "Yaogan-41 launch.jpg",
-      "autor": "Gmandian",
-      "licenca": "CC0",
-      "exige_credito": false,
-      "url_origem": "https://commons.wikimedia.org/wiki/File:Yaogan-41_launch.jpg",
-      "url_download": "https://upload.wikimedia.org/wikipedia/commons/0/00/Yaogan-41_launch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "largura": 753,
-      "altura": 477,
-      "id": "img01",
-      "arquivo": "imagens/img01.jpg",
-      "query": "File:Yaogan-41 launch.jpg"
-    }
-  ]
+  "ia_gerado": false
 }
