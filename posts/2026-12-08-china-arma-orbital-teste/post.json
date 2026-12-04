@@ -1,0 +1,184 @@
+{
+  "slug": "2026-12-08-china-arma-orbital-teste",
+  "titulo_interno": "China teria testado arma em órbita em outubro, segundo a Reuters; EUA admitiram armas no espaço em setembro",
+  "status": "rascunho",
+  "estilo": "clean",
+  "pilar": "tecnologia_militar",
+  "categoria": "Tecnologia militar · Espaço",
+  "gancho_tipo": "contradicao",
+  "usar_hashtags_base": true,
+  "capa": {
+    "imagem": "img01",
+    "titulo_html": "Os EUA admitiram em setembro ter armas em órbita. A China <span class=\"hl\">teria testado</span> a sua em outubro",
+    "gancho": "Os dois lados têm armas no espaço, e nenhum diz o que elas são.",
+    "credito": "Foto de arquivo: lançamento chinês",
+    "foco": "50% 50%"
+  },
+  "slides": [
+    {
+      "imagem": "img02",
+      "texto_html": "Em 1º e 2 dez, a Reuters, com base em fontes anônimas, revelou que a China testou uma arma em órbita baixa, a algumas centenas de quilômetros da Terra, no fim de outubro. Nem Pequim nem Washington divulgaram detalhes do teste.",
+      "foco": "50% 50%"
+    },
+    {
+      "imagem": "img03",
+      "texto_html": "Segundo essas fontes, a arma foi lançada meses antes e faria parte de um sistema de energia cinética, capaz de atingir um satélite. Elas dizem que o teste não gerou nuvem de detritos. A Reuters não identificou a arma nem o alvo, e nada foi confirmado oficialmente.",
+      "foco": "50% 50%"
+    },
+    {
+      "imagem": "img05",
+      "texto_html": "Nesta semana, um funcionário do Pentágono disse que o órgão <strong>\"está ciente\"</strong> do teste e que o espaço é amplamente reconhecido e tratado como <strong>domínio de combate</strong>. Ele não disse o que é a arma nem como ela funciona.",
+      "foco": "50% 50%"
+    },
+    {
+      "imagem": "img04",
+      "texto_html": "Pequim não confirmou o teste. A embaixada chinesa em Washington disse não ter conhecimento dele, que a China defende o uso pacífico do espaço e que se opõe a uma corrida armamentista em órbita.",
+      "foco": "50% 50%"
+    },
+    {
+      "imagem": "img06",
+      "texto_html": "Perguntado sobre o caso, Trump respondeu que os EUA também testam armas no espaço e que estão à frente da China nessa área. Como nos outros pontos, o governo americano não deu detalhes de quais sistemas seriam esses.",
+      "foco": "50% 50%"
+    },
+    {
+      "imagem": "img05",
+      "texto_html": "Os EUA já haviam admitido ter armas em órbita. Em 14 set, o secretário da Força Aérea, Troy Meink, disse que o país tem <strong>\"armas de controle espacial\"</strong> no espaço. Foi a primeira confirmação do tipo, sem dizer quais nem quantas.",
+      "foco": "50% 50%"
+    },
+    {
+      "imagem": "img04",
+      "texto_html": "Também em setembro, o porta-voz da chancelaria chinesa, Guo Jiakun, pediu que os EUA parem de <strong>\"expandir capacidades militares e se preparar para a guerra no espaço\"</strong>. A fala é anterior ao teste e se referia aos americanos.",
+      "foco": "50% 50%"
+    },
+    {
+      "imagem": "img07",
+      "texto_html": "Não é a primeira vez. Em 11 jan 2007, a China destruiu o satélite Fengyun-1C com um míssil. Seis meses depois, a NASA havia catalogado <strong>2.347</strong> objetos. Segundo as fontes da Reuters, o teste de outubro não deixou detritos.",
+      "foco": "50% 50%"
+    }
+  ],
+  "cta": {
+    "titulo": "Envie para quem acompanha tecnologia militar",
+    "subtitulo": "e siga a página para as próximas atualizações"
+  },
+  "legenda": "Os EUA admitiram em setembro ter armas em órbita. A China teria testado a sua em outubro, segundo a Reuters, que cita fontes anônimas. Nenhum dos dois lados diz o que esses sistemas são.\n\nA Reuters relatou em 1º e 2 dez que o teste ocorreu em órbita baixa, no fim de outubro, e que a arma faria parte de um sistema de energia cinética. Nesta semana, um funcionário do Pentágono disse que o órgão está ciente e que o espaço é tratado como domínio de combate. A embaixada chinesa em Washington disse não ter conhecimento do teste e que a China se opõe a uma corrida armamentista no espaço. Trump afirmou que os EUA também testam armas no espaço. Em 14 set, o secretário da Força Aérea, Troy Meink, já havia admitido armas de controle espacial americanas em órbita. Em 2007, um teste antissatélite chinês espalhou milhares de fragmentos.\n\nFotos de arquivo, anteriores aos fatos.\n\nArraste para o lado.",
+  "primeiro_comentario": "",
+  "hashtags": [
+    "#forcaespacial",
+    "#china",
+    "#estadosunidos",
+    "#guerranoespaco",
+    "#tecnologiamilitar",
+    "#geopolitica"
+  ],
+  "alt_text": "Carrossel sobre o relato da Reuters de que a China testou uma arma em órbita em outubro e a admissão dos EUA de que têm armas no espaço, com fotos de arquivo de foguetes, da Terra vista da órbita e do avião espacial X-37B.",
+  "fontes": [
+    {
+      "nome": "ABC News (Reuters, teste chinês)",
+      "url": "https://abcnews.com/International/china-tested-space-weapon-october-sources/story?id=138582735"
+    },
+    {
+      "nome": "IBTimes",
+      "url": "https://www.ibtimes.com/china-reportedly-tested-orbital-weapon-after-us-disclosure-3810366"
+    },
+    {
+      "nome": "RTE (2 dez)",
+      "url": "https://www.rte.ie/news/asia/2026/1202/1601407-china-space-weapon/"
+    },
+    {
+      "nome": "NewsNation",
+      "url": "https://www.newsnationnow.com/space/china-space-weapon-test/"
+    },
+    {
+      "nome": "TWZ (Pentágono)",
+      "url": "https://www.twz.com/space/pentagon-aware-of-chinese-space-based-weapon-test"
+    },
+    {
+      "nome": "SCMP (Trump)",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3376492/trump-touts-us-space-tests-after-report-chinese-anti-satellite-weapon"
+    },
+    {
+      "nome": "DefenseScoop (Meink, 14 set)",
+      "url": "https://defensescoop.com/2026/09/14/meink-space-force-has-deployed-space-control-weapons-to-orbit/"
+    },
+    {
+      "nome": "TechCrunch (15 set)",
+      "url": "https://techcrunch.com/2026/09/15/us-military-confirms-it-launched-space-weapons-into-earths-orbit/"
+    },
+    {
+      "nome": "Military Times (Guo Jiakun)",
+      "url": "https://www.militarytimes.com/global/2026/09/16/china-warns-us-space-weapons-could-fuel-arms-race/"
+    },
+    {
+      "nome": "The Standard (HK)",
+      "url": "https://www.thestandard.com.hk/china/article/342829/China-urges-US-to-stop-preparing-for-war-in-outer-space"
+    },
+    {
+      "nome": "NASA NTRS (Fengyun-1C)",
+      "url": "https://ntrs.nasa.gov/api/citations/20070007324/downloads/20070007324.pdf"
+    },
+    {
+      "nome": "Wikipedia (teste ASAT de 2007)",
+      "url": "https://en.wikipedia.org/wiki/2007_Chinese_anti-satellite_missile_test"
+    }
+  ],
+  "busca_imagens": [
+    {
+      "id": "img01",
+      "query": "File:Yaogan-41 launch.jpg",
+      "alternativas": []
+    },
+    {
+      "id": "img02",
+      "query": "File:Long March 5 rolling out at WSLS.jpg",
+      "alternativas": []
+    },
+    {
+      "id": "img03",
+      "query": "File:Iss071e244188.jpg",
+      "alternativas": []
+    },
+    {
+      "id": "img04",
+      "query": "File:Tianwen-1 launch 04 (cropped).jpg",
+      "alternativas": []
+    },
+    {
+      "id": "img05",
+      "query": "File:X-37B OTV-5 landed at Shuttle Landing Facility (191027-F-IJ888-884).jpg",
+      "alternativas": []
+    },
+    {
+      "id": "img06",
+      "query": "File:Starlink Mission (47926144123).jpg",
+      "alternativas": []
+    },
+    {
+      "id": "img07",
+      "query": "File:Fengyun-1C debris.jpg",
+      "alternativas": []
+    }
+  ],
+  "agendamento": {
+    "data_hora": "2026-12-08T06:01:00-03:00",
+    "slot": "06:01"
+  },
+  "reel": {
+    "gerar": false
+  },
+  "ia_gerado": false,
+  "imagens": [
+    {
+      "titulo": "Yaogan-41 launch.jpg",
+      "autor": "Gmandian",
+      "licenca": "CC0",
+      "exige_credito": false,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:Yaogan-41_launch.jpg",
+      "url_download": "https://upload.wikimedia.org/wikipedia/commons/0/00/Yaogan-41_launch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "largura": 753,
+      "altura": 477,
+      "id": "img01",
+      "arquivo": "imagens/img01.jpg",
+      "query": "File:Yaogan-41 launch.jpg"
+    }
+  ]
+}
