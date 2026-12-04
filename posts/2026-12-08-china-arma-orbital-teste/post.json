@@ -11,7 +11,7 @@
     "imagem": "img01",
     "titulo_html": "Os EUA admitiram em setembro ter armas em órbita. A China <span class=\"hl\">teria testado</span> a sua em outubro",
     "gancho": "Os dois lados têm armas no espaço, e nenhum diz o que elas são.",
-    "credito": "Foto de arquivo: lançamento chinês",
+    "credito": "Foto de arquivo: Terra vista da órbita",
     "foco": "50% 50%"
   },
   "slides": [
@@ -124,7 +124,7 @@
   "busca_imagens": [
     {
       "id": "img01",
-      "query": "File:Yaogan-41 launch.jpg",
+      "query": "File:ISS-65 The atmospheric glow blanketing Earth's horizon.jpg",
       "alternativas": []
     },
     {
@@ -134,7 +134,7 @@
     },
     {
       "id": "img03",
-      "query": "File:Iss071e244188.jpg",
+      "query": "File:Earth horizon and International Space Station solar panel array (Expedition 17 crew, August 2008).jpg",
       "alternativas": []
     },
     {
@@ -149,7 +149,7 @@
     },
     {
       "id": "img06",
-      "query": "File:Starlink Mission (47926144123).jpg",
+      "query": "File:X-37B mission (2003366659).jpg",
       "alternativas": []
     },
     {
@@ -168,19 +168,6 @@
   "ia_gerado": false,
   "imagens": [
     {
-      "titulo": "Yaogan-41 launch.jpg",
-      "autor": "Gmandian",
-      "licenca": "CC0",
-      "exige_credito": false,
-      "url_origem": "https://commons.wikimedia.org/wiki/File:Yaogan-41_launch.jpg",
-      "url_download": "https://upload.wikimedia.org/wikipedia/commons/0/00/Yaogan-41_launch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "largura": 753,
-      "altura": 477,
-      "id": "img01",
-      "arquivo": "imagens/img01.jpg",
-      "query": "File:Yaogan-41 launch.jpg"
-    },
-    {
       "titulo": "Long March 5 rolling out at WSLS.jpg",
       "autor": "Xiaojun Wang, China Academy of Launch Vehicle Technology",
       "licenca": "CC BY 4.0",
@@ -192,19 +179,6 @@
       "id": "img02",
       "arquivo": "imagens/img02.jpg",
       "query": "File:Long March 5 rolling out at WSLS.jpg"
-    },
-    {
-      "titulo": "Iss071e244188.jpg",
-      "autor": "NASA Johnson Space Center",
-      "licenca": "Public domain",
-      "exige_credito": false,
-      "url_origem": "https://commons.wikimedia.org/wiki/File:Iss071e244188.jpg",
-      "url_download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Iss071e244188.jpg/1920px-Iss071e244188.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "largura": 8256,
-      "altura": 5504,
-      "id": "img03",
-      "arquivo": "imagens/img03.jpg",
-      "query": "File:Iss071e244188.jpg"
     },
     {
       "titulo": "Tianwen-1 launch 04 (cropped).jpg",
@@ -231,19 +205,6 @@
       "id": "img05",
       "arquivo": "imagens/img05.jpg",
       "query": "File:X-37B OTV-5 landed at Shuttle Landing Facility (191027-F-IJ888-884).jpg"
-    },
-    {
-      "titulo": "Starlink Mission (47926144123).jpg",
-      "autor": "Official SpaceX Photos",
-      "licenca": "CC0",
-      "exige_credito": false,
-      "url_origem": "https://commons.wikimedia.org/wiki/File:Starlink_Mission_(47926144123).jpg",
-      "url_download": "https://upload.wikimedia.org/wikipedia/commons/9/91/Starlink_Mission_%2847926144123%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "largura": 960,
-      "altura": 540,
-      "id": "img06",
-      "arquivo": "imagens/img06.jpg",
-      "query": "File:Starlink Mission (47926144123).jpg"
     },
     {
       "titulo": "Fengyun-1C debris.jpg",
