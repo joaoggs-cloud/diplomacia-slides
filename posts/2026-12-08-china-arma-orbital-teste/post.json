@@ -178,7 +178,8 @@
       "altura": 3712,
       "id": "img01",
       "arquivo": "imagens/img01.jpg",
-      "query": "File:ISS-65 The atmospheric glow blanketing Earth's horizon.jpg"
+      "query": "File:ISS-65 The atmospheric glow blanketing Earth's horizon.jpg",
+      "credito_custom": "Arquivo: Terra vista da órbita · NASA"
     },
     {
       "titulo": "Long March 5 rolling out at WSLS.jpg",
@@ -191,7 +192,8 @@
       "altura": 982,
       "id": "img02",
       "arquivo": "imagens/img02.jpg",
-      "query": "File:Long March 5 rolling out at WSLS.jpg"
+      "query": "File:Long March 5 rolling out at WSLS.jpg",
+      "credito_custom": "Arquivo: Longa Marcha 5 · X. Wang · CC BY 4.0"
     },
     {
       "titulo": "Earth horizon and International Space Station solar panel array (Expedition 17 crew, August 2008).jpg",
@@ -204,7 +206,8 @@
       "altura": 2040,
       "id": "img03",
       "arquivo": "imagens/img03.jpg",
-      "query": "File:Earth horizon and International Space Station solar panel array (Expedition 17 crew, August 2008).jpg"
+      "query": "File:Earth horizon and International Space Station solar panel array (Expedition 17 crew, August 2008).jpg",
+      "credito_custom": "Arquivo: painéis solares da ISS · NASA"
     },
     {
       "titulo": "Tianwen-1 launch 04 (cropped).jpg",
@@ -217,7 +220,8 @@
       "altura": 1080,
       "id": "img04",
       "arquivo": "imagens/img04.jpg",
-      "query": "File:Tianwen-1 launch 04 (cropped).jpg"
+      "query": "File:Tianwen-1 launch 04 (cropped).jpg",
+      "credito_custom": "Arquivo: lançamento chinês · 中新网 · CC BY 4.0"
     },
     {
       "titulo": "X-37B OTV-5 landed at Shuttle Landing Facility (191027-F-IJ888-884).jpg",
@@ -230,7 +234,8 @@
       "altura": 4000,
       "id": "img05",
       "arquivo": "imagens/img05.jpg",
-      "query": "File:X-37B OTV-5 landed at Shuttle Landing Facility (191027-F-IJ888-884).jpg"
+      "query": "File:X-37B OTV-5 landed at Shuttle Landing Facility (191027-F-IJ888-884).jpg",
+      "credito_custom": "Arquivo: X-37B · Força Aérea dos EUA"
     },
     {
       "titulo": "X-37B mission (2003366659).jpg",
@@ -243,7 +248,8 @@
       "altura": 2000,
       "id": "img06",
       "arquivo": "imagens/img06.jpg",
-      "query": "File:X-37B mission (2003366659).jpg"
+      "query": "File:X-37B mission (2003366659).jpg",
+      "credito_custom": "Arquivo: Falcon Heavy, USSF-52 · Força Espacial dos EUA"
     },
     {
       "titulo": "Fengyun-1C debris.jpg",
@@ -256,7 +262,8 @@
       "altura": 452,
       "id": "img07",
       "arquivo": "imagens/img07.jpg",
-      "query": "File:Fengyun-1C debris.jpg"
+      "query": "File:Fengyun-1C debris.jpg",
+      "credito_custom": "Diagrama: detritos do Fengyun-1C · NASA"
     }
   ]
 }
