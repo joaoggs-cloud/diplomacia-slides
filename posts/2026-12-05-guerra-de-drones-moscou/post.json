@@ -1,7 +1,7 @@
 {
   "slug": "2026-12-05-guerra-de-drones-moscou",
   "titulo_interno": "Guerra de drones chega a Moscou: 1.246 drones em uma noite (alegação russa)",
-  "status": "aguardando_aprovacao",
+  "status": "agendado",
   "estilo": "clean",
   "pilar": "conflito_atual",
   "categoria": "Tecnologia militar · Rússia",
@@ -286,5 +286,9 @@
       "query": "File:Antonov An-196 Liutyi in Kouvola.jpg",
       "credito_custom": "Arquivo: Liutyi · Polícia da Finlândia · domínio público"
     }
-  ]
+  ],
+  "metricool": {
+    "id": 454136643,
+    "uuid": "-2601380235548996124"
+  }
 }

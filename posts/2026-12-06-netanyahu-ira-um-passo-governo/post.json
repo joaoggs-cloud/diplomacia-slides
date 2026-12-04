@@ -1,7 +1,7 @@
 {
   "slug": "2026-12-06-netanyahu-ira-um-passo-governo",
   "titulo_interno": "Israel 'a um passo' de atacar o Irã, segundo a AP; Trump pede governo definido antes",
-  "status": "aguardando_aprovacao",
+  "status": "agendado",
   "estilo": "clean",
   "pilar": "diplomacia",
   "categoria": "Diplomacia · Israel e Irã",
@@ -300,5 +300,9 @@
       "query": "File:230315-F-WM701-1003 - F-35I Adir at Red Flag.jpg",
       "credito_custom": "Arquivo: F-35I · Força Aérea dos EUA"
     }
-  ]
+  ],
+  "metricool": {
+    "id": 454136909,
+    "uuid": "6227405505464451412"
+  }
 }

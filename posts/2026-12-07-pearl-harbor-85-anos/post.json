@@ -1,7 +1,7 @@
 {
   "slug": "2026-12-07-pearl-harbor-85-anos",
   "titulo_interno": "Pearl Harbor, 85 anos: 353 aviões, menos de duas horas e os EUA na Segunda Guerra",
-  "status": "aguardando_aprovacao",
+  "status": "agendado",
   "estilo": "clean",
   "pilar": "guerra_historica",
   "categoria": "História militar · Pacífico, 1941",
@@ -365,5 +365,13 @@
       "query": "File:Franklin Roosevelt signing declaration of war against Germany.jpg",
       "credito_custom": "Arquivo: Roosevelt assinando · Biblioteca do Congresso"
     }
-  ]
+  ],
+  "metricool": {
+    "id": 454137198,
+    "uuid": "8440627174866897292",
+    "reel": {
+      "id": 454137350,
+      "uuid": "4728360343563486274"
+    }
+  }
 }
