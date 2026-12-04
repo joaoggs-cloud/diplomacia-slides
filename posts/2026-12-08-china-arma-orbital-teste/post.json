@@ -165,5 +165,98 @@
   "reel": {
     "gerar": false
   },
-  "ia_gerado": false
+  "ia_gerado": false,
+  "imagens": [
+    {
+      "titulo": "Yaogan-41 launch.jpg",
+      "autor": "Gmandian",
+      "licenca": "CC0",
+      "exige_credito": false,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:Yaogan-41_launch.jpg",
+      "url_download": "https://upload.wikimedia.org/wikipedia/commons/0/00/Yaogan-41_launch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "largura": 753,
+      "altura": 477,
+      "id": "img01",
+      "arquivo": "imagens/img01.jpg",
+      "query": "File:Yaogan-41 launch.jpg"
+    },
+    {
+      "titulo": "Long March 5 rolling out at WSLS.jpg",
+      "autor": "Xiaojun Wang, China Academy of Launch Vehicle Technology",
+      "licenca": "CC BY 4.0",
+      "exige_credito": true,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:Long_March_5_rolling_out_at_WSLS.jpg",
+      "url_download": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Long_March_5_rolling_out_at_WSLS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "largura": 750,
+      "altura": 982,
+      "id": "img02",
+      "arquivo": "imagens/img02.jpg",
+      "query": "File:Long March 5 rolling out at WSLS.jpg"
+    },
+    {
+      "titulo": "Iss071e244188.jpg",
+      "autor": "NASA Johnson Space Center",
+      "licenca": "Public domain",
+      "exige_credito": false,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:Iss071e244188.jpg",
+      "url_download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Iss071e244188.jpg/1920px-Iss071e244188.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "largura": 8256,
+      "altura": 5504,
+      "id": "img03",
+      "arquivo": "imagens/img03.jpg",
+      "query": "File:Iss071e244188.jpg"
+    },
+    {
+      "titulo": "Tianwen-1 launch 04 (cropped).jpg",
+      "autor": "中新网",
+      "licenca": "CC BY 4.0",
+      "exige_credito": true,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:Tianwen-1_launch_04_(cropped).jpg",
+      "url_download": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Tianwen-1_launch_04_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "largura": 1105,
+      "altura": 1080,
+      "id": "img04",
+      "arquivo": "imagens/img04.jpg",
+      "query": "File:Tianwen-1 launch 04 (cropped).jpg"
+    },
+    {
+      "titulo": "X-37B OTV-5 landed at Shuttle Landing Facility (191027-F-IJ888-884).jpg",
+      "autor": "U.S. Air Force/Jeremy Webster",
+      "licenca": "Public domain",
+      "exige_credito": false,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:X-37B_OTV-5_landed_at_Shuttle_Landing_Facility_(191027-F-IJ888-884).jpg",
+      "url_download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/X-37B_OTV-5_landed_at_Shuttle_Landing_Facility_%28191027-F-IJ888-884%29.jpg/1920px-X-37B_OTV-5_landed_at_Shuttle_Landing_Facility_%28191027-F-IJ888-884%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "largura": 6000,
+      "altura": 4000,
+      "id": "img05",
+      "arquivo": "imagens/img05.jpg",
+      "query": "File:X-37B OTV-5 landed at Shuttle Landing Facility (191027-F-IJ888-884).jpg"
+    },
+    {
+      "titulo": "Starlink Mission (47926144123).jpg",
+      "autor": "Official SpaceX Photos",
+      "licenca": "CC0",
+      "exige_credito": false,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:Starlink_Mission_(47926144123).jpg",
+      "url_download": "https://upload.wikimedia.org/wikipedia/commons/9/91/Starlink_Mission_%2847926144123%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "largura": 960,
+      "altura": 540,
+      "id": "img06",
+      "arquivo": "imagens/img06.jpg",
+      "query": "File:Starlink Mission (47926144123).jpg"
+    },
+    {
+      "titulo": "Fengyun-1C debris.jpg",
+      "autor": "NASA Orbital Debris Program Office",
+      "licenca": "Public domain",
+      "exige_credito": false,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:Fengyun-1C_debris.jpg",
+      "url_download": "https://upload.wikimedia.org/wikipedia/commons/9/95/Fengyun-1C_debris.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "largura": 663,
+      "altura": 452,
+      "id": "img07",
+      "arquivo": "imagens/img07.jpg",
+      "query": "File:Fengyun-1C debris.jpg"
+    }
+  ]
 }
