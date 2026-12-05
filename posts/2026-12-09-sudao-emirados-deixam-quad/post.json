@@ -205,6 +205,19 @@
   "ia_gerado": false,
   "imagens": [
     {
+      "titulo": "Secretary Rubio Meets with the Sudan Quad (54809054652).jpg",
+      "autor": "U.S. Department of State",
+      "licenca": "Public domain",
+      "exige_credito": false,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:Secretary_Rubio_Meets_with_the_Sudan_Quad_(54809054652).jpg",
+      "url_download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Secretary_Rubio_Meets_with_the_Sudan_Quad_%2854809054652%29.jpg/1920px-Secretary_Rubio_Meets_with_the_Sudan_Quad_%2854809054652%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "largura": 2000,
+      "altura": 1352,
+      "id": "img02",
+      "arquivo": "imagens/img02.jpg",
+      "query": "File:Secretary Rubio Meets with the Sudan Quad (54809054652).jpg"
+    },
+    {
       "titulo": "Abu Dhabi Skyline fron Corniche Rd.JPG",
       "autor": "FritzDaCat",
       "licenca": "CC BY-SA 3.0",
@@ -233,6 +246,32 @@
       "credito_custom": "Mapa de ago 2025 · PoliceClarity · CC BY-SA 4.0"
     },
     {
+      "titulo": "Secretary Rubio Meets with the Sudan Quad (54810238820).jpg",
+      "autor": "U.S. Department of State",
+      "licenca": "Public domain",
+      "exige_credito": false,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:Secretary_Rubio_Meets_with_the_Sudan_Quad_(54810238820).jpg",
+      "url_download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Secretary_Rubio_Meets_with_the_Sudan_Quad_%2854810238820%29.jpg/1920px-Secretary_Rubio_Meets_with_the_Sudan_Quad_%2854810238820%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "largura": 2000,
+      "altura": 1139,
+      "id": "img05",
+      "arquivo": "imagens/img05.jpg",
+      "query": "File:Secretary Rubio Meets with the Sudan Quad (54810238820).jpg"
+    },
+    {
+      "titulo": "Confluence of Nile (Khartoum) 001.jpg",
+      "autor": "Petr Adam Dohnálek",
+      "licenca": "CC BY-SA 3.0 cz",
+      "exige_credito": true,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:Confluence_of_Nile_(Khartoum)_001.jpg",
+      "url_download": "https://upload.wikimedia.org/wikipedia/commons/b/be/Confluence_of_Nile_%28Khartoum%29_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "largura": 1600,
+      "altura": 1200,
+      "id": "img06",
+      "arquivo": "imagens/img06.jpg",
+      "query": "File:Confluence of Nile (Khartoum) 001.jpg"
+    },
+    {
       "titulo": "Tawila refugees setting up shelter.jpg",
       "autor": "Mohamed Elgoni for the United Nations Office for the Coordination of Humanitarian Affairs (UNOCHA)",
       "licenca": "CC BY-SA 2.0",
@@ -245,6 +284,19 @@
       "arquivo": "imagens/img07.jpg",
       "query": "File:Tawila refugees setting up shelter.jpg",
       "credito_custom": "Arquivo: Tawila, Darfur · M. Elgoni/OCHA · CC BY-SA 2.0"
+    },
+    {
+      "titulo": "Khartoum ISS010E23451 lrg.jpg",
+      "autor": "NASA",
+      "licenca": "Public domain",
+      "exige_credito": false,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:Khartoum_ISS010E23451_lrg.jpg",
+      "url_download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Khartoum_ISS010E23451_lrg.jpg/1920px-Khartoum_ISS010E23451_lrg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "largura": 3032,
+      "altura": 2008,
+      "id": "img08",
+      "arquivo": "imagens/img08.jpg",
+      "query": "File:Khartoum ISS010E23451 lrg.jpg"
     }
   ]
 }
