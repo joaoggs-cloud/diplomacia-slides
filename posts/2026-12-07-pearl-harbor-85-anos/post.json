@@ -221,7 +221,8 @@
         "imagem": "img12",
         "texto_html": "Em 11 dez, Alemanha e Itália declaram guerra aos EUA. O Congresso responde <em>no mesmo dia</em>."
       }
-    ]
+    ],
+    "tipo": "REEL"
   },
   "ia_gerado": false,
   "imagens": [
@@ -370,7 +371,7 @@
     "id": 454137198,
     "uuid": "8440627174866897292",
     "reel": {
-      "id": 454137350,
+      "id": 455753503,
       "uuid": "4728360343563486274"
     }
   }
