@@ -54,7 +54,7 @@
         "label": "Sem verificação",
         "texto": "Não há verificação independente de que tenha sido aplicada."
       },
-      "foco": "50% 50%"
+      "foco": "15% 5%"
     },
     {
       "imagem": "img07",
@@ -177,7 +177,7 @@
     "gancho": "Os Emirados deixaram o grupo de paz e negam armar as RSF.",
     "cenas": [
       {
-        "imagem": "img03",
+        "imagem": "img02",
         "texto_html": "Em 2 dez, os Emirados Árabes <em>deixaram o grupo</em> que tentava negociar a paz no Sudão."
       },
       {
@@ -271,7 +271,8 @@
       "altura": 768,
       "id": "img06",
       "arquivo": "imagens/img06.jpg",
-      "query": "File:Confluence of the Nile (8626639594).jpg"
+      "query": "File:Confluence of the Nile (8626639594).jpg",
+      "credito_custom": "Arquivo: Nilo, Cartum · D. Stanley · CC BY 2.0"
     },
     {
       "titulo": "Tawila refugees setting up shelter.jpg",
