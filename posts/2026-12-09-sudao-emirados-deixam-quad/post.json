@@ -18,7 +18,7 @@
     {
       "imagem": "img02",
       "texto_html": "Em 2 dez, os Emirados Árabes Unidos anunciaram a saída imediata do Quad, grupo com EUA, Arábia Saudita e Egito criado para mediar o fim da guerra no Sudão. A porta-voz Afra Al Hameli disse que o país pode apoiar a paz melhor de fora.",
-      "foco": "50% 50%"
+      "foco": "15% 50%"
     },
     {
       "imagem": "img03",
@@ -29,7 +29,7 @@
       "imagem": "img04",
       "titulo": "Acusação e negação",
       "texto_html": "O exército sudanês acusa os Emirados de apoiar as Forças de Apoio Rápido (RSF), milícia com que luta desde 2023. Abu Dhabi nega repetidamente. São posições das partes, não fatos comprovados.",
-      "foco": "50% 50%"
+      "foco": "30% 35%"
     },
     {
       "imagem": "img05",
@@ -159,7 +159,7 @@
     },
     {
       "id": "img06",
-      "query": "File:Confluence of Nile (Khartoum) 001.jpg",
+      "query": "File:Confluence of the Nile (8626639594).jpg",
       "alternativas": []
     },
     {
@@ -182,11 +182,11 @@
       },
       {
         "imagem": "img04",
-        "texto_html": "O Quad, com EUA, Arábia Saudita, Egito e Emirados, propôs um plano de paz em <em>setembro de 2025</em>."
+        "texto_html": "Em <em>setembro de 2025</em>, o Quad (EUA, Arábia Saudita, Egito e Emirados) propôs um plano de paz."
       },
       {
         "imagem": "img03",
-        "texto_html": "Os Emirados dizem ter papel só humanitário. O exército os acusa de armar as RSF; eles <em>negam</em>."
+        "texto_html": "Emirados dizem ter papel só humanitário. O exército os acusa de armar as RSF; eles <em>negam</em>."
       },
       {
         "imagem": "img08",
@@ -215,7 +215,8 @@
       "altura": 1352,
       "id": "img02",
       "arquivo": "imagens/img02.jpg",
-      "query": "File:Secretary Rubio Meets with the Sudan Quad (54809054652).jpg"
+      "query": "File:Secretary Rubio Meets with the Sudan Quad (54809054652).jpg",
+      "credito_custom": "Arquivo: reunião do Quad · Dep. de Estado (EUA)"
     },
     {
       "titulo": "Abu Dhabi Skyline fron Corniche Rd.JPG",
@@ -256,20 +257,8 @@
       "altura": 1139,
       "id": "img05",
       "arquivo": "imagens/img05.jpg",
-      "query": "File:Secretary Rubio Meets with the Sudan Quad (54810238820).jpg"
-    },
-    {
-      "titulo": "Confluence of Nile (Khartoum) 001.jpg",
-      "autor": "Petr Adam Dohnálek",
-      "licenca": "CC BY-SA 3.0 cz",
-      "exige_credito": true,
-      "url_origem": "https://commons.wikimedia.org/wiki/File:Confluence_of_Nile_(Khartoum)_001.jpg",
-      "url_download": "https://upload.wikimedia.org/wikipedia/commons/b/be/Confluence_of_Nile_%28Khartoum%29_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "largura": 1600,
-      "altura": 1200,
-      "id": "img06",
-      "arquivo": "imagens/img06.jpg",
-      "query": "File:Confluence of Nile (Khartoum) 001.jpg"
+      "query": "File:Secretary Rubio Meets with the Sudan Quad (54810238820).jpg",
+      "credito_custom": "Arquivo: reunião do Quad · Dep. de Estado (EUA)"
     },
     {
       "titulo": "Tawila refugees setting up shelter.jpg",
@@ -296,7 +285,8 @@
       "altura": 2008,
       "id": "img08",
       "arquivo": "imagens/img08.jpg",
-      "query": "File:Khartoum ISS010E23451 lrg.jpg"
+      "query": "File:Khartoum ISS010E23451 lrg.jpg",
+      "credito_custom": "Arquivo: Cartum vista da ISS · NASA · domínio público"
     }
   ]
 }
