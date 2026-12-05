@@ -1,3 +1,5 @@
+APROVADO (coordenador, 5 dez, após rodada 2): correções F1–F8 aplicadas; frase "As RSF não responderam às perguntas da AP" cortada por não haver confirmação no texto integral; sem retratos de Burhan/Hemedti; imagens com licença conferida.
+
 REPROVADO
 
 # Revisão: 2026-12-09-sudao-emirados-deixam-quad (commit e435ae7)
