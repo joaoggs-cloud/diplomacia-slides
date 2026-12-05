@@ -1,0 +1,279 @@
+{
+  "slug": "2026-12-09-sudao-emirados-deixam-quad",
+  "titulo_interno": "Emirados saem do Quad do Sudão; exército os acusa de armar a RSF e Abu Dhabi nega",
+  "status": "rascunho",
+  "estilo": "clean",
+  "pilar": "diplomacia",
+  "categoria": "Diplomacia · Sudão",
+  "gancho_tipo": "contradicao",
+  "usar_hashtags_base": true,
+  "capa": {
+    "imagem": "img03",
+    "titulo_html": "O país que o exército sudanês acusa de armar a RSF <span class=\"hl\">largou a mesa de paz</span> do Sudão",
+    "gancho": "Os Emirados negam a acusação e dizem que seu papel no Sudão é só humanitário.",
+    "credito": "Foto de arquivo: Abu Dhabi, 2013 · FritzDaCat · CC BY-SA 3.0",
+    "foco": "30% 50%"
+  },
+  "slides": [
+    {
+      "imagem": "img02",
+      "texto_html": "Em 2 dez, os Emirados Árabes Unidos anunciaram a saída imediata do Quad, grupo com EUA, Arábia Saudita e Egito criado para mediar o fim da guerra no Sudão. A porta-voz Afra Al Hameli disse que o país pode apoiar a paz melhor de fora.",
+      "foco": "50% 50%"
+    },
+    {
+      "imagem": "img03",
+      "texto_html": "Segundo o governo emiratense, os quatro países não chegaram a consenso pleno sobre suas prioridades, como cessar-fogo imediato e incondicional e transição liderada por civis. Abu Dhabi diz que seu papel é <strong>\"exclusivamente humanitário\"</strong>.",
+      "foco": "85% 50%"
+    },
+    {
+      "imagem": "img04",
+      "titulo": "Acusação e negação",
+      "texto_html": "O exército sudanês acusa os Emirados de apoiar as Forças de Apoio Rápido (RSF), milícia com que luta desde 2023. Abu Dhabi nega repetidamente. São posições das partes, não fatos comprovados.",
+      "foco": "50% 50%"
+    },
+    {
+      "imagem": "img05",
+      "texto_html": "O Quad foi lançado em 12 set 2025 com um roteiro: trégua humanitária de três meses, depois cessar-fogo permanente e nove meses de processo político rumo a um governo civil de transição. O texto também pedia o fim do apoio militar externo às partes.",
+      "foco": "62% 50%"
+    },
+    {
+      "imagem": "img02",
+      "texto_html": "No campo, as forças do governo retomaram mais de 30 vilarejos e cidades em Kordofan em novembro, segundo o ACLED, projeto que monitora conflitos. Um analista do grupo diz que perdas e deserções <strong>\"enfraquecem a estrutura interna\"</strong> das RSF.",
+      "foco": "50% 50%"
+    },
+    {
+      "imagem": "img04",
+      "texto_html": "Segundo a AP, comandantes das RSF desertam para o exército quase toda semana, às vezes com centenas de combatentes. Em 1 dez, o coronel Mohamed Wada'a Khater Hamid anunciou a deserção em vídeo. A RSF nega estar enfraquecida.",
+      "foco": "50% 50%"
+    },
+    {
+      "imagem": "img06",
+      "titulo": "A oferta de anistia",
+      "texto_html": "O comandante do exército, Abdel Fattah al-Burhan, anunciou anistia geral a quem deixar as RSF, com integração às Forças Armadas. A oferta vale desde os primeiros dias da guerra, em 2023.",
+      "factbox": {
+        "label": "Sem verificação",
+        "texto": "Não há verificação independente de que a anistia tenha sido aplicada caso a caso."
+      },
+      "foco": "50% 50%"
+    },
+    {
+      "imagem": "img07",
+      "texto_html": "A ONU contava, em jan 2026, cerca de <strong>13,6 milhões</strong> de deslocados no Sudão, 9,3 milhões dentro do país e 4,3 milhões refugiados. Em ago, a OCHA, agência humanitária da ONU, falava em mais de 30 milhões de pessoas precisando de ajuda.",
+      "foco": "50% 50%"
+    }
+  ],
+  "cta": {
+    "titulo": "Envie para quem acompanha a guerra no Sudão",
+    "subtitulo": "e siga a página para as próximas atualizações"
+  },
+  "legenda": "O país que o exército sudanês acusa de armar a RSF largou a mesa de paz do Sudão. Os Emirados negam a acusação e dizem que seu papel é exclusivamente humanitário.\n\nEm 2 dez, os Emirados Árabes Unidos anunciaram a saída imediata do Quad, grupo com EUA, Arábia Saudita e Egito criado em set 2025 para mediar o fim da guerra. Segundo o governo emiratense, não houve consenso pleno sobre suas prioridades, como cessar-fogo imediato e transição liderada por civis. No campo, o exército retomou mais de 30 localidades em Kordofan em novembro, segundo o ACLED, e a AP relata deserções quase semanais de comandantes das RSF, que negam estar enfraquecidas. A ONU contava cerca de 13,6 milhões de deslocados em jan 2026.\n\nFotos de arquivo, anteriores aos fatos.\n\nArraste para o lado.",
+  "primeiro_comentario": "",
+  "hashtags": [
+    "#sudao",
+    "#rsf",
+    "#emiradosarabes",
+    "#africa",
+    "#diplomacia",
+    "#geopolitica"
+  ],
+  "alt_text": "Carrossel sobre a saída dos Emirados Árabes Unidos do Quad para o Sudão, a acusação do exército sudanês de que apoiam a RSF, que eles negam, e a situação no campo, com fotos de arquivo e um mapa.",
+  "fontes": [
+    {
+      "nome": "Reuters via US News (2 dez)",
+      "url": "https://www.usnews.com/news/world/articles/2026-12-02/uae-withdraws-from-quad-grouping-set-up-to-end-war-in-sudan"
+    },
+    {
+      "nome": "Arab News",
+      "url": "https://www.arabnews.pk/middle-east/uae-withdraws-from-quad-grouping-set-up-to-end-war-in-sudan-3008732"
+    },
+    {
+      "nome": "Alhurra",
+      "url": "https://alhurra.com/en/59026"
+    },
+    {
+      "nome": "bne IntelliNews",
+      "url": "https://www.intellinews.com/uae-quits-sudan-peace-quad-as-the-rsf-it-is-accused-of-arming-loses-ground-490316/"
+    },
+    {
+      "nome": "Reuters via The Star (roteiro do Quad)",
+      "url": "https://www.thestar.com.my/news/world/2025/09/13/us-saudi-arabia-uae-egypt-propose-roadmap-for-sudan-peace"
+    },
+    {
+      "nome": "Ministério das Relações Exteriores dos EAU (12 set 2025)",
+      "url": "https://www.mofa.gov.ae/en/MediaHub/News/2025/9/12/12-9-2025-UAE-Sudan"
+    },
+    {
+      "nome": "AP via Yahoo (deserções, ACLED)",
+      "url": "https://www.yahoo.com/news/world/articles/tide-shifts-sudan-war-commanders-131454581.html"
+    },
+    {
+      "nome": "Daily News Egypt",
+      "url": "https://africa.dailynewsegypt.com/sudan-rsf-defections/"
+    },
+    {
+      "nome": "Eastleigh Voice",
+      "url": "https://eastleighvoice.co.ke/sudan/430925/rsf-senior-commander-mohamed-hamid-defects-to-sudanese-army-adding-to-growing-list-of-defections"
+    },
+    {
+      "nome": "ONU News (jan 2026)",
+      "url": "https://news.un.org/en/story/2026/01/1166730"
+    },
+    {
+      "nome": "ONU News / OCHA (ago 2026)",
+      "url": "https://news.un.org/en/story/2026/08/1168109"
+    }
+  ],
+  "busca_imagens": [
+    {
+      "id": "img02",
+      "query": "File:Sudanese armed forces soldiers in Jebal moya.jpg",
+      "alternativas": []
+    },
+    {
+      "id": "img03",
+      "query": "File:Abu Dhabi Skyline fron Corniche Rd.JPG",
+      "alternativas": []
+    },
+    {
+      "id": "img04",
+      "query": "File:Sudanese Civil War Composite Map (2025).png",
+      "alternativas": []
+    },
+    {
+      "id": "img05",
+      "query": "File:Cairo Skyline.jpg",
+      "alternativas": []
+    },
+    {
+      "id": "img06",
+      "query": "File:Flag of the Rapid Support Forces (Sudan).png",
+      "alternativas": []
+    },
+    {
+      "id": "img07",
+      "query": "File:Tawila refugees setting up shelter.jpg",
+      "alternativas": []
+    }
+  ],
+  "agendamento": {
+    "data_hora": "2026-12-09T06:01:00-03:00",
+    "slot": "06:01"
+  },
+  "reel": {
+    "tipo": "REEL",
+    "gancho": "Os Emirados deixaram o grupo de paz e negam armar a RSF.",
+    "cenas": [
+      {
+        "imagem": "img03",
+        "texto_html": "Em 2 dez, os Emirados Árabes <em>deixaram o grupo</em> que tentava negociar a paz no Sudão."
+      },
+      {
+        "imagem": "img04",
+        "texto_html": "O Quad reunia EUA, Arábia Saudita, Egito e Emirados desde <em>setembro de 2025</em>."
+      },
+      {
+        "imagem": "img06",
+        "texto_html": "Os Emirados dizem ser só humanitários. O exército os acusa de armar as RSF. Abu Dhabi <em>nega</em>."
+      },
+      {
+        "imagem": "img02",
+        "texto_html": "Em novembro, o exército retomou mais de <em>30 localidades</em> em Kordofan, segundo o ACLED."
+      },
+      {
+        "imagem": "img04",
+        "texto_html": "Comandantes das RSF desertam quase toda semana, segundo a AP. A milícia <em>nega</em> estar enfraquecida."
+      },
+      {
+        "imagem": "img07",
+        "texto_html": "Segundo a ONU, mais de <em>9 milhões</em> de sudaneses seguem deslocados dentro do próprio país."
+      }
+    ]
+  },
+  "ia_gerado": false,
+  "imagens": [
+    {
+      "titulo": "Abu Dhabi Skyline fron Corniche Rd.JPG",
+      "autor": "FritzDaCat",
+      "licenca": "CC BY-SA 3.0",
+      "exige_credito": true,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:Abu_Dhabi_Skyline_fron_Corniche_Rd.JPG",
+      "url_download": "https://commons.wikimedia.org/wiki/Special:FilePath/Abu_Dhabi_Skyline_fron_Corniche_Rd.JPG?width=1920",
+      "largura": 4000,
+      "altura": 3000,
+      "id": "img03",
+      "arquivo": "imagens/img03.jpg",
+      "query": "File:Abu Dhabi Skyline fron Corniche Rd.JPG",
+      "credito_custom": "Arquivo: Abu Dhabi, 2013 · FritzDaCat · CC BY-SA 3.0"
+    },
+    {
+      "titulo": "Sudanese Civil War Composite Map (2025).png",
+      "autor": "PoliceClarity",
+      "licenca": "CC BY-SA 4.0",
+      "exige_credito": true,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:Sudanese_Civil_War_Composite_Map_(2025).png",
+      "url_download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Sudanese_Civil_War_Composite_Map_%282025%29.png/1920px-Sudanese_Civil_War_Composite_Map_%282025%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "largura": 10625,
+      "altura": 6276,
+      "id": "img04",
+      "arquivo": "imagens/img04.jpg",
+      "query": "File:Sudanese Civil War Composite Map (2025).png",
+      "credito_custom": "Mapa de 2025 · PoliceClarity · CC BY-SA 4.0"
+    },
+    {
+      "titulo": "Cairo Skyline.jpg",
+      "autor": "Maher Najm",
+      "licenca": "CC BY 2.0",
+      "exige_credito": true,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:Cairo_Skyline.jpg",
+      "url_download": "https://commons.wikimedia.org/wiki/Special:FilePath/Cairo_Skyline.jpg?width=1920",
+      "largura": 7186,
+      "altura": 3556,
+      "id": "img05",
+      "arquivo": "imagens/img05.jpg",
+      "query": "File:Cairo Skyline.jpg",
+      "credito_custom": "Arquivo: Cairo · M. Najm · CC BY 2.0"
+    },
+    {
+      "titulo": "Flag of the Rapid Support Forces (Sudan).png",
+      "autor": "MartinKassemJ120",
+      "licenca": "CC0",
+      "exige_credito": false,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Rapid_Support_Forces_(Sudan).png",
+      "url_download": "https://upload.wikimedia.org/wikipedia/commons/0/01/Flag_of_the_Rapid_Support_Forces_%28Sudan%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "largura": 1800,
+      "altura": 1200,
+      "id": "img06",
+      "arquivo": "imagens/img06.jpg",
+      "query": "File:Flag of the Rapid Support Forces (Sudan).png",
+      "credito_custom": "Emblema das RSF · CC0"
+    },
+    {
+      "titulo": "Tawila refugees setting up shelter.jpg",
+      "autor": "Mohamed Elgoni for the United Nations Office for the Coordination of Humanitarian Affairs (UNOCHA)",
+      "licenca": "CC BY-SA 2.0",
+      "exige_credito": true,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:Tawila_refugees_setting_up_shelter.jpg",
+      "url_download": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Tawila_refugees_setting_up_shelter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "largura": 1170,
+      "altura": 531,
+      "id": "img07",
+      "arquivo": "imagens/img07.jpg",
+      "query": "File:Tawila refugees setting up shelter.jpg",
+      "credito_custom": "Arquivo: Tawila, Darfur · M. Elgoni/OCHA · CC BY-SA 2.0"
+    },
+    {
+      "titulo": "Sudanese armed forces soldiers in Jebal moya.jpg",
+      "autor": "Desconhecido",
+      "licenca": "CC0",
+      "exige_credito": false,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:Sudanese_armed_forces_soldiers_in_Jebal_moya.jpg",
+      "url_download": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Sudanese_armed_forces_soldiers_in_Jebal_moya.jpg",
+      "largura": 1600,
+      "altura": 900,
+      "id": "img02",
+      "arquivo": "imagens/img02.jpg",
+      "query": "File:Sudanese armed forces soldiers in Jebal moya.jpg",
+      "credito_custom": "Arquivo: soldados sudaneses, out 2024 · CC0"
+    }
+  ]
+}
