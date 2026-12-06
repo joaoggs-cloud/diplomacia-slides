@@ -1,0 +1,246 @@
+{
+  "slug": "2026-12-10-israel-eisenkot-governo-minoria",
+  "titulo_interno": "Eisenkot diz ter formado governo em Israel; maioria frágil e voto de confiança no Knesset decidem",
+  "status": "rascunho",
+  "estilo": "clean",
+  "pilar": "diplomacia",
+  "categoria": "Política · Israel",
+  "gancho_tipo": "contradicao",
+  "usar_hashtags_base": false,
+  "capa": {
+    "imagem": "img02",
+    "titulo_html": "Eisenkot diz ter formado o governo de Israel. Falta o <span class=\"hl\">voto de confiança</span>",
+    "gancho": "A coalizão fica abaixo de 61 cadeiras e depende de partidos que não vão votar contra.",
+    "credito": "Arquivo: Knesset · Fallaner · CC BY-SA 4.0",
+    "foco": "50% 50%"
+  },
+  "slides": [
+    {
+      "imagem": "img06",
+      "texto_html": "Nas eleições de 27 out, o bloco de Netanyahu ficou com <strong>53</strong> das 120 cadeiras do Knesset, o bloco de oposição liderado por Gadi Eisenkot com <strong>48</strong> e os partidos árabes com <strong>19</strong>. A maioria é de 61. Nenhum bloco chegou lá.",
+      "foco": "50% 50%"
+    },
+    {
+      "imagem": "img08",
+      "texto_html": "Em 8 nov, o presidente Isaac Herzog encarregou Eisenkot de formar governo, com prazo até a noite de 6 dez. Horas antes do fim, Eisenkot disse a Herzog que conseguiu e levará o governo ao Knesset. Dispensou a prorrogação de 14 dias.",
+      "foco": "50% 100%"
+    },
+    {
+      "imagem": "img04",
+      "texto_html": "Assinaram acordos o Yisrael Beiteinu, de Lieberman, os Democratas, de Yair Golan, e a dissidência B'Yachad. Em 1 dez, entraram Naftali Bennett e Yair Lapid. Ainda assim, a coalizão fica abaixo de 61 e conta com apoio externo de partidos árabes.",
+      "foco": "50% 50%"
+    },
+    {
+      "imagem": "img06",
+      "texto_html": "Segundo o Haaretz e a JTA, a Lista Árabe Unida (Ra'am) deve se abster e o Balad sinalizou que não votaria contra. O Judaísmo da Torá Unido, com 7 cadeiras, não decidiu e ameaçou votar contra se a posse vier antes de acordo.",
+      "factbox": {
+        "label": "Pendente",
+        "texto": "O governo precisa vencer o voto de confiança no Knesset."
+      },
+      "foco": "15% 80%"
+    },
+    {
+      "imagem": "img02",
+      "texto_html": "Antes do prazo, Netanyahu propôs um rodízio no cargo, segundo o Washington Post. Eisenkot recusou. O ministro Smotrich acusou Eisenkot de rejeitar ofertas de unidade. Eisenkot disse que Netanyahu fala em público o contrário do que diz a portas fechadas.",
+      "foco": "100% 100%"
+    },
+    {
+      "imagem": "img05",
+      "texto_html": "Sobre o Irã, Eisenkot diz que mudança de regime não pode ser objetivo de guerra, mas compartilha a meta de impedir uma bomba nuclear iraniana. Em 30 nov, Trump disse não apoiar um ataque israelense ao Irã até haver um novo governo.",
+      "foco": "50% 50%"
+    },
+    {
+      "imagem": "img04",
+      "texto_html": "Até 6 dez, data desta apuração, o voto de confiança ainda não havia acontecido. Netanyahu segue como primeiro-ministro interino até a posse de um novo governo, que só se constitui depois de o Knesset expressar confiança nele.",
+      "foco": "90% 20%"
+    }
+  ],
+  "cta": {
+    "titulo": "Envie para quem acompanha o Oriente Médio",
+    "subtitulo": "e siga a página para as próximas atualizações"
+  },
+  "legenda": "Eisenkot diz ter formado o governo de Israel, mas ainda precisa passar pelo voto de confiança no Knesset. A coalizão fica abaixo de 61 cadeiras e depende de partidos que não devem votar contra.\n\nNas eleições de 27 out, o bloco de Netanyahu ficou com 53 das 120 cadeiras, o de oposição liderado por Eisenkot com 48 e os partidos árabes com 19. Em 8 nov, o presidente Isaac Herzog encarregou Eisenkot de formar governo. Em 6 dez, horas antes do fim do prazo, ele disse que conseguiu e dispensou a prorrogação. Segundo o Haaretz e a JTA, a Lista Árabe Unida deve se abster e o Balad sinalizou que não votaria contra; o Judaísmo da Torá Unido ainda não decidiu. Netanyahu segue como primeiro-ministro interino. Até 6 dez, o voto não havia acontecido.\n\nFotos de arquivo, anteriores aos fatos.\n\nArraste para o lado.",
+  "primeiro_comentario": "",
+  "hashtags": [
+    "#israel",
+    "#knesset",
+    "#eisenkot",
+    "#netanyahu",
+    "#orientemedio",
+    "#geopolitica"
+  ],
+  "alt_text": "Carrossel sobre a tentativa de Gadi Eisenkot de formar governo em Israel e o voto de confiança pendente no Knesset, com fotos de arquivo do parlamento israelense e de Teerã.",
+  "fontes": [
+    {
+      "nome": "Times of Israel (cadeiras)",
+      "url": "https://www.timesofisrael.com/with-all-votes-counted-netanyahus-bloc-at-53-seats-eisenkots-48-arab-parties-19/"
+    },
+    {
+      "nome": "Al Jazeera (resultado confirmado, 4 nov)",
+      "url": "https://www.aljazeera.com/news/2026/11/4/israel-vote-results-confirmed-as-election-commission-rejects-fraud-claims"
+    },
+    {
+      "nome": "Washington Post (4 dez)",
+      "url": "https://www.washingtonpost.com/world/2026/12/04/eisenkot-rebuffs-11th-hour-unity-government-push-by-netanyahu/"
+    },
+    {
+      "nome": "Jerusalem Post",
+      "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917230"
+    },
+    {
+      "nome": "Al Jazeera (6 dez)",
+      "url": "https://aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel"
+    },
+    {
+      "nome": "JTA (6 dez)",
+      "url": "https://www.jta.org/2026/12/06/israel/eisenkot-announces-he-has-a-coalition-can-oust-netanyahu"
+    },
+    {
+      "nome": "Times of Israel liveblog (6 dez)",
+      "url": "https://www.timesofisrael.com/liveblog-december-06-2026/"
+    },
+    {
+      "nome": "NBC News",
+      "url": "https://www.nbcnews.com/world/middle-east/eisenkot-israel-new-prime-minister-netanyahu-coalition-knesset-rcna612158"
+    },
+    {
+      "nome": "Al Jazeera (1 dez)",
+      "url": "https://aljazeera.com/news/2026/12/1/israels-eisenkot-reaches-coalition-deal-with-naftali-bennett-yair-lapid"
+    },
+    {
+      "nome": "Haaretz (6 dez)",
+      "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-06/ty-article/.premium/eisenkot-set-to-announce-government-sunday-eyes-monday-swearing-in/000001a2-4a64-df29-afbb-7fed9a7d0000"
+    },
+    {
+      "nome": "Haaretz (Likud ataca)",
+      "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-06/ty-article/.premium/likud-and-netanyahu-allies-attack-eisenkot-after-he-says-he-formed-a-government/000001a2-4ccb-d3d1-a3a3-efdbd7730000"
+    },
+    {
+      "nome": "Times of Israel (Netanyahu x Eisenkot, Irã)",
+      "url": "https://www.timesofisrael.com/netanyahu-eisenkot-spar-over-perception-of-iran-as-an-immediate-security-threat/"
+    },
+    {
+      "nome": "CNN (perfil de Eisenkot, 24 out)",
+      "url": "https://www.cnn.com/2026/10/24/middleeast/gadi-eisenkot-israel-election-netanyahu-intl"
+    },
+    {
+      "nome": "Axios (Trump, 30 nov)",
+      "url": "https://www.axios.com/2026/11/30/trump-netanyahu-iran-strikes-new-government"
+    },
+    {
+      "nome": "Times of Israel (Trump, 30 nov)",
+      "url": "https://www.timesofisrael.com/trump-says-he-doesnt-support-an-israeli-strike-on-iran-until-new-government-in-place/"
+    },
+    {
+      "nome": "Knesset, Lei Básica: O Governo",
+      "url": "https://main.knesset.gov.il/EN/activity/Documents/BasicLawsPDF/BasicLawTheGovernment.pdf"
+    }
+  ],
+  "busca_imagens": [
+    {
+      "id": "img02",
+      "query": "File:Holy Land 2018 (2) P146 Jerusalem Knesset building.jpg",
+      "alternativas": []
+    },
+    {
+      "id": "img06",
+      "query": "File:Flickr - Government Press Office (GPO) - The Knesset Building in Jerusalem.jpg",
+      "alternativas": []
+    },
+    {
+      "id": "img08",
+      "query": "File:Holy Land 2018 (2) P147 Jerusalem Knesset building.jpg",
+      "alternativas": []
+    },
+    {
+      "id": "img04",
+      "query": "File:PikiWiki Israel 7260 Knesset-Room.jpg",
+      "alternativas": []
+    },
+    {
+      "id": "img05",
+      "query": "File:Milad tower as seen from Azadi square.jpg",
+      "alternativas": []
+    }
+  ],
+  "agendamento": {
+    "data_hora": "2026-12-10T06:01:00-03:00",
+    "slot": "06:01"
+  },
+  "reel": {
+    "gerar": false
+  },
+  "ia_gerado": false,
+  "imagens": [
+    {
+      "titulo": "Holy Land 2018 (2) P146 Jerusalem Knesset building.jpg",
+      "autor": "Fallaner",
+      "licenca": "CC BY-SA 4.0",
+      "exige_credito": true,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:Holy_Land_2018_(2)_P146_Jerusalem_Knesset_building.jpg",
+      "url_download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Holy_Land_2018_%282%29_P146_Jerusalem_Knesset_building.jpg/1920px-Holy_Land_2018_%282%29_P146_Jerusalem_Knesset_building.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "largura": 5184,
+      "altura": 3888,
+      "id": "img02",
+      "arquivo": "imagens/img02.jpg",
+      "query": "File:Holy Land 2018 (2) P146 Jerusalem Knesset building.jpg",
+      "credito_custom": "Arquivo: Knesset · Fallaner · CC BY-SA 4.0"
+    },
+    {
+      "titulo": "PikiWiki Israel 7260 Knesset-Room.jpg",
+      "autor": "איציק אדרי-Itzik Edri",
+      "licenca": "CC BY 2.5",
+      "exige_credito": true,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_7260_Knesset-Room.jpg",
+      "url_download": "https://upload.wikimedia.org/wikipedia/commons/1/13/PikiWiki_Israel_7260_Knesset-Room.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "largura": 1500,
+      "altura": 1000,
+      "id": "img04",
+      "arquivo": "imagens/img04.jpg",
+      "query": "File:PikiWiki Israel 7260 Knesset-Room.jpg",
+      "credito_custom": "Arquivo: plenário do Knesset · I. Edri · CC BY 2.5"
+    },
+    {
+      "titulo": "Milad tower as seen from Azadi square.jpg",
+      "autor": "Okruz",
+      "licenca": "CC0",
+      "exige_credito": false,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:Milad_tower_as_seen_from_Azadi_square.jpg",
+      "url_download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Milad_tower_as_seen_from_Azadi_square.jpg/1920px-Milad_tower_as_seen_from_Azadi_square.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "largura": 4014,
+      "altura": 2676,
+      "id": "img05",
+      "arquivo": "imagens/img05.jpg",
+      "query": "File:Milad tower as seen from Azadi square.jpg",
+      "credito_custom": "Arquivo: Teerã · Okruz · CC0"
+    },
+    {
+      "titulo": "Flickr - Government Press Office (GPO) - The Knesset Building in Jerusalem.jpg",
+      "autor": "Tsvika Israeli",
+      "licenca": "CC BY-SA 3.0",
+      "exige_credito": true,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_(GPO)_-_The_Knesset_Building_in_Jerusalem.jpg",
+      "url_download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Flickr_-_Government_Press_Office_%28GPO%29_-_The_Knesset_Building_in_Jerusalem.jpg/1920px-Flickr_-_Government_Press_Office_%28GPO%29_-_The_Knesset_Building_in_Jerusalem.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "largura": 3072,
+      "altura": 2048,
+      "id": "img06",
+      "arquivo": "imagens/img06.jpg",
+      "query": "File:Flickr - Government Press Office (GPO) - The Knesset Building in Jerusalem.jpg",
+      "credito_custom": "Arquivo: Knesset, vista aérea · T. Israeli · CC BY-SA 3.0"
+    },
+    {
+      "titulo": "Holy Land 2018 (2) P147 Jerusalem Knesset building.jpg",
+      "autor": "Fallaner",
+      "licenca": "CC BY-SA 4.0",
+      "exige_credito": true,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:Holy_Land_2018_(2)_P147_Jerusalem_Knesset_building.jpg",
+      "url_download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Holy_Land_2018_%282%29_P147_Jerusalem_Knesset_building.jpg/1920px-Holy_Land_2018_%282%29_P147_Jerusalem_Knesset_building.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "largura": 5184,
+      "altura": 3888,
+      "id": "img08",
+      "arquivo": "imagens/img08.jpg",
+      "query": "File:Holy Land 2018 (2) P147 Jerusalem Knesset building.jpg",
+      "credito_custom": "Arquivo: Knesset · Fallaner · CC BY-SA 4.0"
+    }
+  ]
+}
