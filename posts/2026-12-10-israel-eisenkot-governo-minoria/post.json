@@ -10,38 +10,38 @@
   "capa": {
     "imagem": "img02",
     "titulo_html": "Eisenkot diz ter formado o governo de Israel. Falta o <span class=\"hl\">voto de confiança</span>",
-    "gancho": "A coalizão fica abaixo de 61 cadeiras e depende de partidos que não vão votar contra.",
+    "gancho": "A coalizão fica abaixo de 61 cadeiras e depende da abstenção de partidos árabes.",
     "credito": "Arquivo: Knesset · Fallaner · CC BY-SA 4.0",
     "foco": "50% 50%"
   },
   "slides": [
     {
       "imagem": "img06",
-      "texto_html": "Nas eleições de 27 out, o bloco de Netanyahu ficou com <strong>53</strong> das 120 cadeiras do Knesset, o bloco de oposição liderado por Gadi Eisenkot com <strong>48</strong> e os partidos árabes com <strong>19</strong>. A maioria é de 61. Nenhum bloco chegou lá.",
+      "texto_html": "Em 27 out, o bloco de Benjamin Netanyahu (Likud) ficou com <strong>53</strong> das 120 cadeiras do Knesset, o bloco de oposição liderado por Gadi Eisenkot (Yashar) com <strong>48</strong> e os partidos árabes com <strong>19</strong>. A maioria é de 61. Ninguém chegou lá.",
       "foco": "50% 50%"
     },
     {
-      "imagem": "img08",
+      "imagem": "img09",
       "texto_html": "Em 8 nov, o presidente Isaac Herzog encarregou Eisenkot de formar governo, com prazo até a noite de 6 dez. Horas antes do fim, Eisenkot disse a Herzog que conseguiu e levará o governo ao Knesset. Dispensou a prorrogação de 14 dias.",
-      "foco": "50% 100%"
+      "foco": "50% 50%"
     },
     {
       "imagem": "img04",
-      "texto_html": "Assinaram acordos o Yisrael Beiteinu, de Lieberman, os Democratas, de Yair Golan, e a dissidência B'Yachad. Em 1 dez, entraram Naftali Bennett e Yair Lapid. Ainda assim, a coalizão fica abaixo de 61 e conta com apoio externo de partidos árabes.",
+      "texto_html": "Lieberman (Yisrael Beiteinu) e Yair Golan (Democratas) assinaram acordos. A B'Yachad, de Naftali Bennett e Yair Lapid, aderiu em 1 dez e depois rachou: Bennett ficou de fora, seis deputados foram para o Yashar e Lapid seguiu com ele. A coalizão fica abaixo de 61.",
       "foco": "50% 50%"
     },
     {
-      "imagem": "img06",
+      "imagem": "img10",
       "texto_html": "Segundo o Haaretz e a JTA, a Lista Árabe Unida (Ra'am) deve se abster e o Balad sinalizou que não votaria contra. O Judaísmo da Torá Unido, com 7 cadeiras, não decidiu e ameaçou votar contra se a posse vier antes de acordo.",
       "factbox": {
         "label": "Pendente",
         "texto": "O governo precisa vencer o voto de confiança no Knesset."
       },
-      "foco": "15% 80%"
+      "foco": "50% 50%"
     },
     {
       "imagem": "img02",
-      "texto_html": "Antes do prazo, Netanyahu propôs um rodízio no cargo, segundo o Washington Post. Eisenkot recusou. O ministro Smotrich acusou Eisenkot de rejeitar ofertas de unidade. Eisenkot disse que Netanyahu fala em público o contrário do que diz a portas fechadas.",
+      "texto_html": "Netanyahu propôs um rodízio no cargo, com Eisenkot primeiro, segundo o Washington Post. Eisenkot recusou e disse que o discurso público de unidade não corresponde ao que se diz a portas fechadas. O ministro Bezalel Smotrich (Sionismo Religioso) acusou Eisenkot de rejeitar ofertas de unidade.",
       "foco": "100% 100%"
     },
     {
@@ -50,16 +50,16 @@
       "foco": "50% 50%"
     },
     {
-      "imagem": "img04",
-      "texto_html": "Até 6 dez, data desta apuração, o voto de confiança ainda não havia acontecido. Netanyahu segue como primeiro-ministro interino até a posse de um novo governo, que só se constitui depois de o Knesset expressar confiança nele.",
-      "foco": "90% 20%"
+      "imagem": "img11",
+      "texto_html": "Até 6 dez, o Knesset ainda não havia marcado o voto de confiança, que deve ocorrer em até sete dias. Netanyahu segue como primeiro-ministro interino até a posse de um novo governo, que só se constitui depois de o Knesset expressar confiança nele.",
+      "foco": "50% 50%"
     }
   ],
   "cta": {
     "titulo": "Envie para quem acompanha o Oriente Médio",
     "subtitulo": "e siga a página para as próximas atualizações"
   },
-  "legenda": "Eisenkot diz ter formado o governo de Israel, mas ainda precisa passar pelo voto de confiança no Knesset. A coalizão fica abaixo de 61 cadeiras e depende de partidos que não devem votar contra.\n\nNas eleições de 27 out, o bloco de Netanyahu ficou com 53 das 120 cadeiras, o de oposição liderado por Eisenkot com 48 e os partidos árabes com 19. Em 8 nov, o presidente Isaac Herzog encarregou Eisenkot de formar governo. Em 6 dez, horas antes do fim do prazo, ele disse que conseguiu e dispensou a prorrogação. Segundo o Haaretz e a JTA, a Lista Árabe Unida deve se abster e o Balad sinalizou que não votaria contra; o Judaísmo da Torá Unido ainda não decidiu. Netanyahu segue como primeiro-ministro interino. Até 6 dez, o voto não havia acontecido.\n\nFotos de arquivo, anteriores aos fatos.\n\nArraste para o lado.",
+  "legenda": "Eisenkot diz ter formado o governo de Israel, mas ainda precisa passar pelo voto de confiança no Knesset. A coalizão fica abaixo de 61 cadeiras e depende da abstenção de partidos árabes.\n\nNas eleições de 27 out, o bloco de Netanyahu ficou com 53 das 120 cadeiras, o de oposição liderado por Eisenkot com 48 e os partidos árabes com 19. Em 8 nov, o presidente Isaac Herzog encarregou Eisenkot de formar governo. Em 6 dez, horas antes do fim do prazo, ele disse que conseguiu e dispensou a prorrogação. Segundo o Haaretz e a JTA, a Lista Árabe Unida deve se abster e o Balad sinalizou que não votaria contra; o Judaísmo da Torá Unido ainda não decidiu. Netanyahu segue como primeiro-ministro interino. Até 6 dez, o Knesset ainda não havia marcado o voto de confiança, que deve ocorrer em até sete dias.\n\nFotos de arquivo, anteriores aos fatos.\n\nArraste para o lado.",
   "primeiro_comentario": "",
   "hashtags": [
     "#israel",
@@ -134,6 +134,18 @@
     {
       "nome": "Knesset, Lei Básica: O Governo",
       "url": "https://main.knesset.gov.il/EN/activity/Documents/BasicLawsPDF/BasicLawTheGovernment.pdf"
+    },
+    {
+      "nome": "JNS (seis deputados da B'Yachad com o Yashar)",
+      "url": "https://www.jns.org/news/israel-news/six-byachad-mks-to-merge-with-eisenkots-yashar-party"
+    },
+    {
+      "nome": "Jerusalem Post (Lapid, Yesh Atid)",
+      "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917213"
+    },
+    {
+      "nome": "Ynet (prazo de sete dias para o voto)",
+      "url": "https://www.ynetnews.com/article/rkok8lxkxl"
     }
   ],
   "busca_imagens": [
@@ -148,11 +160,6 @@
       "alternativas": []
     },
     {
-      "id": "img08",
-      "query": "File:Holy Land 2018 (2) P147 Jerusalem Knesset building.jpg",
-      "alternativas": []
-    },
-    {
       "id": "img04",
       "query": "File:PikiWiki Israel 7260 Knesset-Room.jpg",
       "alternativas": []
@@ -160,6 +167,23 @@
     {
       "id": "img05",
       "query": "File:Milad tower as seen from Azadi square.jpg",
+      "alternativas": []
+    },
+    {
+      "id": "img09",
+      "query": "File:Knesset building 20180705.jpg",
+      "alternativas": [
+        "File:Knesset in Jerusalem Israel.jpg"
+      ]
+    },
+    {
+      "id": "img10",
+      "query": "File:Menora vor der Knesset.jpg",
+      "alternativas": []
+    },
+    {
+      "id": "img11",
+      "query": "File:Knesset Israeli Parliament Building (41404895850).jpg",
       "alternativas": []
     }
   ],
@@ -229,18 +253,43 @@
       "credito_custom": "Arquivo: Knesset, vista aérea · T. Israeli · CC BY-SA 3.0"
     },
     {
-      "titulo": "Holy Land 2018 (2) P147 Jerusalem Knesset building.jpg",
-      "autor": "Fallaner",
+      "titulo": "Knesset building 20180705.jpg",
+      "autor": "Suicasmo",
       "licenca": "CC BY-SA 4.0",
       "exige_credito": true,
-      "url_origem": "https://commons.wikimedia.org/wiki/File:Holy_Land_2018_(2)_P147_Jerusalem_Knesset_building.jpg",
-      "url_download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Holy_Land_2018_%282%29_P147_Jerusalem_Knesset_building.jpg/1920px-Holy_Land_2018_%282%29_P147_Jerusalem_Knesset_building.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url_origem": "https://commons.wikimedia.org/wiki/File:Knesset_building_20180705.jpg",
+      "url_download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Knesset_building_20180705.jpg/1920px-Knesset_building_20180705.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "largura": 5184,
-      "altura": 3888,
-      "id": "img08",
-      "arquivo": "imagens/img08.jpg",
-      "query": "File:Holy Land 2018 (2) P147 Jerusalem Knesset building.jpg",
-      "credito_custom": "Arquivo: Knesset · Fallaner · CC BY-SA 4.0"
+      "altura": 3456,
+      "id": "img09",
+      "arquivo": "imagens/img09.jpg",
+      "query": "File:Knesset building 20180705.jpg"
+    },
+    {
+      "titulo": "Menora vor der Knesset.jpg",
+      "autor": "Proesi",
+      "licenca": "CC BY-SA 2.0 de",
+      "exige_credito": true,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:Menora_vor_der_Knesset.jpg",
+      "url_download": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Menora_vor_der_Knesset.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "largura": 1704,
+      "altura": 2272,
+      "id": "img10",
+      "arquivo": "imagens/img10.jpg",
+      "query": "File:Menora vor der Knesset.jpg"
+    },
+    {
+      "titulo": "Knesset Israeli Parliament Building (41404895850).jpg",
+      "autor": "Gary Todd from Xinzheng, China",
+      "licenca": "CC0",
+      "exige_credito": false,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:Knesset_Israeli_Parliament_Building_(41404895850).jpg",
+      "url_download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Knesset_Israeli_Parliament_Building_%2841404895850%29.jpg/1920px-Knesset_Israeli_Parliament_Building_%2841404895850%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "largura": 6000,
+      "altura": 4000,
+      "id": "img11",
+      "arquivo": "imagens/img11.jpg",
+      "query": "File:Knesset Israeli Parliament Building (41404895850).jpg"
     }
   ]
 }
