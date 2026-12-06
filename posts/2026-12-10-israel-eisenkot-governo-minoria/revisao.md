@@ -1,3 +1,5 @@
+APROVADO (coordenador, 6 dez, após rodada 2): correções 1–6 aplicadas. Slide 8, capa, factbox e legenda devem ser reconferidos na noite de 9 dez (voto de confiança); sem reconferência, não publicar em 10 dez.
+
 REPROVADO
 
 Revisão do post 2026-12-10-israel-eisenkot-governo-minoria (commit 97766e6), feita em 6 dez 2026, por volta das 18h de Brasília.
