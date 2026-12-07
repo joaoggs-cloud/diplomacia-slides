@@ -111,6 +111,10 @@
       "data": "2026-12-05",
       "mudanca": "reels.tipo TRIAL_REEL -> REEL",
       "motivo": "Instagram recusou Reel de teste (seguidores insuficientes); Reel do Sparta II falhou em 4 dez."
+    },
+    {
+      "data": "2026-12-07",
+      "motivo": "Análise semanal: sem mudanças. 35 posts medidos, alcance médio 6,1; os 7 posts de 1 a 6/12 (Líbia, Estônia, Kuwait, Ponte da Crimeia, Sparta II, drones em Moscou, Israel-Irã) tiveram alcance médio 4,9, abaixo dos 8,0 dos 4 posts de 16 a 20/11 (queda de 39%, mas amostra pequena e retomada após pausa de 20 a 30/11). 21 seguidores, sem ganho (alcance da conta 1 a 5/12: 26 no total, contra 40 e 47 nas duas semanas de novembro). 0 salvamentos e 0 compartilhamentos na semana; 1 a 2 curtidas por post. Frequência 7/sem (mínima), horário fixo 06:01 e fase mantidos; Metricool segue sem dados de melhor horário (tudo zero). Pesos de pilares inalterados (amostra pequena). Pearl Harbor (7/12) saiu às 06:01; Reel das 19:01 segue pendente. Reel do Sparta falhou (Trial Reel sem seguidores suficientes), tipo já em REEL. Recomendação ao João: sem mudança de horário; aguardar o desempenho do primeiro Reel comum (7/12) antes de ajustar dias ou horário dos Reels."
     }
   ],
   "frequencia_minima": 7,
