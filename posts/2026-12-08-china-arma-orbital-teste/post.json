@@ -9,8 +9,8 @@
   "usar_hashtags_base": true,
   "capa": {
     "imagem": "img01",
-    "titulo_html": "Os EUA admitiram em setembro ter armas em órbita. A China <span class=\"hl\">teria testado</span> uma em outubro",
-    "gancho": "Os EUA não dizem quais são as suas. A China diz não ter conhecimento do teste.",
+    "titulo_html": "Os EUA admitiram em setembro ter armas em órbita. Agora dizem que a China <span class=\"hl\">testou uma</span> em outubro",
+    "gancho": "Um almirante americano diz que a arma chinesa interceptou um míssil. Pequim não confirma.",
     "credito": "Foto de arquivo: Terra vista da órbita · NASA",
     "foco": "50% 50%"
   },
@@ -22,7 +22,7 @@
     },
     {
       "imagem": "img03",
-      "texto_html": "Em 4 dez, a Reuters acrescentou, citando três fontes, que o disparo partiu do satélite Shiyan-33 contra um míssil lançado da Terra. Não se sabe se acertou. A mídia estatal chinesa diz que a missão do satélite é científica.",
+      "texto_html": "Em 4 dez, a Reuters acrescentou, citando três fontes, que o disparo partiu do satélite Shiyan-33 contra um míssil lançado da Terra. No fim de semana, o almirante Samuel Paparo, chefe do Comando Indo-Pacífico dos EUA, disse que a arma <strong>interceptou o míssil</strong>.",
       "foco": "50% 50%"
     },
     {
@@ -32,7 +32,7 @@
     },
     {
       "imagem": "img04",
-      "texto_html": "Pequim não confirmou o teste. A embaixada chinesa em Washington disse não ter conhecimento dele, que a China defende o uso pacífico do espaço e que se opõe a uma corrida armamentista no espaço.",
+      "texto_html": "Pequim não confirmou o teste. A embaixada chinesa em Washington disse não ter conhecimento dele, que a China defende o uso pacífico do espaço e que se opõe a uma corrida armamentista no espaço. A mídia estatal diz que o Shiyan-33 é científico.",
       "foco": "50% 50%"
     },
     {
@@ -60,7 +60,7 @@
     "titulo": "Envie para quem acompanha tecnologia militar",
     "subtitulo": "e siga a página para as próximas atualizações"
   },
-  "legenda": "Os EUA admitiram em setembro ter armas em órbita. A China teria testado uma em outubro, segundo a Reuters, que cita fontes anônimas. Nenhum dos dois governos diz o que esses sistemas são.\n\nEm 1º dez, a Reuters relatou que o teste ocorreu em órbita baixa, no fim de outubro. Em 4 dez, acrescentou que o disparo partiu do satélite Shiyan-33 contra um míssil lançado da Terra, sem saber se acertou. Um funcionário do Pentágono disse que o órgão está ciente e que o espaço é tratado como domínio de combate. A embaixada chinesa em Washington disse não ter conhecimento do teste e que a China se opõe a uma corrida armamentista no espaço. Trump afirmou que os EUA também testam armas no espaço. Em 14 set, o secretário da Força Aérea, Troy Meink, já havia admitido armas de controle espacial americanas em órbita. Em 2007, um teste antissatélite chinês espalhou milhares de fragmentos.\n\nFotos de arquivo, anteriores aos fatos.\n\nArraste para o lado.",
+  "legenda": "Os EUA admitiram em setembro ter armas em órbita. Agora um almirante americano diz que a China testou uma em outubro e interceptou um míssil. Pequim não confirma, e nenhum dos dois governos diz o que esses sistemas são.\n\nEm 1º dez, a Reuters relatou que o teste ocorreu em órbita baixa, no fim de outubro. Em 4 dez, acrescentou que o disparo partiu do satélite Shiyan-33 contra um míssil lançado da Terra. No fim de semana, o almirante Samuel Paparo, chefe do Comando Indo-Pacífico dos EUA, disse que a arma interceptou o míssil; o Pentágono confirmou o teste. Um funcionário do Pentágono disse que o órgão está ciente e que o espaço é tratado como domínio de combate. A embaixada chinesa em Washington disse não ter conhecimento do teste e que a China se opõe a uma corrida armamentista no espaço. Trump afirmou que os EUA também testam armas no espaço. Em 14 set, o secretário da Força Aérea, Troy Meink, já havia admitido armas de controle espacial americanas em órbita. Em 2007, um teste antissatélite chinês espalhou milhares de fragmentos.\n\nFotos de arquivo, anteriores aos fatos.\n\nArraste para o lado.",
   "primeiro_comentario": "",
   "hashtags": [
     "#forcaespacial",
@@ -143,6 +143,14 @@
     {
       "nome": "NASA ODQN v12i1 (Fengyun-1C, 1 ano depois)",
       "url": "https://www.orbitaldebris.jsc.nasa.gov/newsletter/pdfs/ODQNv12i1.pdf"
+    },
+    {
+      "nome": "CNN via KTVZ (Paparo, 6 dez)",
+      "url": "https://ktvz.com/politics/cnn-us-politics/2026/12/06/chinese-space-weapon-intercepted-a-missile-in-test-us-admiral-says/"
+    },
+    {
+      "nome": "UPI (Paparo, 6 dez)",
+      "url": "https://www.upi.com/Top_News/US/2026/12/06/china-space-weapon/3301796598786"
     }
   ],
   "busca_imagens": [
