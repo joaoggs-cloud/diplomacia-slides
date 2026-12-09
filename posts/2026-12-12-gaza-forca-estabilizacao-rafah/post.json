@@ -72,33 +72,225 @@
   ],
   "alt_text": "Carrossel sobre o plano da força internacional de estabilização para entrar em Gaza, com fotos de arquivo de Rafah, da passagem de Kerem Shalom e do Conselho de Segurança da ONU.",
   "fontes": [
-    {"nome": "Defense News (3 dez)", "url": "https://defensenews.com/global/mideast-africa/2026/12/03/us-general-outlines-gaza-peacekeeping-deployment-of-500-troops"},
-    {"nome": "Cyprus Mail (3 dez)", "url": "https://cyprus-mail.com/2026/12/03/us-backed-peacekeeping-force-to-enter-gaza-within-60-days-commander-says"},
-    {"nome": "Jerusalem Post", "url": "https://www.jpost.com/middle-east/article-916994"},
-    {"nome": "Middle East Eye", "url": "https://www.middleeasteye.net/live-blog/live-blog-update/morocco-kosovo-albania-contribute-troops-international-gaza-force"},
-    {"nome": "Anadolu (500 soldados)", "url": "https://www.aa.com.tr/en/middle-east/gaza-stabilization-force-aims-to-deploy-up-to-500-troops-within-60-days-commander/4146798"},
-    {"nome": "Times of Israel (29 nov)", "url": "https://www.timesofisrael.com/israel-approves-initial-deployment-of-international-force-in-gaza-after-us-pressure/"},
-    {"nome": "Axios (29 nov)", "url": "https://www.axios.com/2026/11/29/israel-approves-deployment-gaza-international-force"},
-    {"nome": "The Hill", "url": "https://thehill.com/homenews/6247491-israeli-cabinet-backs-international-forces-initial-gaza-deployment/"},
-    {"nome": "Al Jazeera (30 nov)", "url": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas"},
-    {"nome": "Arab News", "url": "https://www.arabnews.jp/en/middle-east/israel-approves-pilot-deployment-of-gaza-stabilization-force-3001677"},
-    {"nome": "NPR (Resolução 2803)", "url": "https://www.npr.org/2025/11/17/g-s1-98183/un-us-gaza-international-stabilization-force"},
-    {"nome": "Just Security (Resolução 2803)", "url": "https://www.justsecurity.org/125993/resolution-2803-international-stabilization-force/"},
-    {"nome": "Xinhua (3 dez)", "url": "https://english.news.cn/20261203/154f15e2a213402cbf53cd5322a63cab/c.html"},
-    {"nome": "Anadolu (mortos desde a trégua)", "url": "https://www.aa.com.tr/en/world/5-palestinians-killed-in-fresh-israeli-attacks-in-gaza-amid-ceasefire-violations/4144152"},
-    {"nome": "Al Jazeera (Palestine Weekly, 8 dez)", "url": "https://www.aljazeera.com/news/2026/12/8/palestine-weekly-eisenkot-announces-new-coalition-amid-settler-pogroms"}
+    {
+      "nome": "Defense News (3 dez)",
+      "url": "https://defensenews.com/global/mideast-africa/2026/12/03/us-general-outlines-gaza-peacekeeping-deployment-of-500-troops"
+    },
+    {
+      "nome": "Cyprus Mail (3 dez)",
+      "url": "https://cyprus-mail.com/2026/12/03/us-backed-peacekeeping-force-to-enter-gaza-within-60-days-commander-says"
+    },
+    {
+      "nome": "Jerusalem Post",
+      "url": "https://www.jpost.com/middle-east/article-916994"
+    },
+    {
+      "nome": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/morocco-kosovo-albania-contribute-troops-international-gaza-force"
+    },
+    {
+      "nome": "Anadolu (500 soldados)",
+      "url": "https://www.aa.com.tr/en/middle-east/gaza-stabilization-force-aims-to-deploy-up-to-500-troops-within-60-days-commander/4146798"
+    },
+    {
+      "nome": "Times of Israel (29 nov)",
+      "url": "https://www.timesofisrael.com/israel-approves-initial-deployment-of-international-force-in-gaza-after-us-pressure/"
+    },
+    {
+      "nome": "Axios (29 nov)",
+      "url": "https://www.axios.com/2026/11/29/israel-approves-deployment-gaza-international-force"
+    },
+    {
+      "nome": "The Hill",
+      "url": "https://thehill.com/homenews/6247491-israeli-cabinet-backs-international-forces-initial-gaza-deployment/"
+    },
+    {
+      "nome": "Al Jazeera (30 nov)",
+      "url": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas"
+    },
+    {
+      "nome": "Arab News",
+      "url": "https://www.arabnews.jp/en/middle-east/israel-approves-pilot-deployment-of-gaza-stabilization-force-3001677"
+    },
+    {
+      "nome": "NPR (Resolução 2803)",
+      "url": "https://www.npr.org/2025/11/17/g-s1-98183/un-us-gaza-international-stabilization-force"
+    },
+    {
+      "nome": "Just Security (Resolução 2803)",
+      "url": "https://www.justsecurity.org/125993/resolution-2803-international-stabilization-force/"
+    },
+    {
+      "nome": "Xinhua (3 dez)",
+      "url": "https://english.news.cn/20261203/154f15e2a213402cbf53cd5322a63cab/c.html"
+    },
+    {
+      "nome": "Anadolu (mortos desde a trégua)",
+      "url": "https://www.aa.com.tr/en/world/5-palestinians-killed-in-fresh-israeli-attacks-in-gaza-amid-ceasefire-violations/4144152"
+    },
+    {
+      "nome": "Al Jazeera (Palestine Weekly, 8 dez)",
+      "url": "https://www.aljazeera.com/news/2026/12/8/palestine-weekly-eisenkot-announces-new-coalition-amid-settler-pogroms"
+    }
   ],
   "busca_imagens": [
-    {"id": "img01", "query": "File:An aerial view showing destruction in Rafah after Israeli forces withdrawal and as the ceasefire took hold, Gaza Strip.jpg", "alternativas": []},
-    {"id": "img02", "query": "File:Bombed buildings of Gaza during the Gaza war 2023-2025 03.jpg", "alternativas": []},
-    {"id": "img03", "query": "File:UN Security Council Nov 16 2023.jpg", "alternativas": ["File:UN Security Council.jpg"]},
-    {"id": "img04", "query": "File:Family photo of the 2025 Sharm El-Sheikh Peace Summit (Daniel Torok).jpg", "alternativas": ["File:Sharm El Sheikh Summit for Peace, 13 October 2025 (Roman Ismayilov) 05.jpg"]},
-    {"id": "img05", "query": "Kerem Shalom crossing incategory:\"Kerem Shalom crossing\"", "alternativas": []},
-    {"id": "img06", "query": "File:African Lion 1.jpg", "alternativas": []},
-    {"id": "img07", "query": "File:Kosovo Army FSK-KSF Kosovo Security Force.jpg", "alternativas": []},
-    {"id": "img08", "query": "File:Palestinians live in an area destroyed by Israeli airstrike in Rafah, Gaza Strip 3.jpg", "alternativas": []}
+    {
+      "id": "img01",
+      "query": "File:An aerial view showing destruction in Rafah after Israeli forces withdrawal and as the ceasefire took hold, Gaza Strip.jpg",
+      "alternativas": []
+    },
+    {
+      "id": "img02",
+      "query": "File:Bombed buildings of Gaza during the Gaza war 2023-2025 03.jpg",
+      "alternativas": []
+    },
+    {
+      "id": "img03",
+      "query": "File:UN Security Council Nov 16 2023.jpg",
+      "alternativas": [
+        "File:UN Security Council.jpg"
+      ]
+    },
+    {
+      "id": "img04",
+      "query": "File:Family photo of the 2025 Sharm El-Sheikh Peace Summit (Daniel Torok).jpg",
+      "alternativas": [
+        "File:Sharm El Sheikh Summit for Peace, 13 October 2025 (Roman Ismayilov) 05.jpg"
+      ]
+    },
+    {
+      "id": "img05",
+      "query": "Kerem Shalom crossing incategory:\"Kerem Shalom crossing\"",
+      "alternativas": []
+    },
+    {
+      "id": "img06",
+      "query": "File:African Lion 1.jpg",
+      "alternativas": []
+    },
+    {
+      "id": "img07",
+      "query": "File:Kosovo Army FSK-KSF Kosovo Security Force.jpg",
+      "alternativas": []
+    },
+    {
+      "id": "img08",
+      "query": "File:Palestinians live in an area destroyed by Israeli airstrike in Rafah, Gaza Strip 3.jpg",
+      "alternativas": []
+    }
   ],
-  "agendamento": {"data_hora": "2026-12-12T06:01:00-03:00", "slot": "06:01"},
-  "reel": {"gerar": false},
-  "ia_gerado": false
+  "agendamento": {
+    "data_hora": "2026-12-12T06:01:00-03:00",
+    "slot": "06:01"
+  },
+  "reel": {
+    "gerar": false
+  },
+  "ia_gerado": false,
+  "imagens": [
+    {
+      "titulo": "An aerial view showing destruction in Rafah after Israeli forces withdrawal and as the ceasefire took hold, Gaza Strip.jpg",
+      "autor": "Ashraf Amra",
+      "licenca": "CC BY-SA 3.0 igo",
+      "exige_credito": true,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:An_aerial_view_showing_destruction_in_Rafah_after_Israeli_forces_withdrawal_and_as_the_ceasefire_took_hold,_Gaza_Strip.jpg",
+      "url_download": "https://upload.wikimedia.org/wikipedia/commons/f/f6/An_aerial_view_showing_destruction_in_Rafah_after_Israeli_forces_withdrawal_and_as_the_ceasefire_took_hold%2C_Gaza_Strip.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "largura": 1024,
+      "altura": 683,
+      "id": "img01",
+      "arquivo": "imagens/img01.jpg",
+      "query": "File:An aerial view showing destruction in Rafah after Israeli forces withdrawal and as the ceasefire took hold, Gaza Strip.jpg"
+    },
+    {
+      "titulo": "Bombed buildings of Gaza during the Gaza war 2023-2025 03.jpg",
+      "autor": "Hla.bashbash",
+      "licenca": "CC BY-SA 4.0",
+      "exige_credito": true,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:Bombed_buildings_of_Gaza_during_the_Gaza_war_2023-2025_03.jpg",
+      "url_download": "https://upload.wikimedia.org/wikipedia/commons/2/27/Bombed_buildings_of_Gaza_during_the_Gaza_war_2023-2025_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "largura": 1280,
+      "altura": 960,
+      "id": "img02",
+      "arquivo": "imagens/img02.jpg",
+      "query": "File:Bombed buildings of Gaza during the Gaza war 2023-2025 03.jpg"
+    },
+    {
+      "titulo": "UN Security Council Nov 16 2023.jpg",
+      "autor": "Wikiweeki",
+      "licenca": "CC BY 4.0",
+      "exige_credito": true,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:UN_Security_Council_Nov_16_2023.jpg",
+      "url_download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/UN_Security_Council_Nov_16_2023.jpg/1920px-UN_Security_Council_Nov_16_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "largura": 4000,
+      "altura": 2556,
+      "id": "img03",
+      "arquivo": "imagens/img03.jpg",
+      "query": "File:UN Security Council Nov 16 2023.jpg"
+    },
+    {
+      "titulo": "Family photo of the 2025 Sharm El-Sheikh Peace Summit (Daniel Torok).jpg",
+      "autor": "Daniel Torok",
+      "licenca": "Public domain",
+      "exige_credito": false,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:Family_photo_of_the_2025_Sharm_El-Sheikh_Peace_Summit_(Daniel_Torok).jpg",
+      "url_download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Family_photo_of_the_2025_Sharm_El-Sheikh_Peace_Summit_%28Daniel_Torok%29.jpg/1920px-Family_photo_of_the_2025_Sharm_El-Sheikh_Peace_Summit_%28Daniel_Torok%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "largura": 3000,
+      "altura": 2000,
+      "id": "img04",
+      "arquivo": "imagens/img04.jpg",
+      "query": "File:Family photo of the 2025 Sharm El-Sheikh Peace Summit (Daniel Torok).jpg"
+    },
+    {
+      "titulo": "Special Envoy Mitchell Visits the Kerem Shalom Crossing (4748684325).jpg",
+      "autor": "U.S. Department of State",
+      "licenca": "Public domain",
+      "exige_credito": false,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:Special_Envoy_Mitchell_Visits_the_Kerem_Shalom_Crossing_(4748684325).jpg",
+      "url_download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Special_Envoy_Mitchell_Visits_the_Kerem_Shalom_Crossing_%284748684325%29.jpg/1920px-Special_Envoy_Mitchell_Visits_the_Kerem_Shalom_Crossing_%284748684325%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "largura": 2400,
+      "altura": 1800,
+      "id": "img05",
+      "arquivo": "imagens/img05.jpg",
+      "query": "Kerem Shalom crossing incategory:\"Kerem Shalom crossing\""
+    },
+    {
+      "titulo": "African Lion 1.jpg",
+      "autor": "The U.S. Army",
+      "licenca": "Public domain",
+      "exige_credito": false,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:African_Lion_1.jpg",
+      "url_download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/African_Lion_1.jpg/1920px-African_Lion_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "largura": 6816,
+      "altura": 4230,
+      "id": "img06",
+      "arquivo": "imagens/img06.jpg",
+      "query": "File:African Lion 1.jpg"
+    },
+    {
+      "titulo": "Kosovo Army FSK-KSF Kosovo Security Force.jpg",
+      "autor": "SUHEJLO",
+      "licenca": "CC BY-SA 3.0",
+      "exige_credito": true,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:Kosovo_Army_FSK-KSF_Kosovo_Security_Force.jpg",
+      "url_download": "https://upload.wikimedia.org/wikipedia/commons/4/45/Kosovo_Army_FSK-KSF_Kosovo_Security_Force.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "largura": 1644,
+      "altura": 978,
+      "id": "img07",
+      "arquivo": "imagens/img07.jpg",
+      "query": "File:Kosovo Army FSK-KSF Kosovo Security Force.jpg"
+    },
+    {
+      "titulo": "Palestinians live in an area destroyed by Israeli airstrike in Rafah, Gaza Strip 3.jpg",
+      "autor": "Ashraf Amra",
+      "licenca": "CC BY-SA 3.0 igo",
+      "exige_credito": true,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:Palestinians_live_in_an_area_destroyed_by_Israeli_airstrike_in_Rafah,_Gaza_Strip_3.jpg",
+      "url_download": "https://upload.wikimedia.org/wikipedia/commons/2/27/Palestinians_live_in_an_area_destroyed_by_Israeli_airstrike_in_Rafah%2C_Gaza_Strip_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "largura": 1024,
+      "altura": 683,
+      "id": "img08",
+      "arquivo": "imagens/img08.jpg",
+      "query": "File:Palestinians live in an area destroyed by Israeli airstrike in Rafah, Gaza Strip 3.jpg"
+    }
+  ]
 }
