@@ -9,8 +9,8 @@
   "usar_hashtags_base": false,
   "capa": {
     "imagem": "img02",
-    "titulo_html": "Eisenkot diz ter formado o governo de Israel. Falta o <span class=\"hl\">voto de confiança</span>",
-    "gancho": "A coalizão fica abaixo de 61 cadeiras e depende da abstenção de partidos árabes.",
+    "titulo_html": "Eisenkot leva o governo ao Knesset hoje. Falta o <span class=\"hl\">voto de confiança</span>",
+    "gancho": "A coalizão ganhou um partido ultraortodoxo, mas segue abaixo de 61 cadeiras.",
     "credito": "Arquivo: Knesset · Fallaner · CC BY-SA 4.0",
     "foco": "50% 50%"
   },
@@ -32,10 +32,10 @@
     },
     {
       "imagem": "img10",
-      "texto_html": "Segundo o Haaretz e a JTA, a Lista Árabe Unida (Ra'am) deve se abster e o Balad sinalizou que não votaria contra. O Judaísmo da Torá Unido, com 7 cadeiras, não decidiu e ameaçou votar contra se a posse vier antes de acordo.",
+      "texto_html": "Em 9 dez, o Judaísmo da Torá Unido, com 7 cadeiras, assinou acordo com o Yashar, de Eisenkot; dois deputados do partido ficaram de fora. Segundo a Al Jazeera, os partidos árabes devem apoiar o governo sem integrá-lo.",
       "factbox": {
-        "label": "Pendente",
-        "texto": "O governo precisa vencer o voto de confiança no Knesset."
+        "label": "Regra",
+        "texto": "O governo precisa de mais votos a favor do que contra, não de 61."
       },
       "foco": "50% 50%"
     },
@@ -51,7 +51,7 @@
     },
     {
       "imagem": "img11",
-      "texto_html": "Até 6 dez, o Knesset ainda não havia marcado o voto de confiança, que deve ocorrer em até sete dias. Netanyahu segue como primeiro-ministro interino até a posse de um novo governo, que só se constitui depois de o Knesset expressar confiança nele.",
+      "texto_html": "O voto de confiança foi marcado para a tarde de 10 dez em Israel, depois que este post foi ao ar. Netanyahu segue como primeiro-ministro interino até a posse de um novo governo, que só se constitui com a confiança do Knesset.",
       "foco": "50% 50%"
     }
   ],
@@ -59,7 +59,7 @@
     "titulo": "Envie para quem acompanha o Oriente Médio",
     "subtitulo": "e siga a página para as próximas atualizações"
   },
-  "legenda": "Eisenkot diz ter formado o governo de Israel, mas ainda precisa passar pelo voto de confiança no Knesset. A coalizão fica abaixo de 61 cadeiras e depende da abstenção de partidos árabes.\n\nNas eleições de 27 out, o bloco de Netanyahu ficou com 53 das 120 cadeiras, o de oposição liderado por Eisenkot com 48 e os partidos árabes com 19. Em 8 nov, o presidente Isaac Herzog encarregou Eisenkot de formar governo. Em 6 dez, horas antes do fim do prazo, ele disse que conseguiu e dispensou a prorrogação. Segundo o Haaretz e a JTA, a Lista Árabe Unida deve se abster e o Balad sinalizou que não votaria contra; o Judaísmo da Torá Unido ainda não decidiu. Netanyahu segue como primeiro-ministro interino. Até 6 dez, o Knesset ainda não havia marcado o voto de confiança, que deve ocorrer em até sete dias.\n\nFotos de arquivo, anteriores aos fatos.\n\nArraste para o lado.",
+  "legenda": "Eisenkot leva hoje o novo governo de Israel ao voto de confiança no Knesset. A coalizão ganhou o apoio de um partido ultraortodoxo, mas segue abaixo de 61 cadeiras.\n\nNas eleições de 27 out, o bloco de Netanyahu ficou com 53 das 120 cadeiras, o de oposição liderado por Eisenkot com 48 e os partidos árabes com 19. Em 8 nov, o presidente Isaac Herzog encarregou Eisenkot de formar governo. Em 6 dez, horas antes do fim do prazo, ele disse que conseguiu e dispensou a prorrogação. Em 9 dez, o Judaísmo da Torá Unido assinou acordo com o Yashar, sem dois de seus deputados; segundo a Al Jazeera, os partidos árabes devem apoiar o governo de fora. Basta ter mais votos a favor do que contra. A votação foi marcada para a tarde de 10 dez em Israel, depois deste post. Netanyahu segue como primeiro-ministro interino.\n\nFotos de arquivo, anteriores aos fatos.\n\nArraste para o lado.",
   "primeiro_comentario": "",
   "hashtags": [
     "#israel",
@@ -146,6 +146,30 @@
     {
       "nome": "Ynet (prazo de sete dias para o voto)",
       "url": "https://www.ynetnews.com/article/rkok8lxkxl"
+    },
+    {
+      "nome": "Times of Israel (acordo com UTJ, 9 dez)",
+      "url": "https://www.timesofisrael.com/eisenkots-yashar-inks-coalition-deal-with-utj-breaking-its-longtime-alliance-with-netanyahu/"
+    },
+    {
+      "nome": "Washington Post (UTJ, 9 dez)",
+      "url": "https://www.washingtonpost.com/world/2026/12/09/ultra-orthodox-party-joins-eisenkots-coalition-day-before-vote-oust-netanyahu/"
+    },
+    {
+      "nome": "Jerusalem Post (Porush e Shterk fora)",
+      "url": "https://www.jpost.com/israel-news/article-917592"
+    },
+    {
+      "nome": "Al Jazeera (voto marcado, 9 dez)",
+      "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government"
+    },
+    {
+      "nome": "NBC News (regra do voto)",
+      "url": "https://www.nbcnews.com/world/israel/israels-knesset-confidence-vote-eisenkot-government-netanyahu-rcna613646"
+    },
+    {
+      "nome": "Times of Israel (horário do voto)",
+      "url": "https://www.timesofisrael.com/pivotal-knesset-vote-on-eisenkot-government-set-for-2-p-m-thursday-with-much-up-in-the-air/"
     }
   ],
   "busca_imagens": [
