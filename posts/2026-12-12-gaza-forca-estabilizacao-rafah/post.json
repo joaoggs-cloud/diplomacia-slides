@@ -17,12 +17,12 @@
   "slides": [
     {
       "imagem": "img08",
-      "texto_html": "Em 3 dez, o comandante da Força Internacional de Estabilização, o general-maior americano Jasper Jeffers, disse que ela pode ter <strong>até 500 soldados em Gaza em até 60 dias</strong>. É uma meta dele, não um compromisso formal. Nenhum relato confirma tropas dentro do território até agora.",
+      "texto_html": "Em 3 dez, o comandante da Força Internacional de Estabilização, o general-maior americano Jasper Jeffers, disse que ela pode ter <strong>até 500 soldados em Gaza em até 60 dias</strong>. É uma meta dele, não um compromisso formal. Nenhum relato confirma tropas em Gaza até agora.",
       "foco": "50% 50%"
     },
     {
       "imagem": "img05",
-      "texto_html": "Segundo Jeffers, o primeiro destino é <strong>Rafah</strong>, no sul da Faixa, onde já começou a construção de uma base temporária. A base logística perto de Kerem Shalom, diz ele, está pronta, e há um centro de apoio na Jordânia.",
+      "texto_html": "O primeiro destino é <strong>Rafah</strong>, no sul da Faixa, onde, segundo Jeffers, começa a ser erguida uma base temporária. A base logística perto de Kerem Shalom já está pronta, diz ele.",
       "foco": "50% 50%"
     },
     {
@@ -32,12 +32,12 @@
     },
     {
       "imagem": "img04",
-      "texto_html": "Em 29 nov, o gabinete de segurança de Israel aprovou uma entrada limitada, em caráter de piloto, após pressão dos EUA e do Conselho da Paz. O ministro Itamar Ben Gvir foi o único voto contrário: defendeu que estrangeiros só entrem depois que o Hamas entregar as armas.",
+      "texto_html": "Em 29 nov, o gabinete de segurança de Israel aprovou uma entrada limitada, como piloto, após pressão dos EUA. O ministro Itamar Ben Gvir foi o único voto contrário: defendeu que estrangeiros só entrem depois que o Hamas entregar as armas.",
       "foco": "50% 50%"
     },
     {
       "imagem": "img03",
-      "texto_html": "Segundo a Al Jazeera, Israel definiu o desarmamento do Hamas e de outras facções como a tarefa do piloto. A base legal é a Resolução 2803 do Conselho de Segurança da ONU, de 17 nov 2025, que autoriza <strong>\"todas as medidas necessárias\"</strong>, inclusive a desmilitarização de Gaza.",
+      "texto_html": "Segundo a Al Jazeera, Israel definiu o desarmamento do Hamas e de outras facções como a tarefa do piloto. A base legal é a Resolução 2803 da ONU, de 17 nov 2025, que autoriza <strong>\"todas as medidas necessárias\"</strong>, inclusive a desmilitarização de Gaza.",
       "foco": "50% 50%"
     },
     {
@@ -47,11 +47,11 @@
     },
     {
       "imagem": "img01",
-      "texto_html": "Israel diz que nenhuma reconstrução começa antes de o Hamas ser desarmado e de a Faixa ser desmilitarizada. O Hamas indicou que não vai se desarmar de forma voluntária. É esse impasse que a força encontra ao chegar.",
+      "texto_html": "Israel diz que não haverá reconstrução antes do desarmamento do Hamas e da desmilitarização da Faixa. O Hamas diz aceitar o desarmamento, mas só depois da retirada israelense e de avanços rumo a um Estado palestino. É esse impasse que a força encontra ao chegar.",
       "foco": "50% 50%"
     },
     {
-      "imagem": "img08",
+      "imagem": "img02",
       "texto_html": "O cessar-fogo vale desde out 2025, mas segue com mortes. Segundo o Ministério da Saúde de Gaza, ligado ao Hamas, <strong>mais de 1.700 palestinos</strong> morreram desde a trégua.",
       "foco": "50% 50%"
     }
@@ -60,7 +60,7 @@
     "titulo": "Envie para quem acompanha o conflito em Gaza",
     "subtitulo": "e siga a página para as próximas atualizações"
   },
-  "legenda": "O comandante da força internacional diz que pode ter até 500 soldados em Gaza em até 60 dias. Ainda não há tropas dentro do território, e Israel e Hamas divergem sobre o desarmamento.\n\nEm 3 dez, o general-maior americano Jasper Jeffers disse que o primeiro destino é Rafah, onde a construção de uma base temporária já começou. Marrocos, Kosovo e Albânia assinaram acordos para enviar tropas; Egito e Jordânia enviaram assessores. Em 29 nov, o gabinete de segurança de Israel aprovou uma entrada limitada, em caráter de piloto, com o voto contrário de Itamar Ben Gvir, que quer o desarmamento do Hamas antes. Segundo a Al Jazeera, Israel definiu o desarmamento como a tarefa do piloto. Jeffers não deu prazo para isso. Israel diz que não haverá reconstrução antes do desarmamento; o Hamas indicou que não vai se desarmar de forma voluntária. O Ministério da Saúde de Gaza diz que mais de 1.700 pessoas morreram desde a trégua.\n\nFotos de arquivo.\n\nArraste para o lado.",
+  "legenda": "O comandante da força internacional diz que pode ter até 500 soldados em Gaza em até 60 dias. Ainda não há tropas dentro do território, e Israel e Hamas divergem sobre o desarmamento.\n\nEm 3 dez, o general-maior americano Jasper Jeffers disse que o primeiro destino é Rafah, onde, segundo ele, começa a ser erguida uma base temporária. Marrocos, Kosovo e Albânia assinaram acordos para enviar tropas; Egito e Jordânia enviaram assessores. Em 29 nov, o gabinete de segurança de Israel aprovou uma entrada limitada, em caráter de piloto, com o voto contrário de Itamar Ben Gvir, que quer o desarmamento do Hamas antes. Segundo a Al Jazeera, Israel definiu o desarmamento como a tarefa do piloto. Jeffers não deu prazo para isso. Israel diz que não haverá reconstrução antes do desarmamento; o Hamas diz que só entrega as armas depois da retirada israelense. O Ministério da Saúde de Gaza, ligado ao Hamas, diz que mais de 1.700 palestinos morreram desde a trégua.\n\nFotos de arquivo.\n\nArraste para o lado.",
   "primeiro_comentario": "",
   "hashtags": [
     "#gaza",
@@ -73,24 +73,36 @@
   "alt_text": "Carrossel sobre o plano da força internacional de estabilização para entrar em Gaza, com fotos de arquivo de Rafah, da passagem de Kerem Shalom e do Conselho de Segurança da ONU.",
   "fontes": [
     {
-      "nome": "Defense News (3 dez)",
-      "url": "https://defensenews.com/global/mideast-africa/2026/12/03/us-general-outlines-gaza-peacekeeping-deployment-of-500-troops"
+      "nome": "Times of Israel (3 dez)",
+      "url": "https://www.timesofisrael.com/chief-of-international-gaza-force-says-500-troops-to-deploy-to-rafah-within-60-days/"
     },
     {
-      "nome": "Cyprus Mail (3 dez)",
-      "url": "https://cyprus-mail.com/2026/12/03/us-backed-peacekeeping-force-to-enter-gaza-within-60-days-commander-says"
+      "nome": "Al Jazeera (3 dez)",
+      "url": "https://www.aljazeera.com/news/2026/12/3/five-hundred-international-troops-to-deploy-to-gaza-within-two-months"
     },
     {
-      "nome": "Jerusalem Post",
-      "url": "https://www.jpost.com/middle-east/article-916994"
+      "nome": "The National (30 nov)",
+      "url": "https://www.thenationalnews.com/news/2026/11/30/gaza-isf-morocco-albania-kosovo/"
+    },
+    {
+      "nome": "The National (4 dez)",
+      "url": "https://www.thenationalnews.com/news/mena/2026/12/04/about-500-international-stabilisation-force-troops-could-be-sent-to-gaza-by-february-says-commander/"
+    },
+    {
+      "nome": "CBS News",
+      "url": "https://www.cbsnews.com/news/israel-gaza-trump-peace-deal-initial-pilot-international-peacekeeping-force/"
+    },
+    {
+      "nome": "ONU, SC/16520 (30 nov)",
+      "url": "https://press.un.org/en/2026/sc16520.doc.htm"
+    },
+    {
+      "nome": "Al Jazeera (30 nov, What happens next)",
+      "url": "https://www.aljazeera.com/news/2026/11/30/israel-clears-stabilisation-force-to-enter-gaza-what-happens-next"
     },
     {
       "nome": "Middle East Eye",
       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/morocco-kosovo-albania-contribute-troops-international-gaza-force"
-    },
-    {
-      "nome": "Anadolu (500 soldados)",
-      "url": "https://www.aa.com.tr/en/middle-east/gaza-stabilization-force-aims-to-deploy-up-to-500-troops-within-60-days-commander/4146798"
     },
     {
       "nome": "Times of Israel (29 nov)",
@@ -152,25 +164,23 @@
       ]
     },
     {
-      "id": "img04",
-      "query": "File:Family photo of the 2025 Sharm El-Sheikh Peace Summit (Daniel Torok).jpg",
-      "alternativas": [
-        "File:Sharm El Sheikh Summit for Peace, 13 October 2025 (Roman Ismayilov) 05.jpg"
-      ]
-    },
-    {
       "id": "img05",
       "query": "Kerem Shalom crossing incategory:\"Kerem Shalom crossing\"",
       "alternativas": []
     },
     {
-      "id": "img06",
-      "query": "File:African Lion 1.jpg",
+      "id": "img08",
+      "query": "File:Palestinians live in an area destroyed by Israeli airstrike in Rafah, Gaza Strip 3.jpg",
       "alternativas": []
     },
     {
-      "id": "img08",
-      "query": "File:Palestinians live in an area destroyed by Israeli airstrike in Rafah, Gaza Strip 3.jpg",
+      "id": "img04",
+      "query": "Civil-Military Coordination Center Kiryat Gat CMCC",
+      "alternativas": []
+    },
+    {
+      "id": "img06",
+      "query": "incategory:\"International Gaza Support Center\"",
       "alternativas": []
     }
   ],
@@ -223,17 +233,18 @@
       "query": "File:UN Security Council Nov 16 2023.jpg"
     },
     {
-      "titulo": "Family photo of the 2025 Sharm El-Sheikh Peace Summit (Daniel Torok).jpg",
-      "autor": "Daniel Torok",
+      "titulo": "German State Secretary Visits the Civil-Military Coordination Center (9458497).jpg",
+      "autor": "U.S. Army photo by Sgt. Kathryn Skonning",
       "licenca": "Public domain",
       "exige_credito": false,
-      "url_origem": "https://commons.wikimedia.org/wiki/File:Family_photo_of_the_2025_Sharm_El-Sheikh_Peace_Summit_(Daniel_Torok).jpg",
-      "url_download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Family_photo_of_the_2025_Sharm_El-Sheikh_Peace_Summit_%28Daniel_Torok%29.jpg/1920px-Family_photo_of_the_2025_Sharm_El-Sheikh_Peace_Summit_%28Daniel_Torok%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "largura": 3000,
-      "altura": 2000,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:German_State_Secretary_Visits_the_Civil-Military_Coordination_Center_(9458497).jpg",
+      "url_download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/German_State_Secretary_Visits_the_Civil-Military_Coordination_Center_%289458497%29.jpg/1920px-German_State_Secretary_Visits_the_Civil-Military_Coordination_Center_%289458497%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "largura": 5074,
+      "altura": 3383,
       "id": "img04",
       "arquivo": "imagens/img04.jpg",
-      "query": "File:Family photo of the 2025 Sharm El-Sheikh Peace Summit (Daniel Torok).jpg"
+      "query": "Civil-Military Coordination Center Kiryat Gat CMCC",
+      "credito_custom": "Arquivo: centro de coordenação, Kiryat Gat"
     },
     {
       "titulo": "Humanitarian Aid at the Kerem Shalom Crossing Point (9389550).jpg",
@@ -246,20 +257,8 @@
       "altura": 4480,
       "id": "img05",
       "arquivo": "imagens/img05.jpg",
-      "query": "Kerem Shalom crossing incategory:\"Kerem Shalom crossing\""
-    },
-    {
-      "titulo": "African Lion 1.jpg",
-      "autor": "The U.S. Army",
-      "licenca": "Public domain",
-      "exige_credito": false,
-      "url_origem": "https://commons.wikimedia.org/wiki/File:African_Lion_1.jpg",
-      "url_download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/African_Lion_1.jpg/1920px-African_Lion_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "largura": 6816,
-      "altura": 4230,
-      "id": "img06",
-      "arquivo": "imagens/img06.jpg",
-      "query": "File:African Lion 1.jpg"
+      "query": "Kerem Shalom crossing incategory:\"Kerem Shalom crossing\"",
+      "credito_custom": "Arquivo: passagem de Kerem Shalom"
     },
     {
       "titulo": "Palestinians live in an area destroyed by Israeli airstrike in Rafah, Gaza Strip 3.jpg",
@@ -273,6 +272,20 @@
       "id": "img08",
       "arquivo": "imagens/img08.jpg",
       "query": "File:Palestinians live in an area destroyed by Israeli airstrike in Rafah, Gaza Strip 3.jpg"
+    },
+    {
+      "titulo": "401AFSB prepares APS-5 equipment in support of the Civil-Military Coordination Center (9496690).jpg",
+      "autor": "U.S. Army photo by Joseph Kumzak",
+      "licenca": "Public domain",
+      "exige_credito": false,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:401AFSB_prepares_APS-5_equipment_in_support_of_the_Civil-Military_Coordination_Center_(9496690).jpg",
+      "url_download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/401AFSB_prepares_APS-5_equipment_in_support_of_the_Civil-Military_Coordination_Center_%289496690%29.jpg/1920px-401AFSB_prepares_APS-5_equipment_in_support_of_the_Civil-Military_Coordination_Center_%289496690%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "largura": 8192,
+      "altura": 5464,
+      "id": "img06",
+      "arquivo": "imagens/img06.jpg",
+      "query": "incategory:\"International Gaza Support Center\"",
+      "credito_custom": "Arquivo: veículos de apoio ao CMCC"
     }
   ]
 }
