@@ -11,7 +11,7 @@
     "imagem": "img01",
     "titulo_html": "<span class=\"hl\">500 soldados em 60 dias:</span> o plano para a força internacional entrar em Gaza",
     "gancho": "O comandante diz que Rafah será o primeiro destino. Israel e Hamas ainda divergem sobre o desarmamento.",
-    "credito": "Arquivo: Rafah",
+    "credito": "Arquivo: Rafah · A. Amra · CC BY-SA 3.0 igo",
     "foco": "50% 50%"
   },
   "slides": [
@@ -51,7 +51,7 @@
       "foco": "50% 50%"
     },
     {
-      "imagem": "img07",
+      "imagem": "img08",
       "texto_html": "O cessar-fogo vale desde out 2025, mas segue com mortes. Segundo o Ministério da Saúde de Gaza, ligado ao Hamas, <strong>mais de 1.700 palestinos</strong> morreram desde a trégua.",
       "foco": "50% 50%"
     }
@@ -169,11 +169,6 @@
       "alternativas": []
     },
     {
-      "id": "img07",
-      "query": "File:Kosovo Army FSK-KSF Kosovo Security Force.jpg",
-      "alternativas": []
-    },
-    {
       "id": "img08",
       "query": "File:Palestinians live in an area destroyed by Israeli airstrike in Rafah, Gaza Strip 3.jpg",
       "alternativas": []
@@ -241,14 +236,14 @@
       "query": "File:Family photo of the 2025 Sharm El-Sheikh Peace Summit (Daniel Torok).jpg"
     },
     {
-      "titulo": "Special Envoy Mitchell Visits the Kerem Shalom Crossing (4748684325).jpg",
-      "autor": "U.S. Department of State",
+      "titulo": "Humanitarian Aid at the Kerem Shalom Crossing Point (9389550).jpg",
+      "autor": "U.S. Army photo by Spc. Aiden Griffitts",
       "licenca": "Public domain",
       "exige_credito": false,
-      "url_origem": "https://commons.wikimedia.org/wiki/File:Special_Envoy_Mitchell_Visits_the_Kerem_Shalom_Crossing_(4748684325).jpg",
-      "url_download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Special_Envoy_Mitchell_Visits_the_Kerem_Shalom_Crossing_%284748684325%29.jpg/1920px-Special_Envoy_Mitchell_Visits_the_Kerem_Shalom_Crossing_%284748684325%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "largura": 2400,
-      "altura": 1800,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:Humanitarian_Aid_at_the_Kerem_Shalom_Crossing_Point_(9389550).jpg",
+      "url_download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Humanitarian_Aid_at_the_Kerem_Shalom_Crossing_Point_%289389550%29.jpg/1920px-Humanitarian_Aid_at_the_Kerem_Shalom_Crossing_Point_%289389550%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "largura": 6720,
+      "altura": 4480,
       "id": "img05",
       "arquivo": "imagens/img05.jpg",
       "query": "Kerem Shalom crossing incategory:\"Kerem Shalom crossing\""
@@ -265,19 +260,6 @@
       "id": "img06",
       "arquivo": "imagens/img06.jpg",
       "query": "File:African Lion 1.jpg"
-    },
-    {
-      "titulo": "Kosovo Army FSK-KSF Kosovo Security Force.jpg",
-      "autor": "SUHEJLO",
-      "licenca": "CC BY-SA 3.0",
-      "exige_credito": true,
-      "url_origem": "https://commons.wikimedia.org/wiki/File:Kosovo_Army_FSK-KSF_Kosovo_Security_Force.jpg",
-      "url_download": "https://upload.wikimedia.org/wikipedia/commons/4/45/Kosovo_Army_FSK-KSF_Kosovo_Security_Force.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "largura": 1644,
-      "altura": 978,
-      "id": "img07",
-      "arquivo": "imagens/img07.jpg",
-      "query": "File:Kosovo Army FSK-KSF Kosovo Security Force.jpg"
     },
     {
       "titulo": "Palestinians live in an area destroyed by Israeli airstrike in Rafah, Gaza Strip 3.jpg",
