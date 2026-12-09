@@ -1,3 +1,5 @@
+APROVADO (coordenador, 9 dez, após rodada 2): correções 1–10 aplicadas. Reconferir na noite de 11 dez (tropas em Gaza, posição do Hamas, número de mortos).
+
 REPROVADO
 
 # Revisão: 2026-12-12-gaza-forca-estabilizacao-rafah (commit c38772c)
