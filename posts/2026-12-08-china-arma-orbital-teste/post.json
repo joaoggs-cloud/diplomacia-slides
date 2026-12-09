@@ -1,7 +1,7 @@
 {
   "slug": "2026-12-08-china-arma-orbital-teste",
   "titulo_interno": "China teria testado arma em órbita em outubro, segundo a Reuters; EUA admitiram armas no espaço em setembro",
-  "status": "aguardando_aprovacao",
+  "status": "agendado",
   "estilo": "clean",
   "pilar": "tecnologia_militar",
   "categoria": "Tecnologia militar · Espaço",
@@ -335,5 +335,14 @@
       "query": "File:Dr. Troy Meink, the 27th Secretary of the Air Force at the Pentagon in Arlington, Virginia, May 16, 2025 (cropped).jpg",
       "credito_custom": "Arquivo: Troy Meink · Força Aérea dos EUA"
     }
-  ]
+  ],
+  "metricool": {
+    "id": 460722887,
+    "uuid": "-8521320484386029365",
+    "story": {
+      "id": 460722913,
+      "uuid": "-3754777296242259297"
+    }
+  },
+  "aprovado_em": "2026-12-09"
 }

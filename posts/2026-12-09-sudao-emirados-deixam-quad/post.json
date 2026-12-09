@@ -1,7 +1,7 @@
 {
   "slug": "2026-12-09-sudao-emirados-deixam-quad",
   "titulo_interno": "Emirados saem do Quad do Sudão; exército os acusa de armar as RSF e Abu Dhabi nega",
-  "status": "aguardando_aprovacao",
+  "status": "agendado",
   "estilo": "clean",
   "pilar": "diplomacia",
   "categoria": "Diplomacia · Sudão",
@@ -302,5 +302,18 @@
       "query": "File:Khartoum ISS010E23451 lrg.jpg",
       "credito_custom": "Arquivo: Cartum vista da ISS · NASA · domínio público"
     }
-  ]
+  ],
+  "metricool": {
+    "id": 460721860,
+    "uuid": "-292680172466518517",
+    "story": {
+      "id": 460721880,
+      "uuid": "337132659928482881"
+    },
+    "reel": {
+      "id": 460721914,
+      "uuid": "-8729655073397915056"
+    }
+  },
+  "aprovado_em": "2026-12-09"
 }
