@@ -1,0 +1,104 @@
+{
+  "slug": "2026-12-12-gaza-forca-estabilizacao-rafah",
+  "titulo_interno": "Gaza: comandante da força internacional fala em até 500 soldados em 60 dias, começando por Rafah",
+  "status": "rascunho",
+  "estilo": "clean",
+  "pilar": "conflito_atual",
+  "categoria": "Conflito · Gaza",
+  "gancho_tipo": "numero",
+  "usar_hashtags_base": true,
+  "capa": {
+    "imagem": "img01",
+    "titulo_html": "<span class=\"hl\">500 soldados em 60 dias:</span> o plano para a força internacional entrar em Gaza",
+    "gancho": "O comandante diz que Rafah será o primeiro destino. Israel e Hamas ainda divergem sobre o desarmamento.",
+    "credito": "Arquivo: Rafah",
+    "foco": "50% 50%"
+  },
+  "slides": [
+    {
+      "imagem": "img08",
+      "texto_html": "Em 3 dez, o comandante da Força Internacional de Estabilização, o general-maior americano Jasper Jeffers, disse que ela pode ter <strong>até 500 soldados em Gaza em até 60 dias</strong>. É uma meta dele, não um compromisso formal. Nenhum relato confirma tropas dentro do território até agora.",
+      "foco": "50% 50%"
+    },
+    {
+      "imagem": "img05",
+      "texto_html": "Segundo Jeffers, o primeiro destino é <strong>Rafah</strong>, no sul da Faixa, onde já começou a construção de uma base temporária. A base logística perto de Kerem Shalom, diz ele, está pronta, e há um centro de apoio na Jordânia.",
+      "foco": "50% 50%"
+    },
+    {
+      "imagem": "img06",
+      "texto_html": "Marrocos, Kosovo e Albânia assinaram acordos formais para enviar tropas. Egito e Jordânia enviaram assessores e oficiais de estado-maior à sede da força, em Kiryat Gat, em Israel.",
+      "foco": "50% 50%"
+    },
+    {
+      "imagem": "img04",
+      "texto_html": "Em 29 nov, o gabinete de segurança de Israel aprovou uma entrada limitada, em caráter de piloto, após pressão dos EUA e do Conselho da Paz. O ministro Itamar Ben Gvir foi o único voto contrário: defendeu que estrangeiros só entrem depois que o Hamas entregar as armas.",
+      "foco": "50% 50%"
+    },
+    {
+      "imagem": "img03",
+      "texto_html": "Segundo a Al Jazeera, Israel definiu o desarmamento do Hamas e de outras facções como a tarefa do piloto. A base legal é a Resolução 2803 do Conselho de Segurança da ONU, de 17 nov 2025, que autoriza <strong>\"todas as medidas necessárias\"</strong>, inclusive a desmilitarização de Gaza.",
+      "foco": "50% 50%"
+    },
+    {
+      "imagem": "img02",
+      "texto_html": "Jeffers não deu prazo nem detalhes de como a força vai facilitar o desarmamento. Disse que o foco inicial é a própria segurança e as estradas, com pouco contato esperado com civis palestinos.",
+      "foco": "50% 50%"
+    },
+    {
+      "imagem": "img01",
+      "texto_html": "Israel diz que nenhuma reconstrução começa antes de o Hamas ser desarmado e de a Faixa ser desmilitarizada. O Hamas indicou que não vai se desarmar de forma voluntária. É esse impasse que a força encontra ao chegar.",
+      "foco": "50% 50%"
+    },
+    {
+      "imagem": "img07",
+      "texto_html": "O cessar-fogo vale desde out 2025, mas segue com mortes. Segundo o Ministério da Saúde de Gaza, ligado ao Hamas, <strong>mais de 1.700 palestinos</strong> morreram desde a trégua.",
+      "foco": "50% 50%"
+    }
+  ],
+  "cta": {
+    "titulo": "Envie para quem acompanha o conflito em Gaza",
+    "subtitulo": "e siga a página para as próximas atualizações"
+  },
+  "legenda": "O comandante da força internacional diz que pode ter até 500 soldados em Gaza em até 60 dias. Ainda não há tropas dentro do território, e Israel e Hamas divergem sobre o desarmamento.\n\nEm 3 dez, o general-maior americano Jasper Jeffers disse que o primeiro destino é Rafah, onde a construção de uma base temporária já começou. Marrocos, Kosovo e Albânia assinaram acordos para enviar tropas; Egito e Jordânia enviaram assessores. Em 29 nov, o gabinete de segurança de Israel aprovou uma entrada limitada, em caráter de piloto, com o voto contrário de Itamar Ben Gvir, que quer o desarmamento do Hamas antes. Segundo a Al Jazeera, Israel definiu o desarmamento como a tarefa do piloto. Jeffers não deu prazo para isso. Israel diz que não haverá reconstrução antes do desarmamento; o Hamas indicou que não vai se desarmar de forma voluntária. O Ministério da Saúde de Gaza diz que mais de 1.700 pessoas morreram desde a trégua.\n\nFotos de arquivo.\n\nArraste para o lado.",
+  "primeiro_comentario": "",
+  "hashtags": [
+    "#gaza",
+    "#rafah",
+    "#israel",
+    "#hamas",
+    "#forcadeestabilizacao",
+    "#geopolitica"
+  ],
+  "alt_text": "Carrossel sobre o plano da força internacional de estabilização para entrar em Gaza, com fotos de arquivo de Rafah, da passagem de Kerem Shalom e do Conselho de Segurança da ONU.",
+  "fontes": [
+    {"nome": "Defense News (3 dez)", "url": "https://defensenews.com/global/mideast-africa/2026/12/03/us-general-outlines-gaza-peacekeeping-deployment-of-500-troops"},
+    {"nome": "Cyprus Mail (3 dez)", "url": "https://cyprus-mail.com/2026/12/03/us-backed-peacekeeping-force-to-enter-gaza-within-60-days-commander-says"},
+    {"nome": "Jerusalem Post", "url": "https://www.jpost.com/middle-east/article-916994"},
+    {"nome": "Middle East Eye", "url": "https://www.middleeasteye.net/live-blog/live-blog-update/morocco-kosovo-albania-contribute-troops-international-gaza-force"},
+    {"nome": "Anadolu (500 soldados)", "url": "https://www.aa.com.tr/en/middle-east/gaza-stabilization-force-aims-to-deploy-up-to-500-troops-within-60-days-commander/4146798"},
+    {"nome": "Times of Israel (29 nov)", "url": "https://www.timesofisrael.com/israel-approves-initial-deployment-of-international-force-in-gaza-after-us-pressure/"},
+    {"nome": "Axios (29 nov)", "url": "https://www.axios.com/2026/11/29/israel-approves-deployment-gaza-international-force"},
+    {"nome": "The Hill", "url": "https://thehill.com/homenews/6247491-israeli-cabinet-backs-international-forces-initial-gaza-deployment/"},
+    {"nome": "Al Jazeera (30 nov)", "url": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas"},
+    {"nome": "Arab News", "url": "https://www.arabnews.jp/en/middle-east/israel-approves-pilot-deployment-of-gaza-stabilization-force-3001677"},
+    {"nome": "NPR (Resolução 2803)", "url": "https://www.npr.org/2025/11/17/g-s1-98183/un-us-gaza-international-stabilization-force"},
+    {"nome": "Just Security (Resolução 2803)", "url": "https://www.justsecurity.org/125993/resolution-2803-international-stabilization-force/"},
+    {"nome": "Xinhua (3 dez)", "url": "https://english.news.cn/20261203/154f15e2a213402cbf53cd5322a63cab/c.html"},
+    {"nome": "Anadolu (mortos desde a trégua)", "url": "https://www.aa.com.tr/en/world/5-palestinians-killed-in-fresh-israeli-attacks-in-gaza-amid-ceasefire-violations/4144152"},
+    {"nome": "Al Jazeera (Palestine Weekly, 8 dez)", "url": "https://www.aljazeera.com/news/2026/12/8/palestine-weekly-eisenkot-announces-new-coalition-amid-settler-pogroms"}
+  ],
+  "busca_imagens": [
+    {"id": "img01", "query": "File:An aerial view showing destruction in Rafah after Israeli forces withdrawal and as the ceasefire took hold, Gaza Strip.jpg", "alternativas": []},
+    {"id": "img02", "query": "File:Bombed buildings of Gaza during the Gaza war 2023-2025 03.jpg", "alternativas": []},
+    {"id": "img03", "query": "File:UN Security Council Nov 16 2023.jpg", "alternativas": ["File:UN Security Council.jpg"]},
+    {"id": "img04", "query": "File:Family photo of the 2025 Sharm El-Sheikh Peace Summit (Daniel Torok).jpg", "alternativas": ["File:Sharm El Sheikh Summit for Peace, 13 October 2025 (Roman Ismayilov) 05.jpg"]},
+    {"id": "img05", "query": "Kerem Shalom crossing incategory:\"Kerem Shalom crossing\"", "alternativas": []},
+    {"id": "img06", "query": "File:African Lion 1.jpg", "alternativas": []},
+    {"id": "img07", "query": "File:Kosovo Army FSK-KSF Kosovo Security Force.jpg", "alternativas": []},
+    {"id": "img08", "query": "File:Palestinians live in an area destroyed by Israeli airstrike in Rafah, Gaza Strip 3.jpg", "alternativas": []}
+  ],
+  "agendamento": {"data_hora": "2026-12-12T06:01:00-03:00", "slot": "06:01"},
+  "reel": {"gerar": false},
+  "ia_gerado": false
+}
