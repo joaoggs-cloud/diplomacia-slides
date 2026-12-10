@@ -1,0 +1,91 @@
+{
+  "slug": "2026-12-10-knesset-aprova-governo-eisenkot",
+  "titulo_interno": "Knesset aprova governo Eisenkot por 58 a 50",
+  "status": "aguardando_aprovacao",
+  "formato": "noticia",
+  "layout": "moderno",
+  "pilar": "diplomacia",
+  "usar_hashtags_base": false,
+  "categoria": "Política · Israel",
+  "capa": {
+    "imagem": "img01",
+    "titulo_html": "Knesset aprova o governo de Gadi Eisenkot por <span class=\"hl2\">58 a 50</span>",
+    "gancho": "Eisenkot (Yashar) tomou posse em 10 dez como primeiro-ministro de Israel, à frente de um governo de minoria. Benjamin Netanyahu (Likud) deixa o cargo.",
+    "graficos": [
+      {
+        "tipo": "numero",
+        "titulo": "A favor",
+        "texto": "58",
+        "nota": "votos no Knesset"
+      },
+      {
+        "tipo": "numero",
+        "titulo": "Contra",
+        "texto": "50",
+        "nota": "votos no Knesset"
+      }
+    ],
+    "credito": "Arquivo: plenário do Knesset · I. Edri · CC BY 2.5"
+  },
+  "slides": [],
+  "legenda": "O Knesset aprovou nesta quinta (10) o governo de Gadi Eisenkot (Yashar) por 58 votos a 50, e ele tomou posse como primeiro-ministro de Israel. Benjamin Netanyahu (Likud) deixa o cargo.\n\nÉ um governo de minoria: a coalizão tem menos de 61 das 120 cadeiras, mas o voto de confiança exige apenas mais votos a favor do que contra. Parte dos deputados se absteve. O Ra'am, partido árabe, apoiou o governo sem integrá-lo; o Judaísmo da Torá Unido entrou na coalizão na véspera.\n\nFoto de arquivo.",
+  "primeiro_comentario": "",
+  "hashtags": [
+    "#israel",
+    "#knesset",
+    "#eisenkot",
+    "#netanyahu",
+    "#orientemedio",
+    "#geopolitica"
+  ],
+  "fontes": [
+    {
+      "nome": "Al Jazeera (10 dez)",
+      "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
+    },
+    {
+      "nome": "Times of Israel (ao vivo, 10 dez)",
+      "url": "https://www.timesofisrael.com/liveblog-december-10-2026/"
+    },
+    {
+      "nome": "Jerusalem Post (10 dez)",
+      "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917786"
+    },
+    {
+      "nome": "JTA via CJN (10 dez)",
+      "url": "https://thecjn.ca/news/eisenkot-is-sworn-in-as-israels-15th-prime-minister-after-a-58-50-vote-ousting-netanyahu/"
+    },
+    {
+      "nome": "The Media Line (10 dez)",
+      "url": "https://themedialine.org/top-stories/gadi-eisenkot-sworn-in-as-israels-prime-minister-ending-netanyahus-rule/"
+    }
+  ],
+  "busca_imagens": [
+    {
+      "id": "img01",
+      "query": "File:PikiWiki Israel 7260 Knesset-Room.jpg",
+      "alternativas": []
+    }
+  ],
+  "imagens": [
+    {
+      "titulo": "PikiWiki Israel 7260 Knesset-Room.jpg",
+      "autor": "איציק אדרי-Itzik Edri",
+      "licenca": "CC BY 2.5",
+      "exige_credito": true,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_7260_Knesset-Room.jpg",
+      "url_download": "https://upload.wikimedia.org/wikipedia/commons/1/13/PikiWiki_Israel_7260_Knesset-Room.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "largura": 1500,
+      "altura": 1000,
+      "id": "img01",
+      "arquivo": "imagens/img01.jpg",
+      "query": "File:PikiWiki Israel 7260 Knesset-Room.jpg",
+      "credito_custom": "Arquivo: plenário do Knesset · I. Edri · CC BY 2.5"
+    }
+  ],
+  "agendamento": {
+    "data_hora": "2026-12-10T20:30:00-03:00",
+    "slot": "extra"
+  },
+  "ia_gerado": false
+}
