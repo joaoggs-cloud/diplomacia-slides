@@ -22,7 +22,7 @@
     },
     {
       "imagem": "img03",
-      "texto_html": "A justificativa central da invasão era a suspeita de que o Iraque tinha <strong>armas de destruição em massa</strong>. O Iraq Survey Group, equipe americana da busca, não encontrou estoques operacionais e concluiu que o país havia abandonado seus programas. Isso alimentou as críticas à invasão.",
+      "texto_html": "A justificativa central da invasão era a suspeita de que o Iraque tinha <strong>armas de destruição em massa</strong>. O Iraq Survey Group, equipe americana da busca, não achou estoques operacionais e concluiu que o país abandonara seus programas. Isso alimentou as críticas à invasão.",
       "foco": "50% 50%"
     },
     {
@@ -32,13 +32,13 @@
     },
     {
       "imagem": "img05",
-      "texto_html": "Os dois locais estavam vazios. A busca seguiu para uma fazenda perto de ad-Dawr, a cerca de 15 km de Tikrit. Em 13 dez 2003, na operação Red Dawn, cerca de 600 soldados participaram. Saddam foi achado no fundo de um <strong>buraco</strong> e não resistiu, segundo o general Ricardo Sanchez.",
+      "texto_html": "Os dois locais estavam vazios. A busca seguiu para uma fazenda perto de ad-Dawr, a 15 km de Tikrit. Na operação Red Dawn, em 13 dez 2003, cerca de 600 soldados atuaram. Saddam foi achado num <strong>buraco</strong> e não resistiu, segundo o general Ricardo Sanchez.",
       "foco": "50% 50%"
     },
     {
       "imagem": "img06",
       "texto_html": "Em 14 dez 2003, em Bagdá, o administrador civil Paul Bremer abriu a coletiva com <strong>\"Senhoras e senhores, nós o pegamos\"</strong>. Descreveu o detido como \"cooperativo e falante\". O ex-presidente passou a responder à Justiça iraquiana.",
-      "foco": "50% 40%"
+      "foco": "0% 50%"
     },
     {
       "imagem": "img07",
@@ -48,7 +48,7 @@
     {
       "imagem": "img08",
       "texto_html": "Os EUA concluíram a retirada do Iraque em dez 2011. O projeto Costs of War, da Universidade Brown, estima entre <strong>280.771 e 315.190</strong> mortes diretas por violência no país entre mar 2003 e mar 2023, incluindo combatentes.",
-      "foco": "50% 50%"
+      "foco": "85% 60%"
     }
   ],
   "cta": {
@@ -200,7 +200,8 @@
       "altura": 1072,
       "id": "img02",
       "arquivo": "imagens/img02.jpg",
-      "query": "File:SaddamStatue.jpg"
+      "query": "File:SaddamStatue.jpg",
+      "credito_custom": "Arquivo: praça Firdos, Bagdá, 9 abr 2003 · domínio público"
     },
     {
       "titulo": "Iraq invasion map US Army CMH.jpg",
@@ -213,7 +214,8 @@
       "altura": 633,
       "id": "img03",
       "arquivo": "imagens/img03.jpg",
-      "query": "File:Iraq invasion map US Army CMH.jpg"
+      "query": "File:Iraq invasion map US Army CMH.jpg",
+      "credito_custom": "Mapa: invasão de 2003 · Exército dos EUA"
     },
     {
       "titulo": "Tikrit City (c 2004).jpg",
@@ -226,7 +228,8 @@
       "altura": 9746,
       "id": "img04",
       "arquivo": "imagens/img04.jpg",
-      "query": "File:Tikrit City (c 2004).jpg"
+      "query": "File:Tikrit City (c 2004).jpg",
+      "credito_custom": "Mapa: Tikrit, c. 2004 · NIMA (EUA)"
     },
     {
       "titulo": "Tikrit Palace.jpg",
@@ -239,7 +242,8 @@
       "altura": 480,
       "id": "img05",
       "arquivo": "imagens/img05.jpg",
-      "query": "File:Tikrit Palace.jpg"
+      "query": "File:Tikrit Palace.jpg",
+      "credito_custom": "Arquivo: palácio em Tikrit · domínio público"
     },
     {
       "titulo": "US Navy 031214-F-1093P-005 Lt. Gen. Ricardo Sanchez, Commander, Joint Task Force Seven, and Ambassador L. Paul Bremmer, Coalition Provisional Authority Administrator.jpg",
@@ -252,7 +256,8 @@
       "altura": 1960,
       "id": "img06",
       "arquivo": "imagens/img06.jpg",
-      "query": "File:US Navy 031214-F-1093P-005 Lt. Gen. Ricardo Sanchez, Commander, Joint Task Force Seven, and Ambassador L. Paul Bremmer, Coalition Provisional Authority Administrator.jpg"
+      "query": "File:US Navy 031214-F-1093P-005 Lt. Gen. Ricardo Sanchez, Commander, Joint Task Force Seven, and Ambassador L. Paul Bremmer, Coalition Provisional Authority Administrator.jpg",
+      "credito_custom": "Foto: general Sanchez, Bagdá, 14 dez 2003 · Marinha dos EUA"
     },
     {
       "titulo": "V Corps entering Baghdad 2003 (34003238964).jpg",
@@ -265,7 +270,8 @@
       "altura": 1152,
       "id": "img07",
       "arquivo": "imagens/img07.jpg",
-      "query": "File:V Corps entering Baghdad 2003 (34003238964).jpg"
+      "query": "File:V Corps entering Baghdad 2003 (34003238964).jpg",
+      "credito_custom": "Arquivo: Bagdá, abr 2003 · Exército dos EUA"
     },
     {
       "titulo": "Last convoy to leave Iraq reaches Camp Virginia 111218-A-UI566-072.jpg",
@@ -278,7 +284,8 @@
       "altura": 960,
       "id": "img08",
       "arquivo": "imagens/img08.jpg",
-      "query": "File:Last convoy to leave Iraq reaches Camp Virginia 111218-A-UI566-072.jpg"
+      "query": "File:Last convoy to leave Iraq reaches Camp Virginia 111218-A-UI566-072.jpg",
+      "credito_custom": "Foto: último veículo a sair do Iraque · Exército dos EUA"
     }
   ]
 }
