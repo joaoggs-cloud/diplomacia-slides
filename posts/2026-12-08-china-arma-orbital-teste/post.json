@@ -1,7 +1,7 @@
 {
   "slug": "2026-12-08-china-arma-orbital-teste",
   "titulo_interno": "China teria testado arma em órbita em outubro, segundo a Reuters; EUA admitiram armas no espaço em setembro",
-  "status": "agendado",
+  "status": "publicado",
   "estilo": "clean",
   "pilar": "tecnologia_militar",
   "categoria": "Tecnologia militar · Espaço",
@@ -342,7 +342,8 @@
     "story": {
       "id": 460722913,
       "uuid": "-3754777296242259297"
-    }
+    },
+    "url": "https://www.instagram.com/p/DgzXqwSpVf_/"
   },
   "aprovado_em": "2026-12-09"
 }
