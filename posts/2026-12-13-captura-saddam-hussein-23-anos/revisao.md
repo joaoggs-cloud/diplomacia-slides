@@ -1,3 +1,5 @@
+APROVADO (coordenador, 11 dez): as três correções da rodada 1 foram aplicadas. A citação "falante/cooperativo" agora é atribuída a Sanchez, o crédito do slide 6 foi encurtado (DoD) e o ISG aparece como liderado pelos EUA, com estoques destruídos após 1991. A legenda foi ajustada.
+
 REPROVADO
 
 # Revisão — 2026-12-13-captura-saddam-hussein-23-anos (rodada 1)

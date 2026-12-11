@@ -1,7 +1,7 @@
 {
   "slug": "2026-12-13-captura-saddam-hussein-23-anos",
   "titulo_interno": "23 anos da captura de Saddam Hussein em ad-Dawr (13 dez 2003) e o que veio depois no Iraque",
-  "status": "rascunho",
+  "status": "aguardando_aprovacao",
   "estilo": "clean",
   "pilar": "historia_militar",
   "categoria": "História · Iraque",
@@ -22,7 +22,7 @@
     },
     {
       "imagem": "img03",
-      "texto_html": "A justificativa central da invasão era a suspeita de que o Iraque tinha <strong>armas de destruição em massa</strong>. O Iraq Survey Group, equipe americana da busca, não achou estoques operacionais e concluiu que o país abandonara seus programas. Isso alimentou as críticas à invasão.",
+      "texto_html": "A justificativa central da invasão era a suspeita de que o Iraque tinha <strong>armas de destruição em massa</strong>. O Iraq Survey Group, liderado pelos EUA, não achou estoques e concluiu que eles haviam sido destruídos após 1991. Isso alimentou as críticas à invasão.",
       "foco": "50% 50%"
     },
     {
@@ -37,7 +37,7 @@
     },
     {
       "imagem": "img06",
-      "texto_html": "Em 14 dez 2003, em Bagdá, o administrador civil Paul Bremer abriu a coletiva com <strong>\"Senhoras e senhores, nós o pegamos\"</strong>. Descreveu o detido como \"cooperativo e falante\". O ex-presidente passou a responder à Justiça iraquiana.",
+      "texto_html": "Em 14 dez 2003, em Bagdá, o administrador civil Paul Bremer abriu a coletiva com <strong>\"Senhoras e senhores, nós o pegamos\"</strong>. Ao lado dele, o general Ricardo Sanchez descreveu o detido como \"falante\" e \"cooperativo\". O ex-presidente passou a responder à Justiça iraquiana.",
       "foco": "0% 50%"
     },
     {
@@ -55,7 +55,7 @@
     "titulo": "Envie para quem gosta de história militar",
     "subtitulo": "e siga a página para as próximas efemérides"
   },
-  "legenda": "Seiscentos soldados e um buraco no chão: assim terminou, há 23 anos, a caçada ao ex-presidente do Iraque Saddam Hussein.\n\nEm 13 dez 2003, na operação Red Dawn, tropas da 1ª Brigada da 4ª Divisão de Infantaria e forças especiais dos EUA o encontraram numa fazenda perto de ad-Dawr, ao sul de Tikrit. Segundo o general Ricardo Sanchez, ele estava no fundo de um buraco e não resistiu. No dia seguinte, o administrador civil Paul Bremer anunciou a captura em Bagdá. A invasão, iniciada em 20 mar 2003, foi justificada pela suspeita de armas de destruição em massa, que o Iraq Survey Group não encontrou em estoques operacionais. Saddam foi julgado pelo caso Dujail, condenado por crimes contra a humanidade e executado em 30 dez 2006. Os EUA concluíram a saída do país em dez 2011. O projeto Costs of War, da Universidade Brown, estima entre 280.771 e 315.190 mortes diretas por violência entre mar 2003 e mar 2023, incluindo combatentes.\n\nFotos de arquivo, em domínio público.\n\nArraste para o lado.",
+  "legenda": "Seiscentos soldados e um buraco no chão: assim terminou, há 23 anos, a caçada ao ex-presidente do Iraque Saddam Hussein.\n\nEm 13 dez 2003, na operação Red Dawn, tropas da 1ª Brigada da 4ª Divisão de Infantaria e forças especiais dos EUA o encontraram numa fazenda perto de ad-Dawr, ao sul de Tikrit. Segundo o general Ricardo Sanchez, ele estava no fundo de um buraco e não resistiu. No dia seguinte, o administrador civil Paul Bremer anunciou a captura em Bagdá. A invasão, iniciada em 20 mar 2003, foi justificada pela suspeita de armas de destruição em massa, cujos estoques o Iraq Survey Group, liderado pelos EUA, não encontrou. Saddam foi julgado pelo caso Dujail, condenado por crimes contra a humanidade e executado em 30 dez 2006. Os EUA concluíram a saída do país em dez 2011. O projeto Costs of War, da Universidade Brown, estima entre 280.771 e 315.190 mortes diretas por violência entre mar 2003 e mar 2023, incluindo combatentes.\n\nFotos de arquivo, em domínio público.\n\nArraste para o lado.",
   "primeiro_comentario": "",
   "hashtags": [
     "#saddamhussein",
@@ -257,7 +257,7 @@
       "id": "img06",
       "arquivo": "imagens/img06.jpg",
       "query": "File:US Navy 031214-F-1093P-005 Lt. Gen. Ricardo Sanchez, Commander, Joint Task Force Seven, and Ambassador L. Paul Bremmer, Coalition Provisional Authority Administrator.jpg",
-      "credito_custom": "Foto: general Sanchez, Bagdá, 14 dez 2003 · Marinha dos EUA"
+      "credito_custom": "Foto: gen. Sanchez, Bagdá, 14 dez 2003 · DoD (EUA)"
     },
     {
       "titulo": "V Corps entering Baghdad 2003 (34003238964).jpg",
