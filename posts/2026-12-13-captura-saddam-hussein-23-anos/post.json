@@ -1,0 +1,271 @@
+{
+  "slug": "2026-12-13-captura-saddam-hussein-23-anos",
+  "titulo_interno": "23 anos da captura de Saddam Hussein em ad-Dawr (13 dez 2003) e o que veio depois no Iraque",
+  "status": "rascunho",
+  "estilo": "clean",
+  "pilar": "historia_militar",
+  "categoria": "História · Iraque",
+  "gancho_tipo": "numero",
+  "usar_hashtags_base": true,
+  "capa": {
+    "imagem": "img01",
+    "titulo_html": "600 soldados e um <span class=\"hl\">buraco</span> no chão: assim terminou a caçada a Saddam Hussein",
+    "gancho": "Há 23 anos, em 13 dez 2003, o ex-presidente do Iraque foi achado em ad-Dawr. A guerra durou muito mais.",
+    "credito": "Foto de arquivo: tropas dos EUA no Iraque, 2003 · Exército dos EUA",
+    "foco": "50% 50%"
+  },
+  "slides": [
+    {
+      "imagem": "img02",
+      "texto_html": "Em 20 mar 2003, uma coalizão liderada pelos EUA invadiu o Iraque. Bagdá caiu em 9 abr, quando a estátua de Saddam Hussein foi derrubada na praça Firdos. Em 1º mai, o presidente George W. Bush declarou o fim das grandes operações de combate.",
+      "foco": "50% 50%"
+    },
+    {
+      "imagem": "img03",
+      "texto_html": "A justificativa central da invasão era a suspeita de que o Iraque tinha <strong>armas de destruição em massa</strong>. O Iraq Survey Group, equipe americana da busca, não encontrou estoques operacionais e concluiu que o país havia abandonado seus programas. Isso alimentou as críticas à invasão.",
+      "foco": "50% 50%"
+    },
+    {
+      "imagem": "img04",
+      "texto_html": "Saddam seguia foragido. A caçada reuniu a 1ª Brigada da 4ª Divisão de Infantaria, do coronel James Hickey, e forças especiais. Informações de detidos interrogados e da análise de redes de apoio levaram a dois alvos, chamados Wolverine 1 e Wolverine 2.",
+      "foco": "50% 50%"
+    },
+    {
+      "imagem": "img05",
+      "texto_html": "Os dois locais estavam vazios. A busca seguiu para uma fazenda perto de ad-Dawr, a cerca de 15 km de Tikrit. Em 13 dez 2003, na operação Red Dawn, cerca de 600 soldados participaram. Saddam foi achado no fundo de um <strong>buraco</strong> e não resistiu, segundo o general Ricardo Sanchez.",
+      "foco": "50% 50%"
+    },
+    {
+      "imagem": "img06",
+      "texto_html": "Em 14 dez 2003, em Bagdá, o administrador civil Paul Bremer abriu a coletiva com <strong>\"Senhoras e senhores, nós o pegamos\"</strong>. Descreveu o detido como \"cooperativo e falante\". O ex-presidente passou a responder à Justiça iraquiana.",
+      "foco": "50% 40%"
+    },
+    {
+      "imagem": "img07",
+      "texto_html": "O Alto Tribunal Iraquiano o julgou no caso Dujail, sobre execuções após uma tentativa de atentado contra ele, em 1982. Foi condenado por crimes contra a humanidade, como assassinato, tortura e deportação, e sentenciado à forca em nov 2006. Foi executado em 30 dez 2006.",
+      "foco": "50% 50%"
+    },
+    {
+      "imagem": "img08",
+      "texto_html": "Os EUA concluíram a retirada do Iraque em dez 2011. O projeto Costs of War, da Universidade Brown, estima entre <strong>280.771 e 315.190</strong> mortes diretas por violência no país entre mar 2003 e mar 2023, incluindo combatentes.",
+      "foco": "50% 50%"
+    }
+  ],
+  "cta": {
+    "titulo": "Envie para quem gosta de história militar",
+    "subtitulo": "e siga a página para as próximas efemérides"
+  },
+  "legenda": "Seiscentos soldados e um buraco no chão: assim terminou, há 23 anos, a caçada ao ex-presidente do Iraque Saddam Hussein.\n\nEm 13 dez 2003, na operação Red Dawn, tropas da 1ª Brigada da 4ª Divisão de Infantaria e forças especiais dos EUA o encontraram numa fazenda perto de ad-Dawr, ao sul de Tikrit. Segundo o general Ricardo Sanchez, ele estava no fundo de um buraco e não resistiu. No dia seguinte, o administrador civil Paul Bremer anunciou a captura em Bagdá. A invasão, iniciada em 20 mar 2003, foi justificada pela suspeita de armas de destruição em massa, que o Iraq Survey Group não encontrou em estoques operacionais. Saddam foi julgado pelo caso Dujail, condenado por crimes contra a humanidade e executado em 30 dez 2006. Os EUA concluíram a saída do país em dez 2011. O projeto Costs of War, da Universidade Brown, estima entre 280.771 e 315.190 mortes diretas por violência entre mar 2003 e mar 2023, incluindo combatentes.\n\nFotos de arquivo, em domínio público.\n\nArraste para o lado.",
+  "primeiro_comentario": "",
+  "hashtags": [
+    "#saddamhussein",
+    "#iraque",
+    "#historiamilitar",
+    "#guerradoiraque",
+    "#efemeride",
+    "#geopolitica"
+  ],
+  "alt_text": "Carrossel sobre os 23 anos da captura de Saddam Hussein, em 13 dez 2003, com fotos de arquivo das tropas dos EUA no Iraque, mapa da invasão, Tikrit e a coletiva de Paul Bremer.",
+  "fontes": [
+    {
+      "nome": "Britannica (Iraq War)",
+      "url": "https://www.britannica.com/event/Iraq-War"
+    },
+    {
+      "nome": "Council on Foreign Relations",
+      "url": "https://www.cfr.org/articles/remembering-operation-iraqi-freedom"
+    },
+    {
+      "nome": "FactCheck.org (sem ADM no Iraque)",
+      "url": "https://www.factcheck.org/2008/02/no-wmds-in-iraq/"
+    },
+    {
+      "nome": "NBC News (relatório final da CIA)",
+      "url": "https://www.nbcnews.com/id/wbna7634313"
+    },
+    {
+      "nome": "Exército dos EUA (Operation Red Dawn)",
+      "url": "https://www.army.mil/article/116559/operation_red_dawn_nets_saddam_hussein"
+    },
+    {
+      "nome": "GlobalSecurity (V Corps, 17 dez 2003)",
+      "url": "https://www.globalsecurity.org/military/library/news/2003/12/mil-031217-vcorps02.htm"
+    },
+    {
+      "nome": "GlobalSecurity (ad-Dawr)",
+      "url": "https://www.globalsecurity.org/military/world/iraq/ad-dawr.htm"
+    },
+    {
+      "nome": "DVIDS/Defense.gov (We Got Him)",
+      "url": "https://www.dvidshub.net/news/533558/we-got-him-bremer-announces-saddams-capture"
+    },
+    {
+      "nome": "Defense.gov (coletiva de Bremer)",
+      "url": "https://archive.defense.gov/news/newsarticle.aspx?id=27632"
+    },
+    {
+      "nome": "RFE/RL (15 dez 2003)",
+      "url": "https://www.rferl.org/a/1343152.html"
+    },
+    {
+      "nome": "ABC News (Bremer)",
+      "url": "https://abcnews.com/amp/International/story?id=84639"
+    },
+    {
+      "nome": "Britannica (condenação e execução de Saddam)",
+      "url": "https://www.britannica.com/event/When-was-Saddam-Hussein-executed-and-what-was-he-convicted-of"
+    },
+    {
+      "nome": "Asser Institute (caso Dujail)",
+      "url": "https://www.internationalcrimesdatabase.org/Case/870/Al-Dujail/"
+    },
+    {
+      "nome": "Costs of War, Universidade Brown",
+      "url": "https://costsofwar.watson.brown.edu/"
+    }
+  ],
+  "busca_imagens": [
+    {
+      "id": "img01",
+      "query": "File:Operation Iraqi Freedom 2003 (5261355782).jpg",
+      "alternativas": [],
+      "pb": false
+    },
+    {
+      "id": "img02",
+      "query": "File:SaddamStatue.jpg",
+      "alternativas": []
+    },
+    {
+      "id": "img03",
+      "query": "File:Iraq invasion map US Army CMH.jpg",
+      "alternativas": []
+    },
+    {
+      "id": "img04",
+      "query": "File:Tikrit City (c 2004).jpg",
+      "alternativas": []
+    },
+    {
+      "id": "img05",
+      "query": "File:Tikrit Palace.jpg",
+      "alternativas": []
+    },
+    {
+      "id": "img06",
+      "query": "File:US Navy 031214-F-1093P-005 Lt. Gen. Ricardo Sanchez, Commander, Joint Task Force Seven, and Ambassador L. Paul Bremmer, Coalition Provisional Authority Administrator.jpg",
+      "alternativas": []
+    },
+    {
+      "id": "img07",
+      "query": "File:V Corps entering Baghdad 2003 (34003238964).jpg",
+      "alternativas": []
+    },
+    {
+      "id": "img08",
+      "query": "File:Last convoy to leave Iraq reaches Camp Virginia 111218-A-UI566-072.jpg",
+      "alternativas": []
+    }
+  ],
+  "agendamento": {
+    "data_hora": "2026-12-13T06:01:00-03:00",
+    "slot": "06:01"
+  },
+  "reel": {
+    "gerar": false
+  },
+  "ia_gerado": false,
+  "imagens": [
+    {
+      "titulo": "Operation Iraqi Freedom 2003 (5261355782).jpg",
+      "autor": "U.S. Army Europe",
+      "licenca": "Public domain",
+      "exige_credito": false,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:Operation_Iraqi_Freedom_2003_(5261355782).jpg",
+      "url_download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Operation_Iraqi_Freedom_2003_%285261355782%29.jpg/1920px-Operation_Iraqi_Freedom_2003_%285261355782%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "largura": 2000,
+      "altura": 1312,
+      "id": "img01",
+      "arquivo": "imagens/img01.jpg",
+      "query": "File:Operation Iraqi Freedom 2003 (5261355782).jpg"
+    },
+    {
+      "titulo": "SaddamStatue.jpg",
+      "autor": "Unknown  U.S. military or Department of Defense employee",
+      "licenca": "Public domain",
+      "exige_credito": false,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:SaddamStatue.jpg",
+      "url_download": "https://upload.wikimedia.org/wikipedia/commons/c/c1/SaddamStatue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "largura": 1700,
+      "altura": 1072,
+      "id": "img02",
+      "arquivo": "imagens/img02.jpg",
+      "query": "File:SaddamStatue.jpg"
+    },
+    {
+      "titulo": "Iraq invasion map US Army CMH.jpg",
+      "autor": "Autor desconhecido",
+      "licenca": "Public domain",
+      "exige_credito": false,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:Iraq_invasion_map_US_Army_CMH.jpg",
+      "url_download": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Iraq_invasion_map_US_Army_CMH.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "largura": 589,
+      "altura": 633,
+      "id": "img03",
+      "arquivo": "imagens/img03.jpg",
+      "query": "File:Iraq invasion map US Army CMH.jpg"
+    },
+    {
+      "titulo": "Tikrit City (c 2004).jpg",
+      "autor": "Bethesda, MD: National Imagery and Mapping Agency",
+      "licenca": "Public domain",
+      "exige_credito": false,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:Tikrit_City_(c_2004).jpg",
+      "url_download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Tikrit_City_%28c_2004%29.jpg/1920px-Tikrit_City_%28c_2004%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "largura": 7639,
+      "altura": 9746,
+      "id": "img04",
+      "arquivo": "imagens/img04.jpg",
+      "query": "File:Tikrit City (c 2004).jpg"
+    },
+    {
+      "titulo": "Tikrit Palace.jpg",
+      "autor": "Looper5920",
+      "licenca": "Public domain",
+      "exige_credito": false,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:Tikrit_Palace.jpg",
+      "url_download": "https://upload.wikimedia.org/wikipedia/commons/7/70/Tikrit_Palace.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "largura": 640,
+      "altura": 480,
+      "id": "img05",
+      "arquivo": "imagens/img05.jpg",
+      "query": "File:Tikrit Palace.jpg"
+    },
+    {
+      "titulo": "US Navy 031214-F-1093P-005 Lt. Gen. Ricardo Sanchez, Commander, Joint Task Force Seven, and Ambassador L. Paul Bremmer, Coalition Provisional Authority Administrator.jpg",
+      "autor": "U.S. Navy photo",
+      "licenca": "Public domain",
+      "exige_credito": false,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:US_Navy_031214-F-1093P-005_Lt._Gen._Ricardo_Sanchez,_Commander,_Joint_Task_Force_Seven,_and_Ambassador_L._Paul_Bremmer,_Coalition_Provisional_Authority_Administrator.jpg",
+      "url_download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/US_Navy_031214-F-1093P-005_Lt._Gen._Ricardo_Sanchez%2C_Commander%2C_Joint_Task_Force_Seven%2C_and_Ambassador_L._Paul_Bremmer%2C_Coalition_Provisional_Authority_Administrator.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "largura": 3008,
+      "altura": 1960,
+      "id": "img06",
+      "arquivo": "imagens/img06.jpg",
+      "query": "File:US Navy 031214-F-1093P-005 Lt. Gen. Ricardo Sanchez, Commander, Joint Task Force Seven, and Ambassador L. Paul Bremmer, Coalition Provisional Authority Administrator.jpg"
+    },
+    {
+      "titulo": "Last convoy to leave Iraq reaches Camp Virginia 111218-A-UI566-072.jpg",
+      "autor": "Capt. Michael Lovas",
+      "licenca": "Public domain",
+      "exige_credito": false,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:Last_convoy_to_leave_Iraq_reaches_Camp_Virginia_111218-A-UI566-072.jpg",
+      "url_download": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Last_convoy_to_leave_Iraq_reaches_Camp_Virginia_111218-A-UI566-072.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "largura": 1280,
+      "altura": 960,
+      "id": "img08",
+      "arquivo": "imagens/img08.jpg",
+      "query": "File:Last convoy to leave Iraq reaches Camp Virginia 111218-A-UI566-072.jpg"
+    }
+  ]
+}
