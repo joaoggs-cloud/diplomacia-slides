@@ -1,7 +1,7 @@
 {
   "slug": "2026-12-13-captura-saddam-hussein-23-anos",
   "titulo_interno": "23 anos da captura de Saddam Hussein em ad-Dawr (13 dez 2003) e o que veio depois no Iraque",
-  "status": "aguardando_aprovacao",
+  "status": "agendado",
   "estilo": "clean",
   "pilar": "historia_militar",
   "categoria": "História · Iraque",
@@ -287,5 +287,9 @@
       "query": "File:Last convoy to leave Iraq reaches Camp Virginia 111218-A-UI566-072.jpg",
       "credito_custom": "Foto: último veículo a sair do Iraque · Exército dos EUA"
     }
-  ]
+  ],
+  "metricool": {
+    "id": 464774602,
+    "uuid": "-1653530676973450653"
+  }
 }

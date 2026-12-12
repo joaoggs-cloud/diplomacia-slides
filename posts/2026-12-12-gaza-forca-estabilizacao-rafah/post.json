@@ -1,7 +1,7 @@
 {
   "slug": "2026-12-12-gaza-forca-estabilizacao-rafah",
   "titulo_interno": "Gaza: comandante da força internacional fala em até 500 soldados em 60 dias, começando por Rafah",
-  "status": "aguardando_aprovacao",
+  "status": "publicado",
   "estilo": "clean",
   "pilar": "conflito_atual",
   "categoria": "Conflito · Gaza",
@@ -287,5 +287,14 @@
       "query": "incategory:\"International Gaza Support Center\"",
       "credito_custom": "Arquivo: veículos de apoio ao CMCC"
     }
-  ]
+  ],
+  "metricool": {
+    "id": 464770877,
+    "uuid": "-3433839641019726322",
+    "url": "https://www.instagram.com/p/Dg18eEnlSUO/",
+    "story": {
+      "id": 464770964,
+      "uuid": "-9102358973230004020"
+    }
+  }
 }
