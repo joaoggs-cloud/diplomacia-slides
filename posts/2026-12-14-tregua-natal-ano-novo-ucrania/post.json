@@ -13,11 +13,11 @@
   "slides": [
     {
       "imagem": "img02",
-      "texto_html": "Em 11 dez, depois de telefonar para Vladimir Putin, Donald Trump disse que a Rússia <strong>aceitou duas pausas nos combates</strong>: de 31 dez a 2 jan e de 6 a 8 jan. A segunda cobre o Natal ortodoxo russo, em 7 jan."
+      "texto_html": "Em 11 dez, depois de telefonar para Vladimir Putin, Donald Trump disse que a Rússia <strong>aceitou duas pausas nos combates</strong>: de 31 dez a 2 jan e de 6 a 8 jan, esta cobrindo o Natal ortodoxo russo (7 jan)."
     },
     {
       "imagem": "img08",
-      "texto_html": "Em 11 dez, depois de telefonar para Vladimir Putin, Donald Trump disse que a Rússia <strong>aceitou duas pausas nos combates</strong>: de 31 dez a 2 jan e de 6 a 8 jan, esta cobrindo o Natal ortodoxo russo (7 jan)."
+      "texto_html": "Trump disse também que pediu uma terceira pausa, <strong>de 24 a 26 dez</strong>. Essa janela não consta do relato do Kremlin e continua em consideração. É a que cobre o Natal que a Ucrânia celebra em 25 dez."
     },
     {
       "imagem": "img04",
@@ -28,7 +28,7 @@
       }
     },
     {
-      "imagem": "img05",
+      "imagem": "img03",
       "texto_html": "O assessor do Kremlin Yuri Ushakov disse que <strong>foi Putin quem propôs</strong> as tréguas e a troca de presos, e que Trump “apoiou imediatamente”. Trump atribuiu a ideia à conversa entre os dois. As versões divergem.",
       "titulo": "Quem propôs?"
     },
@@ -41,8 +41,9 @@
       "texto_html": "Na noite de 10 dez, um dia antes do telefonema, Zelensky disse que a Rússia lançou <strong>16 mísseis balísticos</strong> contra Kiev e Dnipro em menos de uma hora. Houve cortes de água em Kiev. O número de mortos varia conforme a fonte."
     },
     {
-      "imagem": "img03",
-      "texto_html": "Na trégua de Páscoa de 2025, de 30 horas, Putin anunciou a pausa e Kiev aceitou. Terminou com <strong>acusações de violações dos dois lados</strong>, na casa dos milhares, segundo os governos."
+      "imagem": "img04",
+      "texto_html": "Na trégua de Páscoa de 2025, de 30 horas, Putin anunciou a pausa e Kiev aceitou. Terminou com <strong>acusações de violações dos dois lados</strong>, na casa dos milhares, segundo os governos.",
+      "foco": "50% 30%"
     },
     {
       "imagem": "img01",
@@ -133,11 +134,6 @@
       "alternativas": []
     },
     {
-      "id": "img05",
-      "query": "File:The Cathedral of Christ the Saviour in winter, Moscow, Russia.jpg",
-      "alternativas": []
-    },
-    {
       "id": "img06",
       "query": "File:Exchange of captured soldiers between Ukraine and Russia, 2023-04-10 (02).jpg",
       "alternativas": []
@@ -162,19 +158,19 @@
         "texto_html": "Trump diz que Putin aceitou duas pausas: <em>31 dez a 2 jan</em> e <em>6 a 8 jan</em>."
       },
       {
-        "imagem": "img05",
+        "imagem": "img03",
         "texto_html": "O Kremlin diz que a ideia foi de Putin. Trump diz que veio da conversa dos dois."
       },
       {
         "imagem": "img08",
-        "texto_html": "Ficou em aberto o <em>24 a 26 dez</em>, que cobre o Natal que a Ucrânia celebra em 25 dez."
+        "texto_html": "Ficou em aberto o <em>24 a 26 dez</em>, que cobre o Natal ucraniano, de 25 dez."
       },
       {
         "imagem": "img06",
         "texto_html": "Também foi anunciada a troca de <em>3.404 presos</em>, 1.702 de cada lado."
       },
       {
-        "imagem": "img03",
+        "imagem": "img04",
         "texto_html": "Na Páscoa de 2025, a pausa de 30 horas terminou com acusações dos dois lados."
       }
     ]
@@ -236,19 +232,6 @@
       "id": "img04",
       "arquivo": "imagens/img04.jpg",
       "query": "File:Independence Square, Maidan Nezalezhnosti, Kiev (41888390750).jpg"
-    },
-    {
-      "titulo": "The Cathedral of Christ the Saviour in winter, Moscow, Russia.jpg",
-      "autor": "Vyacheslav Argenberg",
-      "licenca": "CC BY 4.0",
-      "exige_credito": true,
-      "url_origem": "https://commons.wikimedia.org/wiki/File:The_Cathedral_of_Christ_the_Saviour_in_winter,_Moscow,_Russia.jpg",
-      "url_download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/The_Cathedral_of_Christ_the_Saviour_in_winter%2C_Moscow%2C_Russia.jpg/1920px-The_Cathedral_of_Christ_the_Saviour_in_winter%2C_Moscow%2C_Russia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "largura": 3072,
-      "altura": 2048,
-      "id": "img05",
-      "arquivo": "imagens/img05.jpg",
-      "query": "File:The Cathedral of Christ the Saviour in winter, Moscow, Russia.jpg"
     },
     {
       "titulo": "Exchange of captured soldiers between Ukraine and Russia, 2023-04-10 (02).jpg",
