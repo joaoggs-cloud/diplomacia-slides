@@ -8,20 +8,20 @@
   "capa": {
     "imagem": "img01",
     "titulo_html": "Trump diz que Putin aceitou duas tréguas. A do <span class=\"hl\">Natal de Kiev</span> ficou de fora",
-    "gancho": "Zelensky disse apoiar a pausa, mas Kiev e Moscou divergem sobre datas e sobre quem propôs."
+    "gancho": "Zelensky disse apoiar a pausa. A janela do Natal ucraniano segue em aberto, e Kremlin e Trump divergem sobre quem propôs."
   },
   "slides": [
     {
       "imagem": "img02",
-      "texto_html": "Em 11 dez, depois de telefonar para Vladimir Putin, Donald Trump disse que a Rússia <strong>aceitou duas pausas nos combates</strong>: de 31 dez a 2 jan e de 6 a 8 jan, esta cobrindo o Natal ortodoxo russo (7 jan)."
+      "texto_html": "Em 11 dez, depois de conversar por telefone com Vladimir Putin, Donald Trump disse que a Rússia <strong>aceitou duas pausas nos combates</strong>: de 31 dez a 2 jan e de 6 a 8 jan, esta cobrindo o Natal ortodoxo russo (7 jan)."
     },
     {
       "imagem": "img08",
-      "texto_html": "Trump disse também que pediu uma terceira pausa, <strong>de 24 a 26 dez</strong>. Essa janela não consta do relato do Kremlin e continua em consideração. É a que cobre o Natal que a Ucrânia celebra em 25 dez."
+      "texto_html": "Trump disse também que pediu uma terceira pausa, <strong>de 24 a 26 dez</strong>. Essa janela não consta do relato do Kremlin e, segundo Trump, continua em consideração. É a que cobre o Natal que a Ucrânia celebra em 25 dez."
     },
     {
       "imagem": "img04",
-      "texto_html": "<strong>Zelensky disse apoiar a pausa</strong> e listou as três janelas em discussão: 24 a 26 dez, 31 dez a 2 jan e 6 a 8 jan. As datas importam porque os dois países celebram o Natal em dias diferentes.",
+      "texto_html": "<strong>Zelensky disse apoiar a pausa</strong> e listou as três janelas em discussão: 24 a 26 dez, 31 dez a 2 jan e 6 a 8 jan.",
       "factbox": {
         "label": "Natal",
         "texto": "Ucrânia: 25 dez, desde 2023. Rússia: 7 jan, pelo calendário ortodoxo."
@@ -34,21 +34,21 @@
     },
     {
       "imagem": "img06",
-      "texto_html": "Trump anunciou a troca de <strong>3.404 prisioneiros, 1.702 de cada lado</strong>, que o enviado Witkoff chamou de a maior da guerra. Segundo Trump, ela detalha um acordo fechado semanas antes e ainda não executado."
+      "texto_html": "Trump anunciou a troca de <strong>3.404 prisioneiros, 1.702 de cada lado</strong>, que o enviado especial americano Steve Witkoff chamou de a maior da guerra. Segundo a agência AP, a troca tinha sido acertada semanas antes, mas não havia sido executada."
     },
     {
       "imagem": "img07",
       "texto_html": "Na noite de 10 dez, um dia antes do telefonema, Zelensky disse que a Rússia lançou <strong>16 mísseis balísticos</strong> contra Kiev e Dnipro em menos de uma hora. Houve cortes de água em Kiev. O número de mortos varia conforme a fonte."
     },
     {
-      "imagem": "img04",
-      "texto_html": "Na trégua de Páscoa de 2025, de 30 horas, Putin anunciou a pausa e Kiev aceitou. Terminou com <strong>acusações de violações dos dois lados</strong>, na casa dos milhares, segundo os governos.",
-      "foco": "50% 30%"
+      "imagem": "img09",
+      "texto_html": "Em abr 2025, na trégua de Páscoa de 30 horas, Putin anunciou a pausa e Kiev aceitou. Terminou com <strong>acusações de violações dos dois lados</strong>, na casa dos milhares, segundo os governos.",
+      "foco": "50% 40%"
     },
     {
-      "imagem": "img01",
-      "texto_html": "Por enquanto, as pausas são <strong>anúncios e declarações de cada lado</strong>, não uma vigência confirmada. A primeira janela citada começa em 31 dez.",
-      "foco": "80% 50%"
+      "imagem": "img10",
+      "texto_html": "Por enquanto, as pausas são <strong>anúncios e declarações de cada lado</strong>, não uma vigência confirmada. A primeira janela citada começa em 31&nbsp;dez.",
+      "foco": "50% 30%"
     }
   ],
   "cta": {
@@ -96,8 +96,8 @@
       "url": "https://www.kyivpost.com/post/92758"
     },
     {
-      "nome": "Washington Times",
-      "url": "https://www.washingtontimes.com/news/2026/dec/11/trump-says-putin-agrees-holiday-ceasefires-exchange-3404-prisoners/"
+      "nome": "PBS NewsHour (AP)",
+      "url": "https://pbs.org/newshour/world/putin-says-trump-informed-him-of-the-decision-to-free-russian-journalist-arrested-in-the-u-s-earlier-this-month"
     },
     {
       "nome": "Euronews",
@@ -110,6 +110,10 @@
     {
       "nome": "Dawn (Reuters/AFP)",
       "url": "https://www.dawn.com/news/1905595/russia-ukraine-accuse-each-other-of-breaching-easter-truce"
+    },
+    {
+      "nome": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold"
     }
   ],
   "busca_imagens": [
@@ -147,11 +151,21 @@
       "id": "img08",
       "query": "File:All Saints Church Kiev Pechersk Lavra 2019 G1.jpg",
       "alternativas": []
+    },
+    {
+      "id": "img09",
+      "query": "File:Saint Basil's Cathedral, Red Square, Moscow, Russia.jpg",
+      "alternativas": []
+    },
+    {
+      "id": "img10",
+      "query": "File:Saint Sophia Cathedral Kiev.jpg",
+      "alternativas": []
     }
   ],
   "reel": {
     "tipo": "REEL",
-    "gancho": "O que foi combinado e o que ficou de fora",
+    "gancho": "Datas, troca de presos e o precedente de 2025",
     "cenas": [
       {
         "imagem": "img01",
@@ -163,7 +177,7 @@
       },
       {
         "imagem": "img08",
-        "texto_html": "Ficou em aberto o <em>24 a 26 dez</em>, que cobre o Natal ucraniano, de 25 dez."
+        "texto_html": "A pausa de <em>24 a 26 dez</em>, no Natal ucraniano, segue em aberto."
       },
       {
         "imagem": "img06",
@@ -205,7 +219,8 @@
       "altura": 5756,
       "id": "img02",
       "arquivo": "imagens/img02.jpg",
-      "query": "File:Moscow 2026-07-17 008.jpg"
+      "query": "File:Moscow 2026-07-17 008.jpg",
+      "credito_custom": "Foto: Perituss · CC0"
     },
     {
       "titulo": "Cathedral of Christ the Saviour from Bersenevskaya Embankment 2013.jpg",
@@ -244,7 +259,8 @@
       "altura": 774,
       "id": "img06",
       "arquivo": "imagens/img06.jpg",
-      "query": "File:Exchange of captured soldiers between Ukraine and Russia, 2023-04-10 (02).jpg"
+      "query": "File:Exchange of captured soldiers between Ukraine and Russia, 2023-04-10 (02).jpg",
+      "credito_custom": "Arquivo, abr 2023: Guarda de Fronteira · CC BY 4.0"
     },
     {
       "titulo": "Південний міст у Києві, з Лівого берега.JPG",
@@ -271,6 +287,32 @@
       "id": "img08",
       "arquivo": "imagens/img08.jpg",
       "query": "File:All Saints Church Kiev Pechersk Lavra 2019 G1.jpg"
+    },
+    {
+      "titulo": "Saint Basil's Cathedral, Red Square, Moscow, Russia.jpg",
+      "autor": "Vyacheslav Argenberg",
+      "licenca": "CC BY 4.0",
+      "exige_credito": true,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:Saint_Basil%27s_Cathedral,_Red_Square,_Moscow,_Russia.jpg",
+      "url_download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Saint_Basil%27s_Cathedral%2C_Red_Square%2C_Moscow%2C_Russia.jpg/1920px-Saint_Basil%27s_Cathedral%2C_Red_Square%2C_Moscow%2C_Russia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "largura": 3072,
+      "altura": 2048,
+      "id": "img09",
+      "arquivo": "imagens/img09.jpg",
+      "query": "File:Saint Basil's Cathedral, Red Square, Moscow, Russia.jpg"
+    },
+    {
+      "titulo": "Saint Sophia Cathedral Kiev.jpg",
+      "autor": "Daniel Kraft",
+      "licenca": "CC BY-SA 3.0",
+      "exige_credito": true,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:Saint_Sophia_Cathedral_Kiev.jpg",
+      "url_download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Saint_Sophia_Cathedral_Kiev.jpg/1920px-Saint_Sophia_Cathedral_Kiev.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "largura": 3456,
+      "altura": 3456,
+      "id": "img10",
+      "arquivo": "imagens/img10.jpg",
+      "query": "File:Saint Sophia Cathedral Kiev.jpg"
     }
   ]
 }
