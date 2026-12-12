@@ -16,8 +16,8 @@
       "texto_html": "Em 11 dez, depois de telefonar para Vladimir Putin, Donald Trump disse que a Rússia <strong>aceitou duas pausas nos combates</strong>: de 31 dez a 2 jan e de 6 a 8 jan. A segunda cobre o Natal ortodoxo russo, em 7 jan."
     },
     {
-      "imagem": "img03",
-      "texto_html": "Trump disse também que pediu uma terceira pausa, <strong>de 24 a 26 dez</strong>. Essa janela não consta do relato do Kremlin e continua em consideração. É a que cobre o Natal que a Ucrânia celebra em 25 dez."
+      "imagem": "img08",
+      "texto_html": "Em 11 dez, depois de telefonar para Vladimir Putin, Donald Trump disse que a Rússia <strong>aceitou duas pausas nos combates</strong>: de 31 dez a 2 jan e de 6 a 8 jan, esta cobrindo o Natal ortodoxo russo (7 jan)."
     },
     {
       "imagem": "img04",
@@ -41,12 +41,12 @@
       "texto_html": "Na noite de 10 dez, um dia antes do telefonema, Zelensky disse que a Rússia lançou <strong>16 mísseis balísticos</strong> contra Kiev e Dnipro em menos de uma hora. Houve cortes de água em Kiev. O número de mortos varia conforme a fonte."
     },
     {
-      "imagem": "img08",
-      "texto_html": "Na trégua de Páscoa de 2025, de 30 horas, Putin anunciou a pausa e Kiev aceitou. Terminou com <strong>acusações de violações dos dois lados</strong>, na casa dos milhares, segundo os governos. Nada garante que agora seja diferente."
+      "imagem": "img03",
+      "texto_html": "Na trégua de Páscoa de 2025, de 30 horas, Putin anunciou a pausa e Kiev aceitou. Terminou com <strong>acusações de violações dos dois lados</strong>, na casa dos milhares, segundo os governos."
     },
     {
       "imagem": "img01",
-      "texto_html": "Por enquanto, as pausas são anúncios e declarações de cada lado, <strong>não uma vigência confirmada</strong>. O que vale é o que acontecer nos campos de batalha a partir de 31 dez, quando começa a primeira janela citada.",
+      "texto_html": "Por enquanto, as pausas são <strong>anúncios e declarações de cada lado</strong>, não uma vigência confirmada. A primeira janela citada começa em 31 dez.",
       "foco": "80% 50%"
     }
   ],
@@ -124,7 +124,7 @@
     },
     {
       "id": "img03",
-      "query": "File:St Sophia bell tower Kiev dome 2018 G1.jpg",
+      "query": "File:Cathedral of Christ the Saviour from Bersenevskaya Embankment 2013.jpg",
       "alternativas": []
     },
     {
@@ -134,7 +134,7 @@
     },
     {
       "id": "img05",
-      "query": "File:Panorama of Moscow Kremlin from Patriarch Bridge.jpg",
+      "query": "File:The Cathedral of Christ the Saviour in winter, Moscow, Russia.jpg",
       "alternativas": []
     },
     {
@@ -166,7 +166,7 @@
         "texto_html": "O Kremlin diz que a ideia foi de Putin. Trump diz que veio da conversa dos dois."
       },
       {
-        "imagem": "img03",
+        "imagem": "img08",
         "texto_html": "Ficou em aberto o <em>24 a 26 dez</em>, que cobre o Natal que a Ucrânia celebra em 25 dez."
       },
       {
@@ -174,7 +174,7 @@
         "texto_html": "Também foi anunciada a troca de <em>3.404 presos</em>, 1.702 de cada lado."
       },
       {
-        "imagem": "img08",
+        "imagem": "img03",
         "texto_html": "Na Páscoa de 2025, a pausa de 30 horas terminou com acusações dos dois lados."
       }
     ]
@@ -212,19 +212,6 @@
       "query": "File:Moscow 2026-07-17 008.jpg"
     },
     {
-      "titulo": "St Sophia bell tower Kiev dome 2018 G1.jpg",
-      "autor": "George Chernilevsky",
-      "licenca": "Public domain",
-      "exige_credito": false,
-      "url_origem": "https://commons.wikimedia.org/wiki/File:St_Sophia_bell_tower_Kiev_dome_2018_G1.jpg",
-      "url_download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/St_Sophia_bell_tower_Kiev_dome_2018_G1.jpg/1920px-St_Sophia_bell_tower_Kiev_dome_2018_G1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "largura": 5920,
-      "altura": 3850,
-      "id": "img03",
-      "arquivo": "imagens/img03.jpg",
-      "query": "File:St Sophia bell tower Kiev dome 2018 G1.jpg"
-    },
-    {
       "titulo": "Independence Square, Maidan Nezalezhnosti, Kiev (41888390750).jpg",
       "autor": "Andrew Milligan sumo",
       "licenca": "CC BY 2.0",
@@ -238,17 +225,17 @@
       "query": "File:Independence Square, Maidan Nezalezhnosti, Kiev (41888390750).jpg"
     },
     {
-      "titulo": "Panorama of Moscow Kremlin from Patriarch Bridge.jpg",
-      "autor": "Vladimir OKC",
-      "licenca": "Public domain",
-      "exige_credito": false,
-      "url_origem": "https://commons.wikimedia.org/wiki/File:Panorama_of_Moscow_Kremlin_from_Patriarch_Bridge.jpg",
-      "url_download": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Panorama_of_Moscow_Kremlin_from_Patriarch_Bridge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "largura": 1150,
-      "altura": 778,
+      "titulo": "The Cathedral of Christ the Saviour in winter, Moscow, Russia.jpg",
+      "autor": "Vyacheslav Argenberg",
+      "licenca": "CC BY 4.0",
+      "exige_credito": true,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:The_Cathedral_of_Christ_the_Saviour_in_winter,_Moscow,_Russia.jpg",
+      "url_download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/The_Cathedral_of_Christ_the_Saviour_in_winter%2C_Moscow%2C_Russia.jpg/1920px-The_Cathedral_of_Christ_the_Saviour_in_winter%2C_Moscow%2C_Russia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "largura": 3072,
+      "altura": 2048,
       "id": "img05",
       "arquivo": "imagens/img05.jpg",
-      "query": "File:Panorama of Moscow Kremlin from Patriarch Bridge.jpg"
+      "query": "File:The Cathedral of Christ the Saviour in winter, Moscow, Russia.jpg"
     },
     {
       "titulo": "Exchange of captured soldiers between Ukraine and Russia, 2023-04-10 (02).jpg",
