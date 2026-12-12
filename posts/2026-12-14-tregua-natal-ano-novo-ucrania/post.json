@@ -1,0 +1,187 @@
+{
+  "slug": "2026-12-14-tregua-natal-ano-novo-ucrania",
+  "titulo_interno": "Trégua de fim de ano na Ucrânia: o que Trump, Putin e Zelensky disseram",
+  "status": "rascunho",
+  "pilar": "diplomacia",
+  "categoria": "Diplomacia · Ucrânia",
+  "gancho_tipo": "contradicao",
+  "capa": {
+    "imagem": "img01",
+    "titulo_html": "Trump diz que Putin aceitou duas tréguas. A do <span class=\"hl\">Natal de Kiev</span> ficou de fora",
+    "gancho": "Zelensky disse apoiar a pausa, mas Kiev e Moscou divergem sobre datas e sobre quem propôs."
+  },
+  "slides": [
+    {
+      "imagem": "img02",
+      "texto_html": "Em 11 dez, depois de telefonar para Vladimir Putin, Donald Trump disse que a Rússia <strong>aceitou duas pausas nos combates</strong>: de 31 dez a 2 jan e de 6 a 8 jan. A segunda cobre o Natal ortodoxo russo, em 7 jan."
+    },
+    {
+      "imagem": "img03",
+      "texto_html": "Trump disse também que pediu uma terceira pausa, <strong>de 24 a 26 dez</strong>. Essa janela não consta do relato do Kremlin e continua em consideração. É a que cobre o Natal que a Ucrânia celebra em 25 dez."
+    },
+    {
+      "imagem": "img04",
+      "texto_html": "<strong>Zelensky disse apoiar a pausa</strong> e listou as três janelas em discussão: 24 a 26 dez, 31 dez a 2 jan e 6 a 8 jan. As datas importam porque os dois países celebram o Natal em dias diferentes.",
+      "factbox": {
+        "label": "Natal",
+        "texto": "Ucrânia: 25 dez, desde 2023. Rússia: 7 jan, pelo calendário ortodoxo."
+      }
+    },
+    {
+      "imagem": "img05",
+      "texto_html": "O assessor do Kremlin Yuri Ushakov disse que <strong>foi Putin quem propôs</strong> as tréguas e a troca de presos, e que Trump “apoiou imediatamente”. Trump atribuiu a ideia à conversa entre os dois. As versões divergem.",
+      "titulo": "Quem propôs?"
+    },
+    {
+      "imagem": "img06",
+      "texto_html": "Trump anunciou a troca de <strong>3.404 prisioneiros, 1.702 de cada lado</strong>, que o enviado Witkoff chamou de a maior da guerra. Segundo Trump, ela detalha um acordo fechado semanas antes e ainda não executado."
+    },
+    {
+      "imagem": "img07",
+      "texto_html": "Na noite de 10 dez, um dia antes do telefonema, Zelensky disse que a Rússia lançou <strong>16 mísseis balísticos</strong> contra Kiev e Dnipro em menos de uma hora. Houve cortes de água em Kiev. O número de mortos varia conforme a fonte."
+    },
+    {
+      "imagem": "img08",
+      "texto_html": "Na trégua de Páscoa de 2025, de 30 horas, Putin anunciou a pausa e Kiev aceitou. Terminou com <strong>acusações de violações dos dois lados</strong>, na casa dos milhares, segundo os governos. Nada garante que agora seja diferente."
+    },
+    {
+      "imagem": "img01",
+      "texto_html": "Por enquanto, as pausas são anúncios e declarações de cada lado, <strong>não uma vigência confirmada</strong>. O que vale é o que acontecer nos campos de batalha a partir de 31 dez, quando começa a primeira janela citada.",
+      "foco": "80% 50%"
+    }
+  ],
+  "cta": {
+    "titulo": "Envie para quem acompanha a guerra na Ucrânia",
+    "subtitulo": "e siga a página para as próximas atualizações"
+  },
+  "legenda": "Donald Trump disse que Vladimir Putin aceitou duas pausas nos combates na Ucrânia, de 31 dez a 2 jan e de 6 a 8 jan. Só que a janela que cobre o Natal de Kiev, de 24 a 26 dez, ficou de fora do relato do Kremlin.\n\nO assessor do Kremlin Yuri Ushakov disse que a proposta foi de Putin. Trump atribuiu a ideia à conversa entre os dois. Zelensky disse apoiar a pausa. Também foi anunciada a troca de 3.404 prisioneiros, 1.702 de cada lado. Na Páscoa de 2025, uma trégua de 30 horas terminou com acusações de violação dos dois lados.\n\nAté agora são anúncios, não uma pausa em vigor. Arraste para o lado para ver o que cada lado disse.",
+  "primeiro_comentario": "",
+  "hashtags": [
+    "#ucrania",
+    "#russia",
+    "#tregua",
+    "#zelensky",
+    "#putin",
+    "#diplomacia"
+  ],
+  "alt_text": "Carrossel sobre as tréguas de fim de ano na Ucrânia anunciadas por Trump, com fotos de arquivo de Kiev e Moscou.",
+  "fontes": [
+    {
+      "nome": "ABC News",
+      "url": "https://abcnews.com/Politics/trump-putin-agreed-holiday-ceasefire-ukraine/story?id=138854291"
+    },
+    {
+      "nome": "The Hill",
+      "url": "https://thehill.com/homenews/administration/6275181-new-year-orthodox-christmas-truce/"
+    },
+    {
+      "nome": "Axios",
+      "url": "https://www.axios.com/2026/12/11/trump-putin-ukraine-ceasefire-holidays"
+    },
+    {
+      "nome": "IntelliNews",
+      "url": "https://www.intellinews.com/putin-zelenskiy-back-trumps-holiday-ceasefire-in-ukraine-but-split-over-dates/"
+    },
+    {
+      "nome": "Kyiv Independent",
+      "url": "https://kyivindependent.com/putin-agreed-to-holiday-ceasefire-over-new-year-and-orthodox-christmas-trump-says-despite-russias-repeated-truce-violations/"
+    },
+    {
+      "nome": "The Defense Post",
+      "url": "https://thedefensepost.com/2026/12/12/russia-ukraine-back-holiday-ceasefires-over-new-year-orthodox-christmas/"
+    },
+    {
+      "nome": "Kyiv Post",
+      "url": "https://www.kyivpost.com/post/92758"
+    },
+    {
+      "nome": "Washington Times",
+      "url": "https://www.washingtontimes.com/news/2026/dec/11/trump-says-putin-agrees-holiday-ceasefires-exchange-3404-prisoners/"
+    },
+    {
+      "nome": "Euronews",
+      "url": "https://www.euronews.com/2026/12/11/russian-strikes-across-ukraine-kill-at-least-four-people"
+    },
+    {
+      "nome": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2025/4/20/easter-truce-in-russias-ukraine-war-marked-by-accusations-of-violations"
+    },
+    {
+      "nome": "Dawn (Reuters/AFP)",
+      "url": "https://www.dawn.com/news/1905595/russia-ukraine-accuse-each-other-of-breaching-easter-truce"
+    }
+  ],
+  "busca_imagens": [
+    {
+      "id": "img01",
+      "query": "File:Winter cityscape Kiev Ukraine.jpg",
+      "alternativas": []
+    },
+    {
+      "id": "img02",
+      "query": "File:Moscow 2026-07-17 008.jpg",
+      "alternativas": []
+    },
+    {
+      "id": "img03",
+      "query": "File:St Sophia bell tower Kiev dome 2018 G1.jpg",
+      "alternativas": []
+    },
+    {
+      "id": "img04",
+      "query": "File:Independence Square, Maidan Nezalezhnosti, Kiev (41888390750).jpg",
+      "alternativas": []
+    },
+    {
+      "id": "img05",
+      "query": "File:Panorama of Moscow Kremlin from Patriarch Bridge.jpg",
+      "alternativas": []
+    },
+    {
+      "id": "img06",
+      "query": "File:Exchange of captured soldiers between Ukraine and Russia, 2023-04-10 (02).jpg",
+      "alternativas": []
+    },
+    {
+      "id": "img07",
+      "query": "File:Південний міст у Києві, з Лівого берега.JPG",
+      "alternativas": []
+    },
+    {
+      "id": "img08",
+      "query": "File:All Saints Church Kiev Pechersk Lavra 2019 G1.jpg",
+      "alternativas": []
+    }
+  ],
+  "reel": {
+    "tipo": "REEL",
+    "gancho": "O que foi combinado e o que ficou de fora",
+    "cenas": [
+      {
+        "imagem": "img01",
+        "texto_html": "Trump diz que Putin aceitou duas pausas: <em>31 dez a 2 jan</em> e <em>6 a 8 jan</em>."
+      },
+      {
+        "imagem": "img05",
+        "texto_html": "O Kremlin diz que a ideia foi de Putin. Trump diz que veio da conversa dos dois."
+      },
+      {
+        "imagem": "img03",
+        "texto_html": "Ficou em aberto o <em>24 a 26 dez</em>, que cobre o Natal que a Ucrânia celebra em 25 dez."
+      },
+      {
+        "imagem": "img06",
+        "texto_html": "Também foi anunciada a troca de <em>3.404 presos</em>, 1.702 de cada lado."
+      },
+      {
+        "imagem": "img08",
+        "texto_html": "Na Páscoa de 2025, a pausa de 30 horas terminou com acusações dos dois lados."
+      }
+    ]
+  },
+  "agendamento": {
+    "data_hora": "2026-12-14T06:01:00-03:00",
+    "slot": "06:01"
+  },
+  "verificacao": "Fatos da pauta, atribuídos a cada lado; reconferir 12-14 dez se Kiev/Moscou confirmaram o 24-26 dez."
+}
