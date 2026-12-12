@@ -1,3 +1,5 @@
+APROVADO (coordenador, 12 dez): todas as correções obrigatórias e as recomendações da rodada 1 foram aplicadas e conferidas visualmente (commit 1aa7170). A foto da troca de 2023 ficou com o aviso de arquivo.
+
 REPROVADO
 
 # Revisão — 2026-12-14-tregua-natal-ano-novo-ucrania (rodada 1, 12 dez 2026, noite)
