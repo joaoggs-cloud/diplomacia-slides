@@ -8,7 +8,7 @@
   "capa": {
     "imagem": "img01",
     "titulo_html": "Minas em Ormuz: duas versões e <span class=\"hl\">nenhum navio</span> <span class=\"hl2\">nomeado</span>",
-    "gancho": "Em 13 dez, a IRGC disse que petroleiros bateram em minas. O CENTCOM diz que isso não aconteceu."
+    "gancho": "Em 13 dez, a IRGC disse que petroleiros bateram em minas em Ormuz. O CENTCOM chamou a alegação de falsa."
   },
   "slides": [
     {
@@ -20,12 +20,12 @@
       "texto_html": "Numa segunda declaração, a IRGC elevou a conta para <em>cinco</em>. Por isso os relatos divergem: a CNBC fala em três petroleiros; a Reuters e a agência iraniana Mehr, em cinco.",
       "factbox": {
         "label": "3 contra 5",
-        "texto": "Os dois números vêm da IRGC, em declarações do mesmo dia. Nenhum foi confirmado por fonte independente."
+        "texto": "Os dois números vêm da IRGC, no mesmo dia. Nenhum foi confirmado de forma independente."
       },
-      "foco": "center 20%"
+      "foco": "15% center"
     },
     {
-      "imagem": "img05",
+      "imagem": "img06",
       "texto_html": "A IRGC disse ainda que os incidentes ocorreram <em>apesar da escolta e da cobertura aérea dos EUA</em> e que os navios seguiam rotas que o Irã considera não autorizadas."
     },
     {
@@ -38,26 +38,26 @@
     },
     {
       "imagem": "img05",
-      "texto_html": "O comandante do CENTCOM, almirante <strong>Brad Cooper</strong>, diz que o estreito “continua livre de minas marítimas”. É a avaliação do próprio comando, que também afirma escoltar os navios nessas rotas.",
+      "texto_html": "Em 10 dez, três dias antes das alegações, o comandante do CENTCOM, almirante <strong>Brad Cooper</strong>, disse em vídeo no X que o estreito “continua livre de minas marítimas”. É a avaliação do próprio comando, que também afirma escoltar os navios nessas rotas.",
       "foco": "left center"
     },
     {
       "imagem": "img01",
-      "foco": "center 70%",
+      "foco": "85% center",
       "texto_html": "O CENTCOM já tinha feito essa afirmação antes: em ago, disse ter <em>limpado as minas iranianas</em> das rotas internacionais de trânsito. A afirmação, de novo, é do próprio comando."
     },
     {
       "imagem": "img02",
       "foco": "center 40%",
       "titulo": "O que se sabe",
-      "texto_html": "Estão registradas a alegação da IRGC e o desmentido do CENTCOM. Se houve minas, quantas e de quem segue <em>sem confirmação independente nos relatos consultados</em>. Nenhum dos navios foi identificado por nome."
+      "texto_html": "A IRGC alega; o CENTCOM desmente. A existência das minas segue <strong>sem confirmação independente</strong>, e nenhum navio foi nomeado. Em 11 dez, a agência marítima britânica UKMTO relatou que um projétil não identificado atingiu um navio-tanque perto de Khasab, no Omã."
     }
   ],
   "cta": {
     "titulo": "Envie para quem acompanha o Oriente Médio",
     "subtitulo": "e salve este post"
   },
-  "legenda": "Em 13 dez, a Guarda Revolucionária do Irã disse que três petroleiros bateram em minas e pegaram fogo no Estreito de Ormuz. Depois, elevou a conta para cinco. O CENTCOM, comando militar dos EUA na região, respondeu que a alegação é falsa.\n\nÉ uma guerra de versões: cada lado afirma uma coisa e nenhum dos navios foi identificado por nome. Se houve minas, quantas e de quem segue sem confirmação independente nos relatos consultados. O que está registrado é o que cada parte diz, e é isso que o carrossel separa, com atribuição em cada frase.\n\nArraste para o lado e veja o que a IRGC diz, o que o CENTCOM diz e o que ainda falta confirmar.\n\nFontes: Reuters (via U.S. News), CNBC, gCaptain, Iran International, The Hill, UPI. Fotos de arquivo, ilustrativas.",
+  "legenda": "Em 13 dez, a Guarda Revolucionária do Irã disse que três petroleiros bateram em minas e pegaram fogo no Estreito de Ormuz. Depois, elevou a conta para cinco. O CENTCOM, comando militar dos EUA na região, respondeu que a alegação é falsa.\n\nÉ uma guerra de versões: cada lado afirma uma coisa e nenhum dos navios foi identificado por nome. A existência das minas segue sem confirmação independente. O que está registrado é o que cada parte diz, e é isso que o carrossel separa, com atribuição em cada frase.\n\nArraste para o lado e veja o que a IRGC diz, o que o CENTCOM diz e o que ainda falta confirmar.\n\nFotos de arquivo, ilustrativas.",
   "primeiro_comentario": "",
   "hashtags": [
     "#ormuz",
@@ -92,6 +92,30 @@
     {
       "nome": "UPI, 28 ago 2026",
       "url": "https://www.upi.com/Top_News/World-News/2026/08/28/Iran-CENTCOM-Hormuz-sea-mines/4511787898915/"
+    },
+    {
+      "nome": "Gulf News: tanker hit near Hormuz (UKMTO), 11-12 dez 2026",
+      "url": "https://gulfnews.com/uae/uae-residents-update-houthi-missiles-at-riyadh-tanker-hit-near-hormuz-and-eu-gcc-talks-1.500781503"
+    },
+    {
+      "nome": "Business Upturn: tanker hit by unknown projectile, UKMTO",
+      "url": "https://businessupturn.com/asia/middle-east-asia/oman/tanker-hit-by-unknown-projectile-while-leaving-strait-of-hormuz-all-crew-members-safe-ukmto"
+    },
+    {
+      "nome": "Anadolu via ua.news",
+      "url": "https://ua.news/en/dovkolo-svitu/nevstanovlenii-snariad-vluchiv-u-tanker-v-ormuzkii-prototsi-anadolu-agency"
+    },
+    {
+      "nome": "LB.ua",
+      "url": "https://en.lb.ua/news/2026/12/12/54164_oil_tanker_hit_strait_hormuz.html"
+    },
+    {
+      "nome": "Middle East Eye: Centcom chief says Hormuz routes remain clear",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/centcom-chief-says-hormuz-routes-remain-clear-iran-reports-interceptions"
+    },
+    {
+      "nome": "The Defense Post, 13 dez 2026",
+      "url": "https://thedefensepost.com/2026/12/13/irans-guards-say-us-escorted-tankers-struck-sea-mines-in-hormuz"
     }
   ],
   "busca_imagens": [
@@ -122,6 +146,11 @@
       "alternativas": [
         "mine countermeasure ships USS Scout USS Gladiator Strait of Hormuz"
       ]
+    },
+    {
+      "id": "img06",
+      "query": "US Navy 101113-N-6266K-043 The Avenger-class mine countermeasure ship USS Scout (MCM 8) prepares to pull alongside the Royal Navy Fleet Auxiliary l.jpg",
+      "alternativas": []
     }
   ],
   "agendamento": {
@@ -187,6 +216,20 @@
       "id": "img05",
       "arquivo": "imagens/img05.jpg",
       "query": "incategory:\"USS Gladiator (MCM-11)\" Strait of Hormuz",
+      "credito_custom": "Arquivo (ilustrativa) · domínio público · Wikimedia Commons"
+    },
+    {
+      "titulo": "US Navy 101113-N-6266K-043 The Avenger-class mine countermeasure ship USS Scout (MCM 8) prepares to pull alongside the Royal Navy Fleet Auxiliary l.jpg",
+      "autor": "U.S. Navy photo by Mass Communication Specialist 1st Class Joshua Lee Kelsey",
+      "licenca": "Public domain",
+      "exige_credito": false,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:US_Navy_101113-N-6266K-043_The_Avenger-class_mine_countermeasure_ship_USS_Scout_(MCM_8)_prepares_to_pull_alongside_the_Royal_Navy_Fleet_Auxiliary_l.jpg",
+      "url_download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/US_Navy_101113-N-6266K-043_The_Avenger-class_mine_countermeasure_ship_USS_Scout_%28MCM_8%29_prepares_to_pull_alongside_the_Royal_Navy_Fleet_Auxiliary_l.jpg/1920px-US_Navy_101113-N-6266K-043_The_Avenger-class_mine_countermeasure_ship_USS_Scout_%28MCM_8%29_prepares_to_pull_alongside_the_Royal_Navy_Fleet_Auxiliary_l.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "largura": 2100,
+      "altura": 1500,
+      "id": "img06",
+      "arquivo": "imagens/img06.jpg",
+      "query": "File:USS Scout (MCM 8) prepares to pull alongside RFA",
       "credito_custom": "Arquivo (ilustrativa) · domínio público · Wikimedia Commons"
     }
   ]

@@ -49,3 +49,7 @@ Observação: não achei foto livre de petroleiro comercial em Ormuz; para o fog
 ## Reservas
 1. Guerra EUA-Irã: Câmara aprovou por 213 a 208 resolução de poderes de guerra (Senado não votou); tema partidário americano, só com ângulo institucional.
 2. Houthis x Arábia Saudita: ataques a Riad (Kingdom Centre, 9 dez; drone Houthi derrubado perto de Riad em 13 dez segundo Al Jazeera) e tom de escalada; atribuir alegações; já houve Houthis/Aden em 30 nov.
+
+## Adendo (rodada 2)
+- Fato 5 (Cooper, 10 dez): data confirmada também por Middle East Eye (vídeo no X, quinta 10 dez, "remains clear of sea mines") e The Defense Post (13 dez).
+- Fato 9 (UKMTO, 11 dez): projétil não identificado atingiu navio-tanque a ~15 milhas náuticas a nordeste de Khasab (Omã), bombordo, ~15:35 UTC; tripulação salva; navio não nomeado; origem não apontada; não liga a minas. Fontes: UKMTO (aviso 240-26, via Gulf News https://gulfnews.com/uae/uae-residents-update-houthi-missiles-at-riyadh-tanker-hit-near-hormuz-and-eu-gcc-talks-1.500781503 e Business Upturn https://businessupturn.com/asia/middle-east-asia/oman/tanker-hit-by-unknown-projectile-while-leaving-strait-of-hormuz-all-crew-members-safe-ukmto), Anadolu (ua.news) e LB.ua.
