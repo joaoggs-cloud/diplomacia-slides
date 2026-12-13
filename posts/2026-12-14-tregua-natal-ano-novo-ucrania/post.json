@@ -1,7 +1,7 @@
 {
   "slug": "2026-12-14-tregua-natal-ano-novo-ucrania",
   "titulo_interno": "Trégua de fim de ano na Ucrânia: o que Trump, Putin e Zelensky disseram",
-  "status": "aguardando_aprovacao",
+  "status": "agendado",
   "pilar": "diplomacia",
   "categoria": "Diplomacia · Ucrânia",
   "gancho_tipo": "contradicao",
@@ -314,5 +314,17 @@
       "arquivo": "imagens/img10.jpg",
       "query": "File:Saint Sophia Cathedral Kiev.jpg"
     }
-  ]
+  ],
+  "metricool": {
+    "id": 466406760,
+    "uuid": "-5041149320245916804",
+    "story": {
+      "id": 466406820,
+      "uuid": "4861136995596848425"
+    },
+    "reel": {
+      "id": 466406879,
+      "uuid": "-8457711153980944693"
+    }
+  }
 }
