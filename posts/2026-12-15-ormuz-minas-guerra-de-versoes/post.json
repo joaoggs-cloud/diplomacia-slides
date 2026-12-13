@@ -1,0 +1,193 @@
+{
+  "slug": "2026-12-15-ormuz-minas-guerra-de-versoes",
+  "titulo_interno": "Minas em Ormuz: a guerra de versões",
+  "status": "rascunho",
+  "pilar": "conflito_atual",
+  "categoria": "Conflito · Estreito de Ormuz",
+  "gancho_tipo": "contradicao",
+  "capa": {
+    "imagem": "img01",
+    "titulo_html": "Minas em Ormuz: duas versões e <span class=\"hl\">nenhum navio</span> <span class=\"hl2\">nomeado</span>",
+    "gancho": "Em 13 dez, a IRGC disse que petroleiros bateram em minas. O CENTCOM diz que isso não aconteceu."
+  },
+  "slides": [
+    {
+      "imagem": "img02",
+      "texto_html": "Em 13 dez, a Marinha da Guarda Revolucionária do Irã (<strong>IRGC</strong>) disse que três petroleiros bateram em minas navais e pegaram fogo no Estreito de Ormuz: um na parte leste e dois perto da ilha Ghannam, em frente a Musandam, no Omã."
+    },
+    {
+      "imagem": "img01",
+      "texto_html": "Numa segunda declaração, a IRGC elevou a conta para <em>cinco</em>. Por isso os relatos divergem: a CNBC fala em três petroleiros; a Reuters e a agência iraniana Mehr, em cinco.",
+      "factbox": {
+        "label": "3 contra 5",
+        "texto": "Os dois números vêm da IRGC, em declarações do mesmo dia. Nenhum foi confirmado por fonte independente."
+      },
+      "foco": "center 20%"
+    },
+    {
+      "imagem": "img05",
+      "texto_html": "A IRGC disse ainda que os incidentes ocorreram <em>apesar da escolta e da cobertura aérea dos EUA</em> e que os navios seguiam rotas que o Irã considera não autorizadas."
+    },
+    {
+      "imagem": "img04",
+      "texto_html": "O Comando Central dos EUA (<strong>CENTCOM</strong>) chamou a alegação de falsa. Em publicação no X, o comando afirmou:",
+      "citacao": {
+        "texto": "“Nenhum navio jamais bateu em minas ao transitar pelas rotas internacionalmente reconhecidas no Estreito de Ormuz.”",
+        "autor": "CENTCOM, no X (tradução)"
+      }
+    },
+    {
+      "imagem": "img05",
+      "texto_html": "O comandante do CENTCOM, almirante <strong>Brad Cooper</strong>, diz que o estreito “continua livre de minas marítimas”. É a avaliação do próprio comando, que também afirma escoltar os navios nessas rotas.",
+      "foco": "left center"
+    },
+    {
+      "imagem": "img01",
+      "foco": "center 70%",
+      "texto_html": "O CENTCOM já tinha feito essa afirmação antes: em ago, disse ter <em>limpado as minas iranianas</em> das rotas internacionais de trânsito. A afirmação, de novo, é do próprio comando."
+    },
+    {
+      "imagem": "img02",
+      "foco": "center 40%",
+      "titulo": "O que se sabe",
+      "texto_html": "Estão registradas a alegação da IRGC e o desmentido do CENTCOM. Se houve minas, quantas e de quem segue <em>sem confirmação independente nos relatos consultados</em>. Nenhum dos navios foi identificado por nome."
+    }
+  ],
+  "cta": {
+    "titulo": "Envie para quem acompanha o Oriente Médio",
+    "subtitulo": "e salve este post"
+  },
+  "legenda": "Em 13 dez, a Guarda Revolucionária do Irã disse que três petroleiros bateram em minas e pegaram fogo no Estreito de Ormuz. Depois, elevou a conta para cinco. O CENTCOM, comando militar dos EUA na região, respondeu que a alegação é falsa.\n\nÉ uma guerra de versões: cada lado afirma uma coisa e nenhum dos navios foi identificado por nome. Se houve minas, quantas e de quem segue sem confirmação independente nos relatos consultados. O que está registrado é o que cada parte diz, e é isso que o carrossel separa, com atribuição em cada frase.\n\nArraste para o lado e veja o que a IRGC diz, o que o CENTCOM diz e o que ainda falta confirmar.\n\nFontes: Reuters (via U.S. News), CNBC, gCaptain, Iran International, The Hill, UPI. Fotos de arquivo, ilustrativas.",
+  "primeiro_comentario": "",
+  "hashtags": [
+    "#ormuz",
+    "#iraeua",
+    "#orientemedio",
+    "#petroleiros",
+    "#guerranaval",
+    "#geopolitica"
+  ],
+  "alt_text": "Carrossel sobre a disputa de versões entre a IRGC e o CENTCOM sobre minas navais no Estreito de Ormuz, com fotos de arquivo.",
+  "fontes": [
+    {
+      "nome": "Reuters via U.S. News: Iran says five tankers hit naval mines",
+      "url": "https://www.usnews.com/news/world/articles/2026-12-13/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz"
+    },
+    {
+      "nome": "CNBC, 13 dez 2026",
+      "url": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html"
+    },
+    {
+      "nome": "gCaptain",
+      "url": "https://gcaptain.com/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz/"
+    },
+    {
+      "nome": "Iran International",
+      "url": "https://www.iranintl.com/en/liveblog/202612126297"
+    },
+    {
+      "nome": "The Hill: CENTCOM clears Iranian sea mines",
+      "url": "https://thehill.com/policy/defense/6056395-centcom-us-clears-iranian-sea-mines/"
+    },
+    {
+      "nome": "UPI, 28 ago 2026",
+      "url": "https://www.upi.com/Top_News/World-News/2026/08/28/Iran-CENTCOM-Hormuz-sea-mines/4511787898915/"
+    }
+  ],
+  "busca_imagens": [
+    {
+      "id": "img01",
+      "query": "File:Iss064e046338.jpg",
+      "alternativas": [
+        "Strait of Hormuz from space ISS"
+      ]
+    },
+    {
+      "id": "img02",
+      "query": "File:Strait of hormuz full.jpg",
+      "alternativas": [
+        "Strait of Hormuz map"
+      ]
+    },
+    {
+      "id": "img04",
+      "query": "incategory:\"USS Scout (MCM-8)\" Strait of Hormuz",
+      "alternativas": [
+        "Avenger-class mine countermeasures ship Strait of Hormuz"
+      ]
+    },
+    {
+      "id": "img05",
+      "query": "incategory:\"USS Gladiator (MCM-11)\" Strait of Hormuz",
+      "alternativas": [
+        "mine countermeasure ships USS Scout USS Gladiator Strait of Hormuz"
+      ]
+    }
+  ],
+  "agendamento": {
+    "data_hora": "2026-12-15T06:01:00-03:00",
+    "slot": "06:01"
+  },
+  "reel": {
+    "gerar": false
+  },
+  "ia_gerado": false,
+  "imagens": [
+    {
+      "titulo": "Iss064e046338.jpg",
+      "autor": "NASA Johnson Space Center",
+      "licenca": "Public domain",
+      "exige_credito": false,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:Iss064e046338.jpg",
+      "url_download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Iss064e046338.jpg/1920px-Iss064e046338.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "largura": 5568,
+      "altura": 3712,
+      "id": "img01",
+      "arquivo": "imagens/img01.jpg",
+      "query": "File:Iss064e046338.jpg",
+      "credito_custom": "Arquivo (ilustrativa) · domínio público · Wikimedia Commons"
+    },
+    {
+      "titulo": "Strait of hormuz full.jpg",
+      "autor": "Autor desconhecido",
+      "licenca": "Public domain",
+      "exige_credito": false,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:Strait_of_hormuz_full.jpg",
+      "url_download": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Strait_of_hormuz_full.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "largura": 959,
+      "altura": 1035,
+      "id": "img02",
+      "arquivo": "imagens/img02.jpg",
+      "query": "File:Strait of hormuz full.jpg",
+      "credito_custom": "Arquivo (ilustrativa) · domínio público · Wikimedia Commons"
+    },
+    {
+      "titulo": "US Navy 101119-N-6266K-015 The Avenger-class mine countermeasures ship USS Scout (MCM 8) maneuvers in the Strait of Hormuz during joint mine counte.jpg",
+      "autor": "U.S. Navy photo by Mass Communication Specialist 1st Class Joshua Lee Kelsey",
+      "licenca": "Public domain",
+      "exige_credito": false,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:US_Navy_101119-N-6266K-015_The_Avenger-class_mine_countermeasures_ship_USS_Scout_(MCM_8)_maneuvers_in_the_Strait_of_Hormuz_during_joint_mine_counte.jpg",
+      "url_download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/US_Navy_101119-N-6266K-015_The_Avenger-class_mine_countermeasures_ship_USS_Scout_%28MCM_8%29_maneuvers_in_the_Strait_of_Hormuz_during_joint_mine_counte.jpg/1920px-US_Navy_101119-N-6266K-015_The_Avenger-class_mine_countermeasures_ship_USS_Scout_%28MCM_8%29_maneuvers_in_the_Strait_of_Hormuz_during_joint_mine_counte.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "largura": 2100,
+      "altura": 1500,
+      "id": "img04",
+      "arquivo": "imagens/img04.jpg",
+      "query": "incategory:\"USS Scout (MCM-8)\" Strait of Hormuz",
+      "credito_custom": "Arquivo (ilustrativa) · domínio público · Wikimedia Commons"
+    },
+    {
+      "titulo": "US Navy 110830-N-YZ751-288 The mine countermeasure ships USS Scout (MCM 8), left, and USS Gladiator (MCM 11), transit the Strait of Hormuz.jpg",
+      "autor": "U.S. Navy photo by Mass Communication Specialist 2nd Class Tony D. Curtis",
+      "licenca": "Public domain",
+      "exige_credito": false,
+      "url_origem": "https://commons.wikimedia.org/wiki/File:US_Navy_110830-N-YZ751-288_The_mine_countermeasure_ships_USS_Scout_(MCM_8),_left,_and_USS_Gladiator_(MCM_11),_transit_the_Strait_of_Hormuz.jpg",
+      "url_download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/US_Navy_110830-N-YZ751-288_The_mine_countermeasure_ships_USS_Scout_%28MCM_8%29%2C_left%2C_and_USS_Gladiator_%28MCM_11%29%2C_transit_the_Strait_of_Hormuz.jpg/1920px-US_Navy_110830-N-YZ751-288_The_mine_countermeasure_ships_USS_Scout_%28MCM_8%29%2C_left%2C_and_USS_Gladiator_%28MCM_11%29%2C_transit_the_Strait_of_Hormuz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "largura": 2100,
+      "altura": 1400,
+      "id": "img05",
+      "arquivo": "imagens/img05.jpg",
+      "query": "incategory:\"USS Gladiator (MCM-11)\" Strait of Hormuz",
+      "credito_custom": "Arquivo (ilustrativa) · domínio público · Wikimedia Commons"
+    }
+  ]
+}
