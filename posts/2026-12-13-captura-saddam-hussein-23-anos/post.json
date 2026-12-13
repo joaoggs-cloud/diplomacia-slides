@@ -294,6 +294,7 @@
     "story": {
       "id": 465583320,
       "uuid": "8665778798314472290"
-    }
+    },
+    "erro": "13/12 06:01: Metricool recusou — \"You have reached your Metricool account limit.\" Post e story não saíram."
   }
 }
