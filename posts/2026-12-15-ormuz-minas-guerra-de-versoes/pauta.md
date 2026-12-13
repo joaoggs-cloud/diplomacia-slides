@@ -1,0 +1,51 @@
+# Pauta: ter 15 dez 2026, 06:01 (carrossel, sem Reel)
+
+## Pauta
+**Minas em Ormuz: a Guarda Revolucionária diz que petroleiros explodem, o Comando Central dos EUA diz que ninguém bateu em mina. Quem prova o quê?**
+Pilar: conflito_atual (Guerra EUA-Irã / Golfo), com lado de defesa naval (guerra de minas).
+Por que: é o assunto mais quente de 12-13 dez. Em 13 dez a IRGC afirmou que 3 (depois 5) petroleiros bateram em minas e pegaram fogo; o CENTCOM chamou de falso. Al Jazeera e Reuters/U.S. News abrem o dia com isso. Fato novo e ângulo novo em relação a 15 nov (bloqueio) e 29 nov (Kuwait/italianos, que citou minas só de passagem): aqui o foco é o método, ou seja, o que é confirmado, o que é alegação de cada lado e por que nenhuma fonte independente fechou a conta em mais de duas semanas de alegações.
+Gancho sugerido (sem pergunta): "Em 13 dez, o Irã disse que 5 petroleiros bateram em minas em Ormuz. Os EUA dizem que nenhum navio jamais bateu. Nenhuma fonte independente confirmou."
+Alternativa: "Duas versões, zero navios identificados: a guerra de minas no Estreito de Ormuz."
+Ângulo isento: separar fato verificável (a alegação foi feita; a desmentida foi feita; Reuters não verificou; nenhum navio nomeado) do não verificado (se houve minas, quantas, de quem). Sem tomar lado.
+
+## Fatos
+Método: WebFetch bloqueado; os fatos vêm dos trechos de WebSearch. O REVISOR deve abrir cada URL. Vários textos são a mesma matéria da Reuters republicada (independência parcial; marcado).
+
+1. Em 13 dez, a Marinha da Guarda Revolucionária (IRGC) disse que três petroleiros bateram em minas navais e pegaram fogo no Estreito de Ormuz (um na parte leste e dois perto da ilha Ghannam, ao largo da península omani de Musandam); numa segunda declaração, elevou para cinco. ALEGAÇÃO DA IRGC. · Reuters via U.S. News https://www.usnews.com/news/world/articles/2026-12-13/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz · CNBC https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html (CNBC fala em três; gCaptain https://gcaptain.com/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz/ e Mehr https://en.mehrnews.com/news/250096/IRGC-Navy-reports-explosion-at-fifth-tanker-in-Hormuz-Sunday falam em cinco). Registrar as duas versões: "três, depois cinco, segundo a IRGC".
+2. A IRGC disse que os incidentes ocorreram apesar da escolta e cobertura aérea dos EUA e que os navios usavam rotas que o Irã considera não autorizadas. ALEGAÇÃO. · Reuters via Yahoo https://www.yahoo.com/news/world/articles/iran-says-five-tankers-hit-154039217.html · CNBC (link do fato 1).
+3. O CENTCOM chamou a alegação de falsa. Em publicação no X: "No ships have ever hit sea mines while transiting internationally recognized traffic lanes in the Strait of Hormuz" (nenhum navio jamais bateu em mina ao transitar pelas rotas internacionais). · Iran International https://www.iranintl.com/en/liveblog/202612126297 · Kurdistan24 https://www.kurdistan24.net/en/story/936328 (esta segunda é sobre desmentido anterior; achar Reuters/AP/CNBC para o texto de 13 dez ou atribuir ao CENTCOM sem aspas).
+4. A Reuters disse que não pôde verificar de forma independente os relatos da IRGC; nenhum dos navios foi identificado por nome. · US News America (repasse da Reuters) https://usnewsamerica.com/iran-says-five-tankers-hit-naval-mines-and-caught-fire-in-strait-of-hormuz-on-sunday/ · gCaptain (link do fato 1) / IBTimes https://www.ibtimes.com/irgc-claims-tankers-hit-mines-strait-hormuz-3810825. FRÁGIL: confirmar a frase exata da Reuters; se não, escrever "sem confirmação independente nos relatos consultados".
+5. Em 10 dez, o comandante do CENTCOM, almirante Brad Cooper, disse num vídeo no X que o estreito "continua livre de minas marítimas" e que as forças do CENTCOM protegeram mais de 4.500 navios nessas rotas "nos últimos meses". ALEGAÇÃO DO CENTCOM (o número de 4.500 não é independente). · CNBC (link do fato 1) · Times of Israel https://www.timesofisrael.com/liveblog_entry/us-centcom-chief-flies-over-strait-of-hormuz-says-its-free-of-mines/ (conferir data; pode ser de visita anterior, de out).
+6. Não é a primeira vez: em ago 2026 o CENTCOM disse ter limpado as minas iranianas das rotas de trânsito internacionais. · The Hill https://thehill.com/policy/defense/6056395-centcom-us-clears-iranian-sea-mines/ · UPI https://www.upi.com/Top_News/World-News/2026/08/28/Iran-CENTCOM-Hormuz-sea-mines/4511787898915/
+7. Padrão de alegações anteriores da IRGC: terceiro petroleiro atingido por mina (30 nov) e três petroleiros (4 dez), sempre sem navios nomeados e com desmentido do CENTCOM. · CNBC 30 nov https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html · The Hill https://thehill.com/policy/defense/6251729-strait-of-hormuz-mines-hit-3-tankers-iran-war/ (conferir datas de cada; a busca trouxe datas conflitantes). Cortar a data do 4 dez se não fechar.
+8. Lado americano também afirma ter agido contra lançamento de minas: o CENTCOM disse ter destruído uma embarcação iraniana "tentando lançar minas" (30 nov). ALEGAÇÃO dos EUA, Irã não confirmou. · ANI https://aninews.in/news/world/us/us-centcom-says-it-destroyed-iranian-vessel-attempting-to-lay-sea-mines-in-strait-of-hormuz20261130092222/ · achar 2ª fonte (Reuters/AP/Military Times). Se não achar, cortar.
+9. O Estreito de Ormuz carrega cerca de um quinto do comércio mundial de petróleo. · EIA (citada em Legal500 https://www.legal500.com/intelligence/united-kingdom/insurance/strait-of-hormuz-current-situation-and-implications-for-marine-insurance) · hormuz.now https://hormuz.now/faq. TROCAR por EIA direta (eia.gov) e Reuters antes de usar.
+10. A IMO registra incidentes com navios mercantes ao redor de Ormuz desde o início da guerra (28 fev); números divergem entre reportagens (151 incidentes e 26 marinheiros mortos desde fev; 66 navios e 2 mortos desde out). · IMO https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx · gCaptain https://gcaptain.com/four-seafarers-killed-in-hormuz-attack-imo-chief-warns-of-growing-risk-to-crews/. FRÁGIL: não usar número nenhum sem reabrir a página da IMO; os agregadores que trouxeram 151/26 são fracos. Usar só se a IMO confirmar; senão cortar. Importante: os incidentes da IMO não são os mesmos das alegações de mina da IRGC.
+11. O mercado reage pouco: o Brent oscilou em torno de US$ 90-96 nas últimas semanas, e analistas apontam estoques dos EUA e diplomacia, mais do que as alegações de mina, como motores do preço. · FinanceFeeds https://financefeeds.com/oil-price-today-brent-near-96-after-iran-claims-hormuz-tanker-mine-strikes/ · Particle https://particle.news/story/hormuz-mine-claims-send-oil-higher-and-reintroduce-geopolitical-risk. FRÁGIL: preços divergem (US$ 84,77 a US$ 99); fontes fracas. Só usar com Reuters/Bloomberg do dia ou cortar.
+
+Mínimo seguro com 2 fontes boas: fatos 1, 2, 5 (CNBC + checar 2ª), 6. Os demais dependem de reconferência.
+
+## Pontos de atenção
+- Tudo que envolve minas é ALEGAÇÃO de uma das partes (IRGC ou CENTCOM). Nunca escrever "petroleiros bateram em minas"; escrever "a IRGC diz". Nunca escrever "os EUA limparam o estreito"; escrever "o CENTCOM diz".
+- Contagem divergente em 13 dez: 3 (CNBC, Arab News) vs 5 (Reuters/U.S. News, gCaptain, Mehr). Registrar as duas ou usar "três, depois cinco, segundo a IRGC".
+- Datas dos episódios anteriores (30 nov, 1, 4, 7-8 dez) saem confusas na busca; só citar as que 2 fontes boas fecharem. "7 petroleiros em 2 dias" e "6 em 2 dias" vêm de houseofsaud/agregador: NÃO usar.
+- Fontes fracas na busca (houseofsaud, discoveryalert, hermes-vector, unbiasedheadlines, tradersagency, sh1n.org, defconlevel, Kayhan, Sputnik): descartar; preferir Reuters, AP, CNBC, Al Jazeera, The Hill, IMO, EIA.
+- Ormuz já saiu em 15 nov e 29 nov. Não repetir "bloqueio" nem "Kuwait". O ângulo novo é a disputa de versões sobre minas.
+- Tema de guerra EUA-Irã tem pano de fundo partidário nos EUA (poderes de guerra). Não entrar. Sem Israel x Irã, sem política brasileira.
+- Não afirmar nada sobre Starlink iraniano (aparece em agregador, sem 2 fontes).
+- Mortes de marinheiros: tratar com sobriedade, sem glorificar violência.
+
+## Imagens sugeridas (Commons, livres, coloridas; nada de retrato de um lado só)
+Conferir licença e crédito na página de cada arquivo.
+- Capa/gancho: `File:Iss064e046338.jpg` (foto da NASA/ISS do estreito, UAE e Irã dos dois lados; colorida)
+- Mapa/localização (fato 1, 9): `File:Strait of hormuz full.jpg` ou `File:Oil Deliveries From Hormuz.svg` (conferir legibilidade e se é colorido)
+- Navio na passagem (fatos 5, 9): `File:USNS Leroy Grumman (T-AO 195) transits the Strait of Hormuz 6470743.jpg` (domínio público, dez 2020; é navio-tanque da Marinha dos EUA, usar como "navio no estreito", legenda correta)
+- Guerra de minas (fatos 5, 6, 8): `File:The Avenger-class mine countermeasures ship USS Scout (MCM 8) maneuvers in the Strait of Hormuz during joint mine counte.jpg` (nome truncado; abrir `Category:USS Scout (MCM-8)` para o nome exato)
+- `File:The mine countermeasure ships USS Scout (MCM 8), left, and USS Gladiator (MCM 11), transit the Strait of Hormuz.jpg` (2011; conferir nome exato na categoria)
+- Mapa de fluxo de petróleo (fato 9): `File:Crude oil, condensate, and petroleum products transported through the Strait of Hormuz in 2014 through 2018 (48097472312) (cropped).png` (EIA, gráfico; usar só se legível)
+- Reforço: `File:USCGC Aquidneck in Strait of Hormuz 201202-N-IE405-2219.JPG` (metadado de licença contraditório; só usar se a página confirmar domínio público)
+Observação: não achei foto livre de petroleiro comercial em Ormuz; para o fogo/explosão não há imagem livre, não inventar. Fotos do conflito de 2026 em Commons não foram localizadas; reconferir com WebSearch (`allowed_domains: commons.wikimedia.org`) antes de fechar. Imagens de arquivo (2010-2020) precisam de legenda "arquivo".
+
+## Reservas
+1. Guerra EUA-Irã: Câmara aprovou por 213 a 208 resolução de poderes de guerra (Senado não votou); tema partidário americano, só com ângulo institucional.
+2. Houthis x Arábia Saudita: ataques a Riad (Kingdom Centre, 9 dez; drone Houthi derrubado perto de Riad em 13 dez segundo Al Jazeera) e tom de escalada; atribuir alegações; já houve Houthis/Aden em 30 nov.
