@@ -1,3 +1,5 @@
+APROVADO (coordenador, 13 dez): correções 1 a 7 da rodada 1 aplicadas e conferidas visualmente. O fato da UKMTO (11 dez) foi confirmado pelo coordenador em Gulf News, News of Bahrain e Arab Times. No slide 8, "nenhum navio foi nomeado" virou "nenhum dos navios citados pela IRGC", porque a imprensa indiana nomeou o navio do caso UKMTO.
+
 REPROVADO
 
 # Revisão: 2026-12-15-ormuz-minas-guerra-de-versoes (rodada 1, 13 dez 2026, noite)
