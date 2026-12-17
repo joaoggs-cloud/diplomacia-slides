@@ -7,8 +7,8 @@
   "gancho_tipo": "contradicao",
   "capa": {
     "imagem": "img01",
-    "titulo_html": "Trump diz que Putin aceitou duas tréguas. A do <span class=\"hl\">Natal de Kiev</span> ficou de fora",
-    "gancho": "Zelensky disse apoiar a pausa. A janela do Natal ucraniano segue em aberto, e Kremlin e Trump divergem sobre quem propôs."
+    "titulo_html": "A Rússia confirmou <span class=\"hl\">três tréguas</span> de fim de ano. A troca de presos já começou",
+    "gancho": "Moscou confirmou as três janelas, condicionadas a Kiev. A troca de 1.002 presos por lado, a maior da guerra, já ocorreu."
   },
   "slides": [
     {
@@ -17,11 +17,11 @@
     },
     {
       "imagem": "img08",
-      "texto_html": "Trump disse também que pediu uma terceira pausa, <strong>de 24 a 26 dez</strong>. Essa janela não consta do relato do Kremlin e, segundo Trump, continua em consideração. É a que cobre o Natal que a Ucrânia celebra em 25 dez."
+      "texto_html": "Trump disse também que pediu uma terceira pausa, <strong>de 24 a 26 dez</strong>, a janela do Natal que a Ucrânia celebra em 25 dez. Em 14 dez, o Ministério da Defesa russo confirmou as três pausas de 48 horas, condicionadas a Kiev também cumprir."
     },
     {
       "imagem": "img04",
-      "texto_html": "<strong>Zelensky disse apoiar a pausa</strong> e listou as três janelas em discussão: 24 a 26 dez, 31 dez a 2 jan e 6 a 8 jan.",
+      "texto_html": "<strong>Zelensky disse apoiar a pausa</strong> e listou as três janelas: 24 a 26 dez, 31 dez a 2 jan e 6 a 8 jan.",
       "factbox": {
         "label": "Natal",
         "texto": "Ucrânia: 25 dez, desde 2023. Rússia: 7 jan, pelo calendário ortodoxo."
@@ -34,7 +34,7 @@
     },
     {
       "imagem": "img06",
-      "texto_html": "Trump anunciou a troca de <strong>3.404 prisioneiros, 1.702 de cada lado</strong>, que o enviado especial americano Steve Witkoff chamou de a maior da guerra. Segundo a agência AP, a troca tinha sido acertada semanas antes, mas não havia sido executada."
+      "texto_html": "Trump anunciou a troca de <strong>3.404 presos, 1.702 de cada lado</strong>. Ela começou: 500 de cada lado em 15 dez e 502 em 16 dez, <strong>1.002 por lado</strong>. Reportagens a chamam de a maior da guerra. Zelensky disse que haverá mais etapas."
     },
     {
       "imagem": "img07",
@@ -47,7 +47,7 @@
     },
     {
       "imagem": "img10",
-      "texto_html": "Por enquanto, as pausas são <strong>anúncios e declarações de cada lado</strong>, não uma vigência confirmada. A primeira janela citada começa em 31&nbsp;dez.",
+      "texto_html": "Até 17 dez, o Ministério da Defesa russo confirmou as três pausas, que dependem de Kiev também cumpri-las, e Zelensky disse apoiá-las. A primeira começa em <strong>24&nbsp;dez</strong>. Durante a troca, ataques russos mataram ao menos 14 pessoas, segundo AP e Al Jazeera.",
       "foco": "50% 30%"
     }
   ],
@@ -55,7 +55,7 @@
     "titulo": "Envie para quem acompanha a guerra na Ucrânia",
     "subtitulo": "e siga a página para as próximas atualizações"
   },
-  "legenda": "Donald Trump disse que Vladimir Putin aceitou duas pausas nos combates na Ucrânia, de 31 dez a 2 jan e de 6 a 8 jan. Só que a janela que cobre o Natal de Kiev, de 24 a 26 dez, ficou de fora do relato do Kremlin.\n\nO assessor do Kremlin Yuri Ushakov disse que a proposta foi de Putin. Trump atribuiu a ideia à conversa entre os dois. Zelensky disse apoiar a pausa. Também foi anunciada a troca de 3.404 prisioneiros, 1.702 de cada lado. Na Páscoa de 2025, uma trégua de 30 horas terminou com acusações de violação dos dois lados.\n\nAté agora são anúncios, não uma pausa em vigor. Arraste para o lado para ver o que cada lado disse.",
+  "legenda": "A Rússia confirmou três pausas nos combates na Ucrânia: de 24 a 26 dez, de 31 dez a 2 jan e de 6 a 8 jan, segundo o Ministério da Defesa russo, que condiciona a pausa ao cumprimento por Kiev. Zelensky disse apoiar as tréguas. A janela do Natal ucraniano, que Trump pediu e o primeiro relato do Kremlin omitiu, agora está confirmada.\n\nA troca de presos também saiu do papel: 500 de cada lado em 15 dez e 502 em 16 dez, 1.002 por lado, a maior da guerra segundo as agências. Rússia e Ucrânia dizem planejar outra, de cerca de 700, até o fim do ano. Na noite de 15 para 16 dez, durante a troca, ataques russos mataram ao menos 14 pessoas, segundo AP e Al Jazeera. Na Páscoa de 2025, uma trégua de 30 horas terminou com acusações de violação dos dois lados.\n\nNenhuma das pausas entrou em vigor ainda. Arraste para o lado para ver o que cada lado disse.",
   "primeiro_comentario": "",
   "hashtags": [
     "#ucrania",
@@ -114,6 +114,38 @@
     {
       "nome": "Al Jazeera",
       "url": "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold"
+    },
+    {
+      "nome": "Kyiv Independent (troca)",
+      "url": "https://kyivindependent.com/ukraine-brings-home-502-pows-on-2nd-day-of-largest-prisoner-exchange-of-russias-war/"
+    },
+    {
+      "nome": "PBS NewsHour (AP, troca)",
+      "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-conduct-their-biggest-prisoner-swap-of-the-war-as-us-envoys-watch"
+    },
+    {
+      "nome": "Al Jazeera (ataques e troca)",
+      "url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way"
+    },
+    {
+      "nome": "Meduza",
+      "url": "https://meduza.io/en/news/2026/12/16/russia-and-ukraine-complete-largest-prisoner-exchange-of-the-war"
+    },
+    {
+      "nome": "CBS News",
+      "url": "https://www.cbsnews.com/news/russia-ukraine-war-ceasefire-christmas-new-year-holidays/"
+    },
+    {
+      "nome": "PBS NewsHour (AP, três tréguas)",
+      "url": "https://www.pbs.org/newshour/world/russia-announces-3-holiday-ceasefires-in-ukraine-urges-kyiv-to-reciprocate"
+    },
+    {
+      "nome": "Kyiv Independent (Rússia confirma)",
+      "url": "https://kyivindependent.com/russia-confirms-ceasefire-for-christmas-new-year-holidays/"
+    },
+    {
+      "nome": "APA (700 presos)",
+      "url": "https://en.apa.az/cis-countries/russia-and-ukraine-plan-to-exchange-another-700-prisoners-of-war-by-end-of-year-542692"
     }
   ],
   "busca_imagens": [
@@ -165,7 +197,7 @@
   ],
   "reel": {
     "tipo": "REEL",
-    "gancho": "Datas, troca de presos e o precedente de 2025",
+    "gancho": "Três tréguas confirmadas por Moscou e a maior troca de presos",
     "cenas": [
       {
         "imagem": "img01",
@@ -177,23 +209,24 @@
       },
       {
         "imagem": "img08",
-        "texto_html": "A pausa de <em>24 a 26 dez</em>, no Natal ucraniano, segue em aberto."
+        "texto_html": "A Rússia confirmou também a pausa de <em>24 a 26 dez</em>, no Natal ucraniano."
       },
       {
         "imagem": "img06",
-        "texto_html": "Também foi anunciada a troca de <em>3.404 presos</em>, 1.702 de cada lado."
+        "texto_html": "Foram <em>1.002 presos por lado</em> em 15 e 16 dez, a maior troca da guerra, diz a AP."
       },
       {
         "imagem": "img04",
         "texto_html": "Na Páscoa de 2025, a pausa de 30 horas terminou com acusações dos dois lados."
       }
-    ]
+    ],
+    "data_hora": "2026-12-18T19:01:00-03:00"
   },
   "agendamento": {
-    "data_hora": "2026-12-14T06:01:00-03:00",
+    "data_hora": "2026-12-18T06:01:00-03:00",
     "slot": "06:01"
   },
-  "verificacao": "Fatos da pauta, atribuídos a cada lado; reconferir 12-14 dez se Kiev/Moscou confirmaram o 24-26 dez.",
+  "verificacao": "Atualizado em 17 dez: MoD russo confirmou as 3 pausas (condicionadas a Kiev); troca 500+502 por lado; 14 mortos em ataques (AP, Al Jazeera). Reconferir na noite de 17/12.",
   "imagens": [
     {
       "titulo": "Winter cityscape Kiev Ukraine.jpg",
