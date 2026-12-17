@@ -289,12 +289,12 @@
     }
   ],
   "metricool": {
-    "id": 464774602,
+    "id": 472154220,
     "uuid": "-1653530676973450653",
     "story": {
-      "id": 465583320,
+      "id": 472154261,
       "uuid": "8665778798314472290"
     },
-    "erro": "13/12 06:01: Metricool recusou — \"You have reached your Metricool account limit.\" Post e story não saíram."
+    "historico": "13/12 falhou por limite do Metricool; reagendado para 19/12 após aprovação de 16/12"
   }
 }

@@ -1,7 +1,7 @@
 {
   "slug": "2026-12-15-ormuz-minas-guerra-de-versoes",
   "titulo_interno": "Minas em Ormuz: a guerra de versões",
-  "status": "aguardando_aprovacao",
+  "status": "agendado",
   "pilar": "conflito_atual",
   "categoria": "Conflito · Estreito de Ormuz",
   "gancho_tipo": "contradicao",
@@ -232,5 +232,13 @@
       "query": "File:USS Scout (MCM 8) prepares to pull alongside RFA",
       "credito_custom": "Arquivo (ilustrativa) · domínio público · Wikimedia Commons"
     }
-  ]
+  ],
+  "metricool": {
+    "id": 472154139,
+    "uuid": "-8560318716198893549",
+    "story": {
+      "id": 472154174,
+      "uuid": "255235907910323404"
+    }
+  }
 }
