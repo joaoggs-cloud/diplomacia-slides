@@ -349,7 +349,7 @@
     }
   ],
   "metricool": {
-    "id": 466406760,
+    "id": 472171542,
     "uuid": "-5041149320245916804",
     "story": {
       "id": 466406820,
@@ -359,6 +359,6 @@
       "id": 466406879,
       "uuid": "-8457711153980944693"
     },
-    "erro": "14/12 06:01: Metricool recusou post e story — \"You have reached your Metricool account limit.\" Reel 19:01 PENDING na análise de 14/12."
+    "erro": "14/12 06:01: Metricool recusou post e story — \"You have reached your Metricool account limit.\" Reel 19:01 PENDING na análise de 14/12. | 18/12 06:01: post reagendado (id 472171542) recusado de novo — \"You have reached your Metricool account limit.\" Story/Reel não reagendados."
   }
 }
