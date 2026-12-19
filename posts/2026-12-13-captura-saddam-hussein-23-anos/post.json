@@ -295,6 +295,7 @@
       "id": 472154261,
       "uuid": "8665778798314472290"
     },
-    "historico": "13/12 falhou por limite do Metricool; reagendado para 19/12 após aprovação de 16/12"
+    "historico": "13/12 falhou por limite do Metricool; reagendado para 19/12 após aprovação de 16/12",
+    "erro": "19/12 06:01: post e story recusados de novo — \"You have reached your Metricool account limit.\""
   }
 }
